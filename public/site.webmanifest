@@ -1,0 +1,17 @@
+{
+  "name": "Horn OK Please",
+  "short_name": "Horn OK Please",
+  "description": "90s Bollywood bangers that play on Indian buses at 2am.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0705",
+  "theme_color": "#0b0705",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

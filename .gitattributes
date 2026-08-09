@@ -1,0 +1,8 @@
+# Normalize to LF in the repo regardless of the checkout platform.
+* text=auto eol=lf
+
+*.jpg binary
+*.png binary
+*.avif binary
+*.webp binary
+*.ico binary

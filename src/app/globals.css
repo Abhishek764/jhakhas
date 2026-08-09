@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+/*
+ * Hero backdrop. Layered CSS-only artwork so the site ships with no
+ * photographic asset: a night-highway gradient plus the painted stripes you
+ * see on the back of an Indian bus.
+ *
+ * Drop a real photo at public/bg.webp (and optionally public/bg.avif) and the
+ * .hero-bg--photo rule below will take over automatically.
+ */
+.hero-bg {
+  background-color: #0b0705;
+  background-image:
+    radial-gradient(120% 80% at 50% 0%, rgba(255, 176, 46, 0.28) 0%, transparent 60%),
+    radial-gradient(90% 60% at 15% 100%, rgba(0, 122, 90, 0.35) 0%, transparent 65%),
+    radial-gradient(90% 60% at 85% 100%, rgba(190, 30, 45, 0.32) 0%, transparent 65%),
+    repeating-linear-gradient(
+      115deg,
+      rgba(255, 255, 255, 0.035) 0px,
+      rgba(255, 255, 255, 0.035) 2px,
+      transparent 2px,
+      transparent 26px
+    ),
+    linear-gradient(180deg, #1a0f08 0%, #0b0705 55%, #050303 100%);
+}
+
+@supports (background-image: image-set("/bg.webp" 1x type("image/webp"))) {
+  .hero-bg--photo {
+    background-image: image-set("/bg.avif" 1x type("image/avif"), "/bg.webp" 1x type("image/webp"));
+  }
+}
+
+/* Slow horizontal drift, so the backdrop is never completely static. */
+@keyframes hero-drift {
+  0%,
+  100% {
+    background-position: 50% 50%;
+  }
+  50% {
+    background-position: 52% 48%;
+  }
+}
+
+.hero-bg {
+  background-size: cover;
+  animation: hero-drift 40s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-bg {
+    animation: none;
+  }
+}

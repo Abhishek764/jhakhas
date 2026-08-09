@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 480" width="930" height="480" role="img" aria-label="Horn OK Please">
+  <title>Horn OK Please</title>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe9a8" />
+      <stop offset="45%" stop-color="#ffc247" />
+      <stop offset="100%" stop-color="#e08a17" />
+    </linearGradient>
+    <style>
+      .display {
+        font-family: Georgia, "Times New Roman", "Noto Serif", serif;
+        font-weight: 700;
+        text-anchor: middle;
+      }
+      .outline {
+        fill: none;
+        stroke: #2b0f04;
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+
+  <!-- Painted panel border, the way it is hand-lettered on a tailgate -->
+  <rect x="14" y="14" width="902" height="452" rx="28" fill="none" stroke="#ffc247" stroke-width="5" opacity="0.85" />
+  <rect x="30" y="30" width="870" height="420" rx="18" fill="none" stroke="#e5484d" stroke-width="3" opacity="0.7" />
+
+  <!-- HORN -->
+  <text class="display outline" x="465" y="176" font-size="132" stroke-width="16">HORN</text>
+  <text class="display" x="465" y="176" font-size="132" fill="url(#gold)">HORN</text>
+
+  <!-- OK, framed like the painted roundel -->
+  <g>
+    <rect x="381" y="206" width="168" height="86" rx="43" fill="none" stroke="#2b0f04" stroke-width="14" />
+    <rect x="381" y="206" width="168" height="86" rx="43" fill="none" stroke="#3ec98a" stroke-width="6" />
+    <text class="display outline" x="465" y="277" font-size="70" stroke-width="12">OK</text>
+    <text class="display" x="465" y="277" font-size="70" fill="#eafff5">OK</text>
+  </g>
+
+  <!-- PLEASE -->
+  <text class="display outline" x="465" y="404" font-size="118" stroke-width="16" letter-spacing="6">PLEASE</text>
+  <text class="display" x="465" y="404" font-size="118" fill="url(#gold)" letter-spacing="6">PLEASE</text>
+
+  <!-- Side flourishes -->
+  <g stroke="#e5484d" stroke-width="6" stroke-linecap="round" opacity="0.9">
+    <path d="M92 250 h56" />
+    <path d="M782 250 h56" />
+  </g>
+  <g fill="#3ec98a">
+    <circle cx="168" cy="250" r="9" />
+    <circle cx="762" cy="250" r="9" />
+  </g>
+</svg>
