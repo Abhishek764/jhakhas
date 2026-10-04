@@ -76,7 +76,7 @@ async function fetchPlaylistVideoIds(playlistId) {
 }
 
 /** Noise words music channels bolt onto upload titles. */
-const NOISE = "full|official|video|songs?|audio|hd|4k|lyrics?|lyrical|remix|jukebox|hq";
+const NOISE = "full|official|video|songs?|audio|hd|4k|8k|lyrics?|lyrical|remix|jukebox|hq";
 
 /** Strips the decoration Indian music uploads pile into video titles. */
 function cleanTitle(rawTitle) {
