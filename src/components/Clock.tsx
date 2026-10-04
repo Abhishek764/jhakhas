@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { chipClass } from "@/components/chrome";
 
 /** 24-hour wall clock — the bus runs on Indian time regardless of viewer. */
 export default function Clock() {
@@ -22,8 +23,15 @@ export default function Clock() {
   }, []);
 
   return (
-    <div className="fixed left-5 top-5 z-20 text-sm font-medium tabular-nums text-white drop-shadow-[0_1px_6px_rgba(0,0,0,0.5)]">
-      {time && <span>{time}</span>}
+    <div className={`${chipClass} tabular-nums text-white/90`}>
+      {time ? (
+        <>
+          <span>{time}</span>
+          <span className="text-white/40">IST</span>
+        </>
+      ) : (
+        <span className="text-white/40">--:--</span>
+      )}
     </div>
   );
 }

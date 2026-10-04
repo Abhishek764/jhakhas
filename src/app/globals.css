@@ -1,6 +1,90 @@
 @import "tailwindcss";
 
 /*
+ * Theme tokens. The brand palette comes from public/logo.svg (painted
+ * tailgate: gold lettering, red + green flourishes on near-black), so the UI
+ * locks to the same family: marigold as the single accent, green only for
+ * the live indicator, red only as painted background flourish.
+ */
+@theme {
+  --color-night: #0b0705;
+  --color-marigold: #ffc247;
+  --color-marigold-deep: #e08a17;
+  --color-bus-green: #3ec98a;
+  --color-tail-red: #e5484d;
+  --color-ink: #2b0f04;
+}
+
+/* next/font exposes CSS variables on <html>; wire them into Tailwind here. */
+@theme inline {
+  --font-sans: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-space-mono), ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  --animate-marquee: marquee 16s linear infinite;
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--color-night);
+}
+
+::selection {
+  background-color: var(--color-marigold);
+  color: var(--color-ink);
+}
+
+/* Visible keyboard focus everywhere, amber to match the accent. */
+:where(a, button, [role="slider"], [tabindex]):focus-visible {
+  outline: 2px solid var(--color-marigold);
+  outline-offset: 2px;
+  border-radius: inherit;
+}
+
+/*
+ * Apple-style "liquid glass": deep backdrop blur with a saturation lift, a
+ * hairline translucent border, and a specular highlight along the top edge
+ * so panels read as one molded slab of glass over the aurora backdrop.
+ */
+.glass {
+  background-color: rgba(26, 16, 10, 0.42);
+  -webkit-backdrop-filter: blur(28px) saturate(1.7);
+  backdrop-filter: blur(28px) saturate(1.7);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.05),
+    0 24px 60px -16px rgba(0, 0, 0, 0.6);
+}
+
+.glass-chip {
+  background-color: rgba(26, 16, 10, 0.36);
+  -webkit-backdrop-filter: blur(16px) saturate(1.6);
+  backdrop-filter: blur(16px) saturate(1.6);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    0 4px 18px -6px rgba(0, 0, 0, 0.5);
+}
+
+/* Users who turn transparency off get the same surfaces, solid. */
+@media (prefers-reduced-transparency: reduce) {
+  .glass,
+  .glass-chip {
+    background-color: #1a100a;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+/*
  * Hero backdrop. Layered CSS-only artwork so the site ships with no
  * photographic asset: a night-highway gradient plus the painted stripes you
  * see on the back of an Indian bus.
@@ -9,19 +93,26 @@
  * .hero-bg--photo rule below will take over automatically.
  */
 .hero-bg {
-  background-color: #0b0705;
+  background-color: var(--color-night);
   background-image:
-    radial-gradient(120% 80% at 50% 0%, rgba(255, 176, 46, 0.28) 0%, transparent 60%),
-    radial-gradient(90% 60% at 15% 100%, rgba(0, 122, 90, 0.35) 0%, transparent 65%),
-    radial-gradient(90% 60% at 85% 100%, rgba(190, 30, 45, 0.32) 0%, transparent 65%),
+    radial-gradient(120% 80% at 50% 0%, rgba(255, 194, 71, 0.3) 0%, transparent 60%),
+    radial-gradient(90% 60% at 15% 100%, rgba(62, 201, 138, 0.18) 0%, transparent 65%),
+    radial-gradient(90% 60% at 85% 100%, rgba(229, 72, 77, 0.16) 0%, transparent 65%),
     repeating-linear-gradient(
       115deg,
-      rgba(255, 255, 255, 0.035) 0px,
-      rgba(255, 255, 255, 0.035) 2px,
+      rgba(255, 255, 255, 0.03) 0px,
+      rgba(255, 255, 255, 0.03) 2px,
       transparent 2px,
       transparent 26px
     ),
     linear-gradient(180deg, #1a0f08 0%, #0b0705 55%, #050303 100%);
+}
+
+/* Vignette + top/bottom shading so fixed chrome and the player stay legible. */
+.hero-vignette {
+  background:
+    radial-gradient(120% 90% at 50% 42%, transparent 55%, rgba(5, 3, 2, 0.5) 100%),
+    linear-gradient(180deg, rgba(5, 3, 2, 0.3) 0%, transparent 20%, transparent 68%, rgba(5, 3, 2, 0.55) 100%);
 }
 
 @supports (background-image: image-set("/bg.webp" 1x type("image/webp"))) {
@@ -46,8 +137,52 @@
   animation: hero-drift 40s ease-in-out infinite;
 }
 
+/* Fixed film-grain overlay; breaks up the digital flatness of pure gradients. */
+.grain {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 160px 160px;
+  opacity: 0.055;
+}
+
+/*
+ * Destination-board marquee. The track title scrolls like the route sign on
+ * the front of a bus. Duplicate the content twice inside .marquee-track so a
+ * single -50% translate loops seamlessly.
+ */
+.marquee {
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, black 12%, black 88%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, black 12%, black 88%, transparent);
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+}
+
+.marquee-track > span {
+  white-space: nowrap;
+  padding-inline-end: 3rem;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .hero-bg {
     animation: none;
+  }
+
+  .marquee-track {
+    animation: none;
+    width: 100%;
+  }
+
+  .marquee-track > span + span {
+    display: none;
+  }
+
+  .marquee-track > span {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding-inline-end: 0;
   }
 }

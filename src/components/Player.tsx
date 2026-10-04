@@ -173,111 +173,139 @@ export default function Player({ tracks }: { tracks: Track[] }) {
 
   const progress = duration > 0 ? (position / duration) * 100 : 0;
 
+  const boardLine = (
+    <>
+      {track.title} <span className="text-white/35">/</span> {track.artist}
+    </>
+  );
+
   return (
-    <div
-      className="
-        group relative flex items-center gap-4 rounded-full p-3 pr-5
-        bg-white/10 backdrop-blur-2xl backdrop-saturate-150
-        border border-white/20
-        shadow-[0_8px_40px_rgba(0,0,0,0.45),inset_0_1px_0_rgba(255,255,255,0.25)]
-      "
-    >
-      {/* The video element itself is never shown — this is an audio experience. */}
-      <div className="pointer-events-none absolute h-px w-px overflow-hidden opacity-0">
-        <div ref={mountRef} />
-      </div>
-
-      <div className="relative h-20 w-20 shrink-0">
-        <div
-          className="h-full w-full animate-[spin_8s_linear_infinite] overflow-hidden rounded-full shadow-lg ring-1 ring-white/20"
-          style={{ animationPlayState: playing ? "running" : "paused" }}
-        >
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={track.cover}
-            alt={`${track.title} artwork`}
-            className="h-full w-full object-cover"
-          />
-        </div>
-        <div className="pointer-events-none absolute left-1/2 top-1/2 h-3 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-black/70 ring-2 ring-white/40" />
-      </div>
-
-      <div className="min-w-0 flex-1">
-        <p className="truncate text-[15px] font-semibold text-white drop-shadow-sm">{track.title}</p>
-        <p className="truncate text-[13px] text-white/70">{track.artist}</p>
-
-        <div className="mt-2">
-          <div
-            ref={barRef}
-            role="slider"
-            aria-label="Seek"
-            aria-valuemin={0}
-            aria-valuemax={100}
-            aria-valuenow={Math.round(progress)}
-            tabIndex={0}
-            className="group/bar relative h-2 w-full cursor-pointer"
-            onPointerDown={(e) => seekFromPointer(e.clientX)}
-            onKeyDown={(e) => {
-              const player = playerRef.current;
-              if (!player || duration <= 0) return;
-              if (e.key === "ArrowRight") player.seekTo(Math.min(duration, position + 5), true);
-              else if (e.key === "ArrowLeft") player.seekTo(Math.max(0, position - 5), true);
-            }}
-          >
-            <div className="absolute inset-x-0 top-1/2 h-1 -translate-y-1/2 overflow-hidden rounded-full bg-white/20">
-              <div className="h-full rounded-full bg-white/90" style={{ width: `${progress}%` }} />
-            </div>
+    <div className="w-full max-w-xl">
+      {/*
+       * One molded glass slab: destination board on top (route-sign marquee,
+       * scrolling only while the tape plays; content duplicated so the -50%
+       * translate loops seamlessly), transport deck below.
+       */}
+      <div className="glass overflow-hidden rounded-2xl">
+        <div className="flex items-center gap-3 border-b border-white/10 px-4 py-2.5">
+          <span className="shrink-0 font-mono text-[10px] uppercase tracking-[0.2em] text-white/40">
+            Now playing
+          </span>
+          <div className="marquee min-w-0 flex-1">
             <div
-              className="absolute top-1/2 h-3 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-white opacity-0 shadow transition-opacity group-hover/bar:opacity-100"
-              style={{ left: `${progress}%` }}
+              className="marquee-track animate-marquee font-mono text-[12.5px] uppercase tracking-[0.08em] text-marigold"
+              style={{ animationPlayState: playing ? "running" : "paused" }}
+            >
+              <span>{boardLine}</span>
+              <span aria-hidden="true">{boardLine}</span>
+            </div>
+          </div>
+        </div>
+
+        <div className="relative flex items-center gap-3 p-3 pr-4 sm:gap-4 sm:p-4 sm:pr-5">
+        {/* The video element itself is never shown — this is an audio experience. */}
+        <div className="pointer-events-none absolute h-px w-px overflow-hidden opacity-0">
+          <div ref={mountRef} />
+        </div>
+
+        <div className="relative h-14 w-14 shrink-0 sm:h-20 sm:w-20">
+          <div
+            className="h-full w-full animate-[spin_8s_linear_infinite] overflow-hidden rounded-full shadow-[0_6px_20px_rgba(0,0,0,0.5)] ring-1 ring-white/15 motion-reduce:animate-none"
+            style={{ animationPlayState: playing ? "running" : "paused" }}
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={track.cover}
+              alt={`${track.title} artwork`}
+              className="h-full w-full object-cover"
             />
           </div>
-          <div className="mt-1.5 text-left text-[11px] tabular-nums text-white/60">
-            {formatTime(position)} / {formatTime(duration)}
+          <div className="pointer-events-none absolute left-1/2 top-1/2 h-3 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-black/70 ring-2 ring-white/40" />
+        </div>
+
+        <div className="min-w-0 flex-1">
+          <p className="truncate text-[14px] font-semibold leading-snug sm:text-[15px]">{track.title}</p>
+          <p className="truncate text-[12.5px] text-white/60 sm:text-[13px]">{track.artist}</p>
+
+          <div className="mt-2.5">
+            <div
+              ref={barRef}
+              role="slider"
+              aria-label="Seek"
+              aria-valuemin={0}
+              aria-valuemax={100}
+              aria-valuenow={Math.round(progress)}
+              tabIndex={0}
+              className="group/bar relative h-2.5 w-full cursor-pointer"
+              onPointerDown={(e) => seekFromPointer(e.clientX)}
+              onKeyDown={(e) => {
+                const player = playerRef.current;
+                if (!player || duration <= 0) return;
+                if (e.key === "ArrowRight") player.seekTo(Math.min(duration, position + 5), true);
+                else if (e.key === "ArrowLeft") player.seekTo(Math.max(0, position - 5), true);
+              }}
+            >
+              <div className="absolute inset-x-0 top-1/2 h-1 -translate-y-1/2 overflow-hidden rounded-full bg-white/15">
+                <div className="h-full rounded-full bg-marigold" style={{ width: `${progress}%` }} />
+              </div>
+              <div
+                className="absolute top-1/2 h-3 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-marigold opacity-0 shadow transition-opacity group-hover/bar:opacity-100"
+                style={{ left: `${progress}%` }}
+              />
+            </div>
+            <div className="mt-1.5 whitespace-nowrap text-left font-mono text-[11px] tabular-nums text-white/50">
+              {formatTime(position)} / {formatTime(duration)}
+            </div>
           </div>
+        </div>
+
+        <div className="flex items-center gap-1">
+          <button
+            type="button"
+            aria-label="Previous track"
+            onClick={() => goTo(index - 1)}
+            className="grid h-9 w-9 place-items-center rounded-full text-white/70 transition duration-200 hover:bg-white/10 hover:text-white active:scale-90"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M6 6h2v12H6zm3.5 6l8.5 6V6z" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            aria-label={ready ? (playing ? "Pause" : "Play") : "Tuning, please wait"}
+            aria-pressed={playing}
+            disabled={!ready}
+            onClick={togglePlay}
+            className="grid h-11 w-11 place-items-center rounded-full bg-marigold text-ink shadow-[0_4px_16px_rgba(255,194,71,0.35)] transition duration-200 hover:bg-[#ffd06b] active:scale-90 disabled:cursor-wait disabled:opacity-50 disabled:shadow-none"
+          >
+            {playing ? (
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M6 5h4v14H6zm8 0h4v14h-4z" />
+              </svg>
+            ) : (
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            )}
+          </button>
+          <button
+            type="button"
+            aria-label="Next track"
+            onClick={() => goTo(index + 1)}
+            className="grid h-9 w-9 place-items-center rounded-full text-white/70 transition duration-200 hover:bg-white/10 hover:text-white active:scale-90"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M16 6h2v12h-2zm-2 6L5.5 6v12z" />
+            </svg>
+          </button>
+        </div>
         </div>
       </div>
 
-      <div className="flex items-center gap-1">
-        <button
-          type="button"
-          aria-label="Previous track"
-          onClick={() => goTo(index - 1)}
-          className="grid h-9 w-9 place-items-center rounded-full text-white/80 transition hover:bg-white/15 hover:text-white active:scale-95"
-        >
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M6 6h2v12H6zm3.5 6l8.5 6V6z" />
-          </svg>
-        </button>
-        <button
-          type="button"
-          aria-label={playing ? "Pause" : "Play"}
-          aria-pressed={playing}
-          disabled={!ready}
-          onClick={togglePlay}
-          className="grid h-11 w-11 place-items-center rounded-full bg-white text-black shadow-lg transition hover:scale-105 active:scale-95 disabled:opacity-50"
-        >
-          {playing ? (
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M6 5h4v14H6zm8 0h4v14h-4z" />
-            </svg>
-          ) : (
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M8 5v14l11-7z" />
-            </svg>
-          )}
-        </button>
-        <button
-          type="button"
-          aria-label="Next track"
-          onClick={() => goTo(index + 1)}
-          className="grid h-9 w-9 place-items-center rounded-full text-white/80 transition hover:bg-white/15 hover:text-white active:scale-95"
-        >
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M16 6h2v12h-2zm-2 6L5.5 6v12z" />
-          </svg>
-        </button>
-      </div>
+      <p className="mt-3 text-center font-mono text-[10px] uppercase tracking-[0.16em] text-white/35">
+        Audio streams from YouTube Music
+        <span className="hidden sm:inline">, covers from YouTube</span>
+      </p>
     </div>
   );
 }
