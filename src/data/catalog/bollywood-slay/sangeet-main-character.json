@@ -1,0 +1,457 @@
+{
+  "query": "bollywood wedding sangeet dance songs",
+  "reelsQuery": "instagram reels trending bollywood wedding sangeet dance songs",
+  "rankedBy": "views",
+  "sources": [
+    {
+      "id": "PL4QNnZJr8sRMUWjdz-ZJi4td57b0Fl2a0",
+      "title": "2026 Wedding Songs Playlist - Best First Dance Wedding Songs 2026",
+      "viral": true
+    },
+    {
+      "id": "PL-DoPbz30Cwa9eUW0zBH3UHPC4R1EtOr2",
+      "title": "Latest Wedding Teasers and Highlights Playlist 2026",
+      "viral": true
+    },
+    {
+      "id": "PLa8L7YKu2D08d3rfAtqR_pGq8GZy9q04R",
+      "title": "1 Minute Wedding Teaser Music | Wedding Teaser Music 2025| Wedding Teaser Songs",
+      "viral": true
+    },
+    {
+      "id": "PLTYoSz5QvP5w1rFeOuYngVAvgOFMhN6C7",
+      "title": "Haryanvi Wedding Dance Songs 2025 💃🏻🔥 | Shadi Biah Dance Special 2024 Songs | Sapna Choudhary | Ajay Hooda | Pranjal Dhaiya",
+      "viral": false
+    },
+    {
+      "id": "PL9bw4S5ePsEG1Ovrxj9o2RLx43ALFoFyU",
+      "title": "♫ Top- 100: BOLLYWOOD PARTY SONGS  ♫ | Party Dance Hits",
+      "viral": false
+    },
+    {
+      "id": "PLYmK3JHhP4fdCl2NVP30MFIAQMFXVeBCG",
+      "title": "Wedding songs bollywood (part 1)",
+      "viral": false
+    },
+    {
+      "id": "PLLy1_srkKwEXnPNuLy7zgXwxMqz5RoX66",
+      "title": "Hindi wedding songs",
+      "viral": false
+    }
+  ],
+  "tracks": [
+    {
+      "id": "kPa7bsKwL-c",
+      "youtubeId": "kPa7bsKwL-c",
+      "title": "Die With A Smile",
+      "artist": "Lady Gaga, Bruno Mars",
+      "cover": "https://i.ytimg.com/vi/kPa7bsKwL-c/hqdefault.jpg",
+      "views": 1900000000,
+      "viral": true
+    },
+    {
+      "id": "0yW7w8F2TVA",
+      "youtubeId": "0yW7w8F2TVA",
+      "title": "Say You Won't Let Go",
+      "artist": "James Arthur",
+      "cover": "https://i.ytimg.com/vi/0yW7w8F2TVA/hqdefault.jpg",
+      "views": 1900000000,
+      "viral": true
+    },
+    {
+      "id": "yIIGQB6EMAM",
+      "youtubeId": "yIIGQB6EMAM",
+      "title": "Bom Diggy Diggy",
+      "artist": "Zack Knight",
+      "cover": "https://i.ytimg.com/vi/yIIGQB6EMAM/hqdefault.jpg",
+      "views": 1400000000
+    },
+    {
+      "id": "8LZgzAZ2lpQ",
+      "youtubeId": "8LZgzAZ2lpQ",
+      "title": "Abhi Toh Party Shuru Hui Hai'",
+      "artist": "Sonam Kapoor",
+      "cover": "https://i.ytimg.com/vi/8LZgzAZ2lpQ/hqdefault.jpg",
+      "views": 1300000000
+    },
+    {
+      "id": "hjWf8A0YNSE",
+      "youtubeId": "hjWf8A0YNSE",
+      "title": "Guru Randhawa: High Rated Gabru",
+      "artist": "Bhushan Kumar",
+      "cover": "https://i.ytimg.com/vi/hjWf8A0YNSE/hqdefault.jpg",
+      "views": 1300000000
+    },
+    {
+      "id": "syFZfO_wfMQ",
+      "youtubeId": "syFZfO_wfMQ",
+      "title": "Night Changes",
+      "artist": "One Direction",
+      "cover": "https://i.ytimg.com/vi/syFZfO_wfMQ/hqdefault.jpg",
+      "views": 1200000000,
+      "viral": true
+    },
+    {
+      "id": "05TA9jNnCdU",
+      "youtubeId": "05TA9jNnCdU",
+      "title": "Jagga Jasoos: Galti Se Mistake",
+      "artist": "Ranbir",
+      "cover": "https://i.ytimg.com/vi/05TA9jNnCdU/hqdefault.jpg",
+      "views": 1200000000
+    },
+    {
+      "id": "k4yXQkG2s1E",
+      "youtubeId": "k4yXQkG2s1E",
+      "title": "Baar Baar Dekho",
+      "artist": "Sidharth M",
+      "cover": "https://i.ytimg.com/vi/k4yXQkG2s1E/hqdefault.jpg",
+      "views": 1200000000
+    },
+    {
+      "id": "Y0pdQU87dc8",
+      "youtubeId": "Y0pdQU87dc8",
+      "title": "(Everything I Do) I Do It For You",
+      "artist": "Bryan Adams",
+      "cover": "https://i.ytimg.com/vi/Y0pdQU87dc8/hqdefault.jpg",
+      "views": 1100000000,
+      "viral": true
+    },
+    {
+      "id": "dZ0fwJojhrs",
+      "youtubeId": "dZ0fwJojhrs",
+      "title": "Guru Randhawa: Lahore Bhushan Kumar",
+      "artist": "T-Series",
+      "cover": "https://i.ytimg.com/vi/dZ0fwJojhrs/hqdefault.jpg",
+      "views": 1100000000
+    },
+    {
+      "id": "1YBl3Zbt80A",
+      "youtubeId": "1YBl3Zbt80A",
+      "title": "Badri Ki Dulhania",
+      "artist": "Varun",
+      "cover": "https://i.ytimg.com/vi/1YBl3Zbt80A/hqdefault.jpg",
+      "views": 1000000000
+    },
+    {
+      "id": "zpsVpnvFfZQ",
+      "youtubeId": "zpsVpnvFfZQ",
+      "title": "Chittiyaan Kalaiyaan'",
+      "artist": "Meet Bros Anjjan",
+      "cover": "https://i.ytimg.com/vi/zpsVpnvFfZQ/hqdefault.jpg",
+      "views": 1000000000
+    },
+    {
+      "id": "IBvg3WeqP1U",
+      "youtubeId": "IBvg3WeqP1U",
+      "title": "Udit Narayan",
+      "artist": "Amitabh",
+      "cover": "https://i.ytimg.com/vi/IBvg3WeqP1U/hqdefault.jpg",
+      "views": 1000000000
+    },
+    {
+      "id": "UrIiLvg58SY",
+      "youtubeId": "UrIiLvg58SY",
+      "title": "More Than Words",
+      "artist": "Extreme",
+      "cover": "https://i.ytimg.com/vi/UrIiLvg58SY/hqdefault.jpg",
+      "views": 905000000,
+      "viral": true
+    },
+    {
+      "id": "asYxxtiWUyw",
+      "youtubeId": "asYxxtiWUyw",
+      "title": "Chogada With",
+      "artist": "Aayush Sharma",
+      "cover": "https://i.ytimg.com/vi/asYxxtiWUyw/hqdefault.jpg",
+      "views": 848000000
+    },
+    {
+      "id": "JkK8g6FMEXE",
+      "youtubeId": "JkK8g6FMEXE",
+      "title": "I Don't Want to Miss a Thing",
+      "artist": "Aerosmith",
+      "cover": "https://i.ytimg.com/vi/JkK8g6FMEXE/hqdefault.jpg",
+      "views": 785000000,
+      "viral": true
+    },
+    {
+      "id": "H7_yY3yr-jE",
+      "youtubeId": "H7_yY3yr-jE",
+      "title": "Illegal Weapon",
+      "artist": "Fresh Media Records",
+      "cover": "https://i.ytimg.com/vi/H7_yY3yr-jE/hqdefault.jpg",
+      "views": 783000000
+    },
+    {
+      "id": "0Gl2QnHNpkA",
+      "youtubeId": "0Gl2QnHNpkA",
+      "title": "As Long As You Love Me",
+      "artist": "Backstreet Boys",
+      "cover": "https://i.ytimg.com/vi/0Gl2QnHNpkA/hqdefault.jpg",
+      "views": 762000000,
+      "viral": true
+    },
+    {
+      "id": "jCEdTq3j-0U",
+      "youtubeId": "jCEdTq3j-0U",
+      "title": "Gallan Goodiyaan'",
+      "artist": "Dil Dhadakne Do",
+      "cover": "https://i.ytimg.com/vi/jCEdTq3j-0U/hqdefault.jpg",
+      "views": 722000000
+    },
+    {
+      "id": "FQS7i2z1CoA",
+      "youtubeId": "FQS7i2z1CoA",
+      "title": "Main Tera Boyfriend",
+      "artist": "Arijit S",
+      "cover": "https://i.ytimg.com/vi/FQS7i2z1CoA/hqdefault.jpg",
+      "views": 708000000
+    },
+    {
+      "id": "xWi8nDUjHGA",
+      "youtubeId": "xWi8nDUjHGA",
+      "title": "Hans Raj Hans",
+      "artist": "Ishers",
+      "cover": "https://i.ytimg.com/vi/xWi8nDUjHGA/hqdefault.jpg",
+      "views": 696000000
+    },
+    {
+      "id": "0bAVd9jJE2Q",
+      "youtubeId": "0bAVd9jJE2Q",
+      "title": "Aashiq Banaya Aapne",
+      "artist": "Himesh Reshammiya",
+      "cover": "https://i.ytimg.com/vi/0bAVd9jJE2Q/hqdefault.jpg",
+      "views": 690000000
+    },
+    {
+      "id": "C8kSrkz8Hz8",
+      "youtubeId": "C8kSrkz8Hz8",
+      "title": "Kamli",
+      "artist": "Katrina Kaif",
+      "cover": "https://i.ytimg.com/vi/C8kSrkz8Hz8/hqdefault.jpg",
+      "views": 687000000
+    },
+    {
+      "id": "KGn-erOG-Bs",
+      "youtubeId": "KGn-erOG-Bs",
+      "title": "LAAL PARI : Yo Yo Honey Singh",
+      "artist": "Sajid Nadiadwala",
+      "cover": "https://i.ytimg.com/vi/KGn-erOG-Bs/hqdefault.jpg",
+      "views": 684000000
+    },
+    {
+      "id": "pnMQLrS5sTE",
+      "youtubeId": "pnMQLrS5sTE",
+      "title": "Guru Randhawa: MADE IN INDIA",
+      "artist": "Bhushan Kumar",
+      "cover": "https://i.ytimg.com/vi/pnMQLrS5sTE/hqdefault.jpg",
+      "views": 682000000
+    },
+    {
+      "id": "rxMmistOjCA",
+      "youtubeId": "rxMmistOjCA",
+      "title": "Nachange Saari Raat",
+      "artist": "Pulkit Samrat",
+      "cover": "https://i.ytimg.com/vi/rxMmistOjCA/hqdefault.jpg",
+      "views": 675000000
+    },
+    {
+      "id": "r3Pr1_v7hsw",
+      "youtubeId": "r3Pr1_v7hsw",
+      "title": "Foreigner - I Want To Know What Love Is",
+      "artist": "RHINO",
+      "cover": "https://i.ytimg.com/vi/r3Pr1_v7hsw/hqdefault.jpg",
+      "views": 668000000,
+      "viral": true
+    },
+    {
+      "id": "z-ZEHL4Df-A",
+      "youtubeId": "z-ZEHL4Df-A",
+      "title": "Patola",
+      "artist": "Irrfan Khan",
+      "cover": "https://i.ytimg.com/vi/z-ZEHL4Df-A/hqdefault.jpg",
+      "views": 647000000
+    },
+    {
+      "id": "g4HDfqEWf6Y",
+      "youtubeId": "g4HDfqEWf6Y",
+      "title": "Oh Humsafar",
+      "artist": "Tony Kakkar",
+      "cover": "https://i.ytimg.com/vi/g4HDfqEWf6Y/hqdefault.jpg",
+      "views": 645000000
+    },
+    {
+      "id": "kZqH9Kfv6BI",
+      "youtubeId": "kZqH9Kfv6BI",
+      "title": "Radha - SOTY",
+      "artist": "Alia Bhatt",
+      "cover": "https://i.ytimg.com/vi/kZqH9Kfv6BI/hqdefault.jpg",
+      "views": 624000000
+    },
+    {
+      "id": "YuXLN23ZGQo",
+      "youtubeId": "YuXLN23ZGQo",
+      "title": "O Saathi",
+      "artist": "Baaghi 2",
+      "cover": "https://i.ytimg.com/vi/YuXLN23ZGQo/hqdefault.jpg",
+      "views": 620000000
+    },
+    {
+      "id": "dUaCEs3HfdI",
+      "youtubeId": "dUaCEs3HfdI",
+      "title": "Priyank Sharma",
+      "artist": "Sony Music India",
+      "cover": "https://i.ytimg.com/vi/dUaCEs3HfdI/hqdefault.jpg",
+      "views": 619000000
+    },
+    {
+      "id": "TvngY4unjn4",
+      "youtubeId": "TvngY4unjn4",
+      "title": "Exclusive: LOVE DOSE",
+      "artist": "Yo Yo Honey Singh",
+      "cover": "https://i.ytimg.com/vi/TvngY4unjn4/hqdefault.jpg",
+      "views": 605000000
+    },
+    {
+      "id": "WQnAxOQxQIU",
+      "youtubeId": "WQnAxOQxQIU",
+      "title": "Truly Madly Deeply",
+      "artist": "Savage Garden",
+      "cover": "https://i.ytimg.com/vi/WQnAxOQxQIU/hqdefault.jpg",
+      "views": 602000000,
+      "viral": true
+    },
+    {
+      "id": "uQ763VvqiEM",
+      "youtubeId": "uQ763VvqiEM",
+      "title": "Suit",
+      "artist": "Guru Randhawa Arjun",
+      "cover": "https://i.ytimg.com/vi/uQ763VvqiEM/hqdefault.jpg",
+      "views": 601000000
+    },
+    {
+      "id": "II2EO3Nw4m0",
+      "youtubeId": "II2EO3Nw4m0",
+      "title": "Pritam",
+      "artist": "Ranbir Kapoor",
+      "cover": "https://i.ytimg.com/vi/II2EO3Nw4m0/hqdefault.jpg",
+      "views": 571000000
+    },
+    {
+      "id": "zE7Pwgl6sLA",
+      "youtubeId": "zE7Pwgl6sLA",
+      "title": "Fevicol Se Full Video Song Dabangg 2 ★ Kareena Kapoor ★ Salman Khan",
+      "artist": "T-Series",
+      "cover": "https://i.ytimg.com/vi/zE7Pwgl6sLA/hqdefault.jpg",
+      "views": 555000000
+    },
+    {
+      "id": "MQM7CNoAsBI",
+      "youtubeId": "MQM7CNoAsBI",
+      "title": "Chikni Chameli",
+      "artist": "Katrina",
+      "cover": "https://i.ytimg.com/vi/MQM7CNoAsBI/hqdefault.jpg",
+      "views": 527000000
+    },
+    {
+      "id": "0WtRNGubWGA",
+      "youtubeId": "0WtRNGubWGA",
+      "title": "Balam Pichkari",
+      "artist": "Ranbir Kapoor",
+      "cover": "https://i.ytimg.com/vi/0WtRNGubWGA/hqdefault.jpg",
+      "views": 515000000
+    },
+    {
+      "id": "u2ah9tWTkmk",
+      "youtubeId": "u2ah9tWTkmk",
+      "title": "Ordinary",
+      "artist": "Alex Warren",
+      "cover": "https://i.ytimg.com/vi/u2ah9tWTkmk/hqdefault.jpg",
+      "views": 513000000,
+      "viral": true
+    },
+    {
+      "id": "SxTYjptEzZs",
+      "youtubeId": "SxTYjptEzZs",
+      "title": "Atif Aslam: Pehli Dafa",
+      "artist": "Ileana D’Cruz",
+      "cover": "https://i.ytimg.com/vi/SxTYjptEzZs/hqdefault.jpg",
+      "views": 511000000
+    },
+    {
+      "id": "Jyst8oIHOAY",
+      "youtubeId": "Jyst8oIHOAY",
+      "title": "Mercy - Badshah Feat. Lauren Gottlieb",
+      "artist": "Sony Music India",
+      "cover": "https://i.ytimg.com/vi/Jyst8oIHOAY/hqdefault.jpg",
+      "views": 506000000
+    },
+    {
+      "id": "iMdH_G4N9nY",
+      "youtubeId": "iMdH_G4N9nY",
+      "title": "Wakhra Swag",
+      "artist": "Navv Inder",
+      "cover": "https://i.ytimg.com/vi/iMdH_G4N9nY/hqdefault.jpg",
+      "views": 502000000
+    },
+    {
+      "id": "9LtJYw1eY30",
+      "youtubeId": "9LtJYw1eY30",
+      "title": "Kamariya",
+      "artist": "Aastha Gill",
+      "cover": "https://i.ytimg.com/vi/9LtJYw1eY30/hqdefault.jpg",
+      "views": 492000000
+    },
+    {
+      "id": "sQtnhwU2R9Y",
+      "youtubeId": "sQtnhwU2R9Y",
+      "title": "All of Me",
+      "artist": "John Legend",
+      "cover": "https://i.ytimg.com/vi/sQtnhwU2R9Y/hqdefault.jpg",
+      "views": 479000000,
+      "viral": true
+    },
+    {
+      "id": "ZTmF2v59CtI",
+      "youtubeId": "ZTmF2v59CtI",
+      "title": "Sheila Ki Jawani",
+      "artist": "Vishal Dadlani",
+      "cover": "https://i.ytimg.com/vi/ZTmF2v59CtI/hqdefault.jpg",
+      "views": 476000000
+    },
+    {
+      "id": "YmXJp4RtBCM",
+      "youtubeId": "YmXJp4RtBCM",
+      "title": "Proper Patola",
+      "artist": "Namaste England",
+      "cover": "https://i.ytimg.com/vi/YmXJp4RtBCM/hqdefault.jpg",
+      "views": 461000000
+    },
+    {
+      "id": "NvR60Wg9R7Q",
+      "youtubeId": "NvR60Wg9R7Q",
+      "title": "Bed Of Roses",
+      "artist": "Bon Jovi",
+      "cover": "https://i.ytimg.com/vi/NvR60Wg9R7Q/hqdefault.jpg",
+      "views": 456000000,
+      "viral": true
+    },
+    {
+      "id": "2ll4IA146YI",
+      "youtubeId": "2ll4IA146YI",
+      "title": "Hawa Hawa",
+      "artist": "Anil Kapoor",
+      "cover": "https://i.ytimg.com/vi/2ll4IA146YI/hqdefault.jpg",
+      "views": 454000000
+    },
+    {
+      "id": "K1uNjmxJQUo",
+      "youtubeId": "K1uNjmxJQUo",
+      "title": "Stickwitu ft. Avant",
+      "artist": "The Pussycat Dolls",
+      "cover": "https://i.ytimg.com/vi/K1uNjmxJQUo/hqdefault.jpg",
+      "views": 448000000,
+      "viral": true
+    }
+  ]
+}

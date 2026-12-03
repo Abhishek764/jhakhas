@@ -1,0 +1,493 @@
+{
+  "query": "bollywood item songs",
+  "reelsQuery": "instagram reels trending bollywood item songs",
+  "rankedBy": "views",
+  "sources": [
+    {
+      "id": "PLO7-VO1D0_6MnOoKQGmYNY2OoCOP3GRfm",
+      "title": "Hindi Songs Playlist - New Song & Song Playlist 2026 - Hindi Songs 2026",
+      "viral": true
+    },
+    {
+      "id": "PL3KQlqR2WuhNHZzAIyc4n7Gcsz7NbPAsl",
+      "title": "Bollywood 8D Songs | 8D Hindi Songs 2026 | Indian Songs",
+      "viral": true
+    },
+    {
+      "id": "PLT6st0WuOVr4Nx5ENbxhHbK_6iqFb4_Cu",
+      "title": "Trending Bollywood Hindi Songs",
+      "viral": true
+    },
+    {
+      "id": "PL60ePOZsuTnfbEUZJIuhx612Loyd8ilyD",
+      "title": "Bollywood Item Songs | Hottest Hits",
+      "viral": false
+    },
+    {
+      "id": "PLfWMFvmtaKfonVxFWl4W9zaCbIgoVIyqw",
+      "title": "Bollywood Item Songs | Hottest Hits",
+      "viral": false
+    },
+    {
+      "id": "PLkAhcGn8XD_yML-BgaPSar9pUx898cRjB",
+      "title": "Bollywood Item Songs 2026",
+      "viral": false
+    },
+    {
+      "id": "PLxyPvJsqnw4u4mc82X2R4A1ah85IZLgOo",
+      "title": "Best Bollywood Item Songs 2024 | Nora Fatehi & Trending Dance Hits",
+      "viral": false
+    }
+  ],
+  "tracks": [
+    {
+      "id": "roz9sXFkTuE",
+      "youtubeId": "roz9sXFkTuE",
+      "title": "Aaj Ki Raat",
+      "artist": "Stree 2",
+      "cover": "https://i.ytimg.com/vi/roz9sXFkTuE/hqdefault.jpg",
+      "views": 1000000000,
+      "viral": true
+    },
+    {
+      "id": "YyepU5ztLf4",
+      "youtubeId": "YyepU5ztLf4",
+      "title": "Shararat",
+      "artist": "Ranveer",
+      "cover": "https://i.ytimg.com/vi/YyepU5ztLf4/hqdefault.jpg",
+      "views": 989000000,
+      "viral": true
+    },
+    {
+      "id": "nFgsBxw-zWQ",
+      "youtubeId": "nFgsBxw-zWQ",
+      "title": "Aayi Nai",
+      "artist": "Shraddha Kapoor",
+      "cover": "https://i.ytimg.com/vi/nFgsBxw-zWQ/hqdefault.jpg",
+      "views": 917000000,
+      "viral": true
+    },
+    {
+      "id": "sUf2PtEZris",
+      "youtubeId": "sUf2PtEZris",
+      "title": "G-Spark",
+      "artist": "Sanju Rathod SR",
+      "cover": "https://i.ytimg.com/vi/sUf2PtEZris/hqdefault.jpg",
+      "views": 861000000,
+      "viral": true
+    },
+    {
+      "id": "BSJa1UytM8w",
+      "youtubeId": "BSJa1UytM8w",
+      "title": "Saiyaara Title",
+      "artist": "Ahaan Panday",
+      "cover": "https://i.ytimg.com/vi/BSJa1UytM8w/hqdefault.jpg",
+      "views": 796000000,
+      "viral": true
+    },
+    {
+      "id": "9mWdw-09dso",
+      "youtubeId": "9mWdw-09dso",
+      "title": "Dheeme Dheeme",
+      "artist": "Neha Sharma",
+      "cover": "https://i.ytimg.com/vi/9mWdw-09dso/hqdefault.jpg",
+      "views": 759000000,
+      "viral": true
+    },
+    {
+      "id": "HqUeSjsYLNU",
+      "youtubeId": "HqUeSjsYLNU",
+      "title": "Makhna - Drive",
+      "artist": "Sushant Singh Rajput",
+      "cover": "https://i.ytimg.com/vi/HqUeSjsYLNU/hqdefault.jpg",
+      "views": 693000000,
+      "viral": true
+    },
+    {
+      "id": "6wNFJIbTxNk",
+      "youtubeId": "6wNFJIbTxNk",
+      "title": "Batla House: O SAKI SAKI",
+      "artist": "Nora Fatehi",
+      "cover": "https://i.ytimg.com/vi/6wNFJIbTxNk/hqdefault.jpg",
+      "views": 636000000,
+      "viral": true
+    },
+    {
+      "id": "ZZ86YrRjIOs",
+      "youtubeId": "ZZ86YrRjIOs",
+      "title": "Ramjhol Bole Gi",
+      "artist": "Masoom Sharma",
+      "cover": "https://i.ytimg.com/vi/ZZ86YrRjIOs/hqdefault.jpg",
+      "views": 596000000,
+      "viral": true
+    },
+    {
+      "id": "FZLadzn5i6Q",
+      "youtubeId": "FZLadzn5i6Q",
+      "title": "Uyi Amma - Azaad",
+      "artist": "Aaman D",
+      "cover": "https://i.ytimg.com/vi/FZLadzn5i6Q/hqdefault.jpg",
+      "views": 570000000,
+      "viral": true
+    },
+    {
+      "id": "lBvbNxiVmZA",
+      "youtubeId": "lBvbNxiVmZA",
+      "title": "Raanjhan",
+      "artist": "Kriti Sanon",
+      "cover": "https://i.ytimg.com/vi/lBvbNxiVmZA/hqdefault.jpg",
+      "views": 569000000,
+      "viral": true
+    },
+    {
+      "id": "n5WnMJ0J6qA",
+      "youtubeId": "n5WnMJ0J6qA",
+      "title": "GOA BEACH - Neha Kakkar",
+      "artist": "Aditya Narayan",
+      "cover": "https://i.ytimg.com/vi/n5WnMJ0J6qA/hqdefault.jpg",
+      "views": 559000000,
+      "viral": true
+    },
+    {
+      "id": "hHuG7FIKgtc",
+      "youtubeId": "hHuG7FIKgtc",
+      "title": "Faheem Abdullah",
+      "artist": "Artiste First",
+      "cover": "https://i.ytimg.com/vi/hHuG7FIKgtc/hqdefault.jpg",
+      "views": 519000000,
+      "viral": true
+    },
+    {
+      "id": "RLzC55ai0eo",
+      "youtubeId": "RLzC55ai0eo",
+      "title": "Dulquer Salmaan",
+      "artist": "Aditya Sharma",
+      "cover": "https://i.ytimg.com/vi/RLzC55ai0eo/hqdefault.jpg",
+      "views": 519000000,
+      "viral": true
+    },
+    {
+      "id": "ilNt2bikxDI",
+      "youtubeId": "ilNt2bikxDI",
+      "title": "JO TUM MERE HO",
+      "artist": "Anuv Jain",
+      "cover": "https://i.ytimg.com/vi/ilNt2bikxDI/hqdefault.jpg",
+      "views": 487000000,
+      "viral": true
+    },
+    {
+      "id": "tOM-nWPcR4U",
+      "youtubeId": "tOM-nWPcR4U",
+      "title": "Illuminati",
+      "artist": "Sushin Shyam",
+      "cover": "https://i.ytimg.com/vi/tOM-nWPcR4U/hqdefault.jpg",
+      "views": 469000000,
+      "viral": true
+    },
+    {
+      "id": "X7WXHhokylc",
+      "youtubeId": "X7WXHhokylc",
+      "title": "Tere Vaaste",
+      "artist": "Vicky Kaushal",
+      "cover": "https://i.ytimg.com/vi/X7WXHhokylc/hqdefault.jpg",
+      "views": 437000000,
+      "viral": true
+    },
+    {
+      "id": "-YlmnPh-6rE",
+      "youtubeId": "-YlmnPh-6rE",
+      "title": "For A Reason Karan Aujla",
+      "artist": "Rehaan Records",
+      "cover": "https://i.ytimg.com/vi/-YlmnPh-6rE/hqdefault.jpg",
+      "views": 408000000,
+      "viral": true
+    },
+    {
+      "id": "GX9x62kFsVU",
+      "youtubeId": "GX9x62kFsVU",
+      "title": "Gehra Hua",
+      "artist": "Ranveer Singh",
+      "cover": "https://i.ytimg.com/vi/GX9x62kFsVU/hqdefault.jpg",
+      "views": 404000000,
+      "viral": true
+    },
+    {
+      "id": "vB0V3iCSzQw",
+      "youtubeId": "vB0V3iCSzQw",
+      "title": "\"azul\" Mv",
+      "artist": "Guru Randhawa",
+      "cover": "https://i.ytimg.com/vi/vB0V3iCSzQw/hqdefault.jpg",
+      "views": 398000000,
+      "viral": true
+    },
+    {
+      "id": "87JIOAX3njM",
+      "youtubeId": "87JIOAX3njM",
+      "title": "What Jhumka?",
+      "artist": "Saregama Music",
+      "cover": "https://i.ytimg.com/vi/87JIOAX3njM/hqdefault.jpg",
+      "views": 345000000,
+      "viral": true
+    },
+    {
+      "id": "aRNfSqsgrgE",
+      "youtubeId": "aRNfSqsgrgE",
+      "title": "Sheesha",
+      "artist": "Mitta Ror Swara Verma",
+      "cover": "https://i.ytimg.com/vi/aRNfSqsgrgE/hqdefault.jpg",
+      "views": 343000000,
+      "viral": true
+    },
+    {
+      "id": "zqGW6x_5N0k",
+      "youtubeId": "zqGW6x_5N0k",
+      "title": "Animal: Arjan Vailly",
+      "artist": "Bhupinder B",
+      "cover": "https://i.ytimg.com/vi/zqGW6x_5N0k/hqdefault.jpg",
+      "views": 339000000,
+      "viral": true
+    },
+    {
+      "id": "NW6Dgax2d6I",
+      "youtubeId": "NW6Dgax2d6I",
+      "title": "Sahiba Jasleen Royal",
+      "artist": "Jasleen Royal",
+      "cover": "https://i.ytimg.com/vi/NW6Dgax2d6I/hqdefault.jpg",
+      "views": 314000000,
+      "viral": true
+    },
+    {
+      "id": "cUmUOb7j3dc",
+      "youtubeId": "cUmUOb7j3dc",
+      "title": "Dhun",
+      "artist": "Ahaan Panday",
+      "cover": "https://i.ytimg.com/vi/cUmUOb7j3dc/hqdefault.jpg",
+      "views": 308000000,
+      "viral": true
+    },
+    {
+      "id": "bP8ATWCvqzw",
+      "youtubeId": "bP8ATWCvqzw",
+      "title": "Anuv Jain X Lost Stories - Arz Kiya Hai",
+      "artist": "Coke Studio Bharat",
+      "cover": "https://i.ytimg.com/vi/bP8ATWCvqzw/hqdefault.jpg",
+      "views": 307000000,
+      "viral": true
+    },
+    {
+      "id": "OzI9M74IfR0",
+      "youtubeId": "OzI9M74IfR0",
+      "title": "Yimmy Yimmy - Tayc",
+      "artist": "Shreya Ghoshal",
+      "cover": "https://i.ytimg.com/vi/OzI9M74IfR0/hqdefault.jpg",
+      "views": 301000000,
+      "viral": true
+    },
+    {
+      "id": "iAtoZar5W58",
+      "youtubeId": "iAtoZar5W58",
+      "title": "Aaya Sher",
+      "artist": "The Paradise",
+      "cover": "https://i.ytimg.com/vi/iAtoZar5W58/hqdefault.jpg",
+      "views": 293000000,
+      "viral": true
+    },
+    {
+      "id": "gkds6yVdDLI",
+      "youtubeId": "gkds6yVdDLI",
+      "title": "Paon Ki Jutti - Jyoti Nooran",
+      "artist": "Isha Malviya",
+      "cover": "https://i.ytimg.com/vi/gkds6yVdDLI/hqdefault.jpg",
+      "views": 282000000,
+      "viral": true
+    },
+    {
+      "id": "r_lxE7kF0Fo",
+      "youtubeId": "r_lxE7kF0Fo",
+      "title": "Bol Kaffara Kya Hoga - Ek Deewane Ki Deewaniyat",
+      "artist": "Harshvardhan",
+      "cover": "https://i.ytimg.com/vi/r_lxE7kF0Fo/hqdefault.jpg",
+      "views": 260000000,
+      "viral": true
+    },
+    {
+      "id": "vVDp1ulBKIk",
+      "youtubeId": "vVDp1ulBKIk",
+      "title": "Chikiri Chikiri",
+      "artist": "Ram Charan",
+      "cover": "https://i.ytimg.com/vi/vVDp1ulBKIk/hqdefault.jpg",
+      "views": 257000000,
+      "viral": true
+    },
+    {
+      "id": "3Cp2QTBZAFQ",
+      "youtubeId": "3Cp2QTBZAFQ",
+      "title": "Finding Her",
+      "artist": "Karan Maini",
+      "cover": "https://i.ytimg.com/vi/3Cp2QTBZAFQ/hqdefault.jpg",
+      "views": 245000000,
+      "viral": true
+    },
+    {
+      "id": "yrjDEU9F1bw",
+      "youtubeId": "yrjDEU9F1bw",
+      "title": "Bairi Virat, Miss Parul",
+      "artist": "Jhoom Rajasthan",
+      "cover": "https://i.ytimg.com/vi/yrjDEU9F1bw/hqdefault.jpg",
+      "views": 231000000,
+      "viral": true
+    },
+    {
+      "id": "k3g_WjLCsXM",
+      "youtubeId": "k3g_WjLCsXM",
+      "title": "Laapataa Ladies",
+      "artist": "Sajni : Arijit Singh",
+      "cover": "https://i.ytimg.com/vi/k3g_WjLCsXM/hqdefault.jpg",
+      "views": 228000000,
+      "viral": true
+    },
+    {
+      "id": "TVbI55pDdaI",
+      "youtubeId": "TVbI55pDdaI",
+      "title": "Tu Hain Toh",
+      "artist": "Mr.",
+      "cover": "https://i.ytimg.com/vi/TVbI55pDdaI/hqdefault.jpg",
+      "views": 226000000,
+      "viral": true
+    },
+    {
+      "id": "szvt1vD0Uug",
+      "youtubeId": "szvt1vD0Uug",
+      "title": "LEO - Naa Ready",
+      "artist": "Thalapathy Vijay",
+      "cover": "https://i.ytimg.com/vi/szvt1vD0Uug/hqdefault.jpg",
+      "views": 226000000,
+      "viral": true
+    },
+    {
+      "id": "WJP1HWB21EI",
+      "youtubeId": "WJP1HWB21EI",
+      "title": "KALLA SOHNA NAI - Neha Kakkar",
+      "artist": "Asim Riaz",
+      "cover": "https://i.ytimg.com/vi/WJP1HWB21EI/hqdefault.jpg",
+      "views": 225000000,
+      "viral": true
+    },
+    {
+      "id": "nDjloeIB3Pc",
+      "youtubeId": "nDjloeIB3Pc",
+      "title": "Sitaare",
+      "artist": "Agastya Nanda",
+      "cover": "https://i.ytimg.com/vi/nDjloeIB3Pc/hqdefault.jpg",
+      "views": 224000000,
+      "viral": true
+    },
+    {
+      "id": "Zlqf9cuaOBw",
+      "youtubeId": "Zlqf9cuaOBw",
+      "title": "Dunki Drop 5: O Maahi",
+      "artist": "Shah Rukh Khan",
+      "cover": "https://i.ytimg.com/vi/Zlqf9cuaOBw/hqdefault.jpg",
+      "views": 218000000,
+      "viral": true
+    },
+    {
+      "id": "vpzitzyMRwc",
+      "youtubeId": "vpzitzyMRwc",
+      "title": "Saaho: Enni Soni",
+      "artist": "Prabhas",
+      "cover": "https://i.ytimg.com/vi/vpzitzyMRwc/hqdefault.jpg",
+      "views": 214000000,
+      "viral": true
+    },
+    {
+      "id": "KgpnfT5bgLY",
+      "youtubeId": "KgpnfT5bgLY",
+      "title": "Jana Nayagan – Thalapathy Kacheri",
+      "artist": "Thalapathy Vijay",
+      "cover": "https://i.ytimg.com/vi/KgpnfT5bgLY/hqdefault.jpg",
+      "views": 205000000,
+      "viral": true
+    },
+    {
+      "id": "3u6lLWGjFLY",
+      "youtubeId": "3u6lLWGjFLY",
+      "title": "Naina",
+      "artist": "Diljit Dosanjh",
+      "cover": "https://i.ytimg.com/vi/3u6lLWGjFLY/hqdefault.jpg",
+      "views": 204000000,
+      "viral": true
+    },
+    {
+      "id": "QHdajZktFEU",
+      "youtubeId": "QHdajZktFEU",
+      "title": "बांगडी",
+      "artist": "Sanju Rathod SR",
+      "cover": "https://i.ytimg.com/vi/QHdajZktFEU/hqdefault.jpg",
+      "views": 202000000,
+      "viral": true
+    },
+    {
+      "id": "co4EBYZZhg4",
+      "youtubeId": "co4EBYZZhg4",
+      "title": "Choli Ke Peeche",
+      "artist": "@diljitdosanjh",
+      "cover": "https://i.ytimg.com/vi/co4EBYZZhg4/hqdefault.jpg",
+      "views": 194000000,
+      "viral": true
+    },
+    {
+      "id": "ZhhBlQC_5N8",
+      "youtubeId": "ZhhBlQC_5N8",
+      "title": "Sahiba Lyrics - Aditya Rikhari • saahiba, aaye ghar kaahe na",
+      "artist": "Vibe Bird",
+      "cover": "https://i.ytimg.com/vi/ZhhBlQC_5N8/hqdefault.jpg",
+      "views": 193000000,
+      "viral": true
+    },
+    {
+      "id": "ckkrXYU-pi0",
+      "youtubeId": "ckkrXYU-pi0",
+      "title": "Wah Wai Wahh",
+      "artist": "Neha Kakkar",
+      "cover": "https://i.ytimg.com/vi/ckkrXYU-pi0/hqdefault.jpg",
+      "views": 175000000,
+      "viral": true
+    },
+    {
+      "id": "9i1dXa13CxA",
+      "youtubeId": "9i1dXa13CxA",
+      "title": "Navjit B",
+      "artist": "SunnyV",
+      "cover": "https://i.ytimg.com/vi/9i1dXa13CxA/hqdefault.jpg",
+      "views": 174000000,
+      "viral": true
+    },
+    {
+      "id": "rMfugUZD2dA",
+      "youtubeId": "rMfugUZD2dA",
+      "title": "Dekhha Tenu",
+      "artist": "Mr.",
+      "cover": "https://i.ytimg.com/vi/rMfugUZD2dA/hqdefault.jpg",
+      "views": 171000000,
+      "viral": true
+    },
+    {
+      "id": "_wMsvhz8YSk",
+      "youtubeId": "_wMsvhz8YSk",
+      "title": "Subha Hone Na De",
+      "artist": "Pritam",
+      "cover": "https://i.ytimg.com/vi/_wMsvhz8YSk/hqdefault.jpg",
+      "views": 171000000
+    },
+    {
+      "id": "8qCVXCFREkQ",
+      "youtubeId": "8qCVXCFREkQ",
+      "title": "Ishq Jalakar - Karvaan",
+      "artist": "Ranveer Singh",
+      "cover": "https://i.ytimg.com/vi/8qCVXCFREkQ/hqdefault.jpg",
+      "views": 158000000,
+      "viral": true
+    }
+  ]
+}
