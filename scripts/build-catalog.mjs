@@ -308,7 +308,7 @@ async function main() {
   const jobs = [];
   for (const category of categories) {
     for (const sub of category.subs) {
-      if (!sub.query && !sub.viralOnly && !sub.playlists && sub.source !== "local") continue;
+      if (!sub.query && !sub.viralOnly && !sub.playlists) continue;
       const key = `${category.slug}/${sub.slug}`;
       if (filter && filter !== category.slug && filter !== key) continue;
       const file = path.join(OUT_DIR, category.slug, `${sub.slug}.json`);

@@ -2,10 +2,10 @@
  * The whole catalog: 13 vibes, each with its own look and its own shelf of
  * sub-categories. Every sub-category is one Top-50 tape.
  *
- * `query` is what scripts/build-catalog.mjs searches YouTube for (playlists
- * only); the first big enough public playlist becomes that sub-category's
- * tape in src/data/catalog/<category>/<sub>.json. A sub-category with
- * `source: "local"` plays src/data/tracks.json instead.
+ * scripts/build-catalog.mjs builds each tape into
+ * src/data/catalog/<category>/<sub>.json: songs from the pinned `playlists`,
+ * from Reels searches and from playlists found by `query`, pooled, deduped
+ * and cut to the 50 most viewed.
  */
 
 import type { ComponentProps } from "react";
@@ -69,7 +69,6 @@ export type SubCategory = {
   hint: string;
   /** YouTube playlist search used by scripts/build-catalog.mjs. */
   query?: string;
-  source?: "local";
   /** false: no Reels-trending songs mixed in (a single artist's catalogue). */
   reels?: boolean;
   /** Regex (case-insensitive) of titles to leave out, e.g. fan edits. */

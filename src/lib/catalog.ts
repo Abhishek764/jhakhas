@@ -3,7 +3,6 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import type { Category, SubCategory } from "@/data/categories";
 import type { Track } from "@/data/types";
-import localTracks from "@/data/tracks.json";
 
 type TapeFile = { tracks: Track[]; playlistId?: string; playlistTitle?: string };
 
@@ -42,15 +41,10 @@ async function readTapeFile(category: Category, sub: SubCategory): Promise<Track
 
 /**
  * The Top 50 for one sub-category, or an empty list if it hasn't been built
- * yet. Tapes are ranked by YouTube views when the catalog is built; a local
- * tape (source: "local") adds tracks.json after its catalog songs.
+ * yet. Tapes are ranked by YouTube views when the catalog is built.
  */
 export async function loadTape(category: Category, sub: SubCategory): Promise<Track[]> {
-  const built = await readTapeFile(category, sub);
-  if (sub.source !== "local") return built.slice(0, 50);
-  const seen = new Set(built.map((t) => t.youtubeId));
-  const own = (localTracks as Track[]).filter((t) => !seen.has(t.youtubeId));
-  return [...built, ...own].slice(0, 50);
+  return (await readTapeFile(category, sub)).slice(0, 50);
 }
 
 export type TapeSummary = { count: number; covers: string[] };
