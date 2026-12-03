@@ -1,9 +1,17 @@
 {
   "name": "jhakhas",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
-  "description": "Jhakhas: pick a vibe, get a Top 50. Gen Z categories for desi ears.",
+  "description": "Desi music by Gen Z vibe: pick a vibe, pick a tape, play its top 50 by YouTube views.",
   "license": "MIT",
+  "homepage": "https://jhakhas-fm.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Abhishek764/jhakhas.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Abhishek764/jhakhas/issues"
+  },
   "engines": {
     "node": ">=20.9"
   },
