@@ -1,0 +1,490 @@
+{
+  "query": "english love songs",
+  "reelsQuery": "instagram reels trending english love songs",
+  "rankedBy": "views",
+  "sources": [
+    {
+      "id": "PL3-sRm8xAzY8LhlTyJ2uf-EcQSm_vzSqw",
+      "title": "Love Songs 2026 - Romantic English Songs - English Love Songs",
+      "viral": true
+    },
+    {
+      "id": "PLdSCVZbBP-Pzqy3sqjuhJU7bfXmzgUx40",
+      "title": "INSTAGRAM REELS - TRENDING SONGS 2026 | VIRAL REELS SONGS | NEW VIRAL REELS HITS",
+      "viral": true
+    },
+    {
+      "id": "PLMCcUbO--M9QW9cf-QtnKSeWOnY_x_Y5d",
+      "title": "Top Songs Instagram 2026 | Instagram Reels Hits | Trending Songs | Top Playlist",
+      "viral": true
+    },
+    {
+      "id": "PLZzyUfYacyoIla0zSWQqNXuaYUOIIY6BX",
+      "title": "Love Songs 2025 - Best Pop and Indie Love Songs (Updated Weekly 2025)",
+      "viral": false
+    },
+    {
+      "id": "PLDIoUOhQQPlXzhp-83rECoLaV6BwFtNC4",
+      "title": "English Songs with Lyrics - English Songs 2026 - Songs with lyrics",
+      "viral": false
+    },
+    {
+      "id": "PLK8eO9itnhzdBaYl-QtVMFzagf4Aa4FmF",
+      "title": "New Songs 2025, 2026 Playlist - English Songs with Lyrics",
+      "viral": false
+    },
+    {
+      "id": "PLT6PotohNt-d427MsUIHi16PwdW3vyEPQ",
+      "title": "Taylor Swift But Love Songs",
+      "viral": false
+    }
+  ],
+  "tracks": [
+    {
+      "id": "JGwWNGJdvx8",
+      "youtubeId": "JGwWNGJdvx8",
+      "title": "Shape of You",
+      "artist": "Ed Sheeran",
+      "cover": "https://i.ytimg.com/vi/JGwWNGJdvx8/hqdefault.jpg",
+      "views": 6800000000,
+      "viral": true
+    },
+    {
+      "id": "2Vv-BfVoq4g",
+      "youtubeId": "2Vv-BfVoq4g",
+      "title": "Perfect",
+      "artist": "Ed Sheeran",
+      "cover": "https://i.ytimg.com/vi/2Vv-BfVoq4g/hqdefault.jpg",
+      "views": 4200000000,
+      "viral": true
+    },
+    {
+      "id": "34Na4j8AVgA",
+      "youtubeId": "34Na4j8AVgA",
+      "title": "Starboy ft. Daft Punk",
+      "artist": "The Weeknd",
+      "cover": "https://i.ytimg.com/vi/34Na4j8AVgA/hqdefault.jpg",
+      "views": 2800000000,
+      "viral": true
+    },
+    {
+      "id": "450p7goxZqg",
+      "youtubeId": "450p7goxZqg",
+      "title": "All of Me",
+      "artist": "John Legend",
+      "cover": "https://i.ytimg.com/vi/450p7goxZqg/hqdefault.jpg",
+      "views": 2700000000,
+      "viral": true
+    },
+    {
+      "id": "ekr2nIex040",
+      "youtubeId": "ekr2nIex040",
+      "title": "ROSÉ & Bruno Mars - APT",
+      "artist": "ROSÉ",
+      "cover": "https://i.ytimg.com/vi/ekr2nIex040/hqdefault.jpg",
+      "views": 2700000000,
+      "viral": true
+    },
+    {
+      "id": "lWA2pjMjpBs",
+      "youtubeId": "lWA2pjMjpBs",
+      "title": "Diamonds",
+      "artist": "Rihanna",
+      "cover": "https://i.ytimg.com/vi/lWA2pjMjpBs/hqdefault.jpg",
+      "views": 2600000000,
+      "viral": true
+    },
+    {
+      "id": "PMivT7MJ41M",
+      "youtubeId": "PMivT7MJ41M",
+      "title": "That’s What I Like",
+      "artist": "Bruno Mars",
+      "cover": "https://i.ytimg.com/vi/PMivT7MJ41M/hqdefault.jpg",
+      "views": 2500000000,
+      "viral": true
+    },
+    {
+      "id": "AJtDXIazrMo",
+      "youtubeId": "AJtDXIazrMo",
+      "title": "Love Me Like You Do",
+      "artist": "Ellie Goulding",
+      "cover": "https://i.ytimg.com/vi/AJtDXIazrMo/hqdefault.jpg",
+      "views": 2400000000,
+      "viral": true
+    },
+    {
+      "id": "eVTXPUF4Oz4",
+      "youtubeId": "eVTXPUF4Oz4",
+      "title": "In The End - Linkin Park",
+      "artist": "Linkin Park",
+      "cover": "https://i.ytimg.com/vi/eVTXPUF4Oz4/hqdefault.jpg",
+      "views": 2300000000,
+      "viral": true
+    },
+    {
+      "id": "Pkh8UtuejGw",
+      "youtubeId": "Pkh8UtuejGw",
+      "title": "Señorita",
+      "artist": "Shawn Mendes, Camila Cabello",
+      "cover": "https://i.ytimg.com/vi/Pkh8UtuejGw/hqdefault.jpg",
+      "views": 2000000000,
+      "viral": true
+    },
+    {
+      "id": "kPa7bsKwL-c",
+      "youtubeId": "kPa7bsKwL-c",
+      "title": "Die With A Smile",
+      "artist": "Lady Gaga, Bruno Mars",
+      "cover": "https://i.ytimg.com/vi/kPa7bsKwL-c/hqdefault.jpg",
+      "views": 1900000000,
+      "viral": true
+    },
+    {
+      "id": "bo_efYhYU2A",
+      "youtubeId": "bo_efYhYU2A",
+      "title": "Shallow",
+      "artist": "Lady Gaga, Bradley Cooper",
+      "cover": "https://i.ytimg.com/vi/bo_efYhYU2A/hqdefault.jpg",
+      "views": 1800000000,
+      "viral": true
+    },
+    {
+      "id": "yebNIHKAC4A",
+      "youtubeId": "yebNIHKAC4A",
+      "title": "Golden",
+      "artist": "KPop Demon Hunters",
+      "cover": "https://i.ytimg.com/vi/yebNIHKAC4A/hqdefault.jpg",
+      "views": 1800000000,
+      "viral": true
+    },
+    {
+      "id": "OMOGaugKpzs",
+      "youtubeId": "OMOGaugKpzs",
+      "title": "Every Breath You Take",
+      "artist": "The Police",
+      "cover": "https://i.ytimg.com/vi/OMOGaugKpzs/hqdefault.jpg",
+      "views": 1800000000,
+      "viral": true
+    },
+    {
+      "id": "bESGLojNYSo",
+      "youtubeId": "bESGLojNYSo",
+      "title": "Poker Face",
+      "artist": "Lady Gaga",
+      "cover": "https://i.ytimg.com/vi/bESGLojNYSo/hqdefault.jpg",
+      "views": 1800000000,
+      "viral": true
+    },
+    {
+      "id": "VuNIsY6JdUw",
+      "youtubeId": "VuNIsY6JdUw",
+      "title": "You Belong With Me",
+      "artist": "Taylor Swift",
+      "cover": "https://i.ytimg.com/vi/VuNIsY6JdUw/hqdefault.jpg",
+      "views": 1700000000
+    },
+    {
+      "id": "V1bFr2SWP1I",
+      "youtubeId": "V1bFr2SWP1I",
+      "title": "OFFICIAL Somewhere over the Rainbow - Israel \"IZ\" Kamakawiwoʻole",
+      "artist": "Mountain Apple Company Inc",
+      "cover": "https://i.ytimg.com/vi/V1bFr2SWP1I/hqdefault.jpg",
+      "views": 1600000000,
+      "viral": true
+    },
+    {
+      "id": "XFkzRNyygfk",
+      "youtubeId": "XFkzRNyygfk",
+      "title": "Creep",
+      "artist": "Radiohead",
+      "cover": "https://i.ytimg.com/vi/XFkzRNyygfk/hqdefault.jpg",
+      "views": 1600000000,
+      "viral": true
+    },
+    {
+      "id": "yKNxeF4KMsY",
+      "youtubeId": "yKNxeF4KMsY",
+      "title": "Yellow",
+      "artist": "Coldplay",
+      "cover": "https://i.ytimg.com/vi/yKNxeF4KMsY/hqdefault.jpg",
+      "views": 1300000000,
+      "viral": true
+    },
+    {
+      "id": "SlPhMPnQ58k",
+      "youtubeId": "SlPhMPnQ58k",
+      "title": "Memories",
+      "artist": "Maroon 5",
+      "cover": "https://i.ytimg.com/vi/SlPhMPnQ58k/hqdefault.jpg",
+      "views": 1200000000,
+      "viral": true
+    },
+    {
+      "id": "Oa_RSwwpPaA",
+      "youtubeId": "Oa_RSwwpPaA",
+      "title": "Beautiful Things",
+      "artist": "Benson Boone",
+      "cover": "https://i.ytimg.com/vi/Oa_RSwwpPaA/hqdefault.jpg",
+      "views": 1100000000,
+      "viral": true
+    },
+    {
+      "id": "H5v3kku4y6Q",
+      "youtubeId": "H5v3kku4y6Q",
+      "title": "As It Was",
+      "artist": "Harry Styles",
+      "cover": "https://i.ytimg.com/vi/H5v3kku4y6Q/hqdefault.jpg",
+      "views": 1000000000,
+      "viral": true
+    },
+    {
+      "id": "V9PVRfjEBTI",
+      "youtubeId": "V9PVRfjEBTI",
+      "title": "BIRDS OF A FEATHER",
+      "artist": "Billie Eilish",
+      "cover": "https://i.ytimg.com/vi/V9PVRfjEBTI/hqdefault.jpg",
+      "views": 1000000000,
+      "viral": true
+    },
+    {
+      "id": "GCdwKhTtNNw",
+      "youtubeId": "GCdwKhTtNNw",
+      "title": "Sweater Weather",
+      "artist": "The Neighbourhood",
+      "cover": "https://i.ytimg.com/vi/GCdwKhTtNNw/hqdefault.jpg",
+      "views": 1000000000,
+      "viral": true
+    },
+    {
+      "id": "nyuo9-OjNNg",
+      "youtubeId": "nyuo9-OjNNg",
+      "title": "I Wanna Be Yours",
+      "artist": "Official Arctic Monkeys",
+      "cover": "https://i.ytimg.com/vi/nyuo9-OjNNg/hqdefault.jpg",
+      "views": 1000000000,
+      "viral": true
+    },
+    {
+      "id": "dvgZkm1xWPE",
+      "youtubeId": "dvgZkm1xWPE",
+      "title": "Viva La Vida",
+      "artist": "Coldplay",
+      "cover": "https://i.ytimg.com/vi/dvgZkm1xWPE/hqdefault.jpg",
+      "views": 1000000000,
+      "viral": true
+    },
+    {
+      "id": "-CmadmM5cOk",
+      "youtubeId": "-CmadmM5cOk",
+      "title": "Style",
+      "artist": "Taylor Swift",
+      "cover": "https://i.ytimg.com/vi/-CmadmM5cOk/hqdefault.jpg",
+      "views": 978000000
+    },
+    {
+      "id": "nIjVuRTm-dc",
+      "youtubeId": "nIjVuRTm-dc",
+      "title": "She Will Be Loved",
+      "artist": "Maroon 5",
+      "cover": "https://i.ytimg.com/vi/nIjVuRTm-dc/hqdefault.jpg",
+      "views": 910000000,
+      "viral": true
+    },
+    {
+      "id": "g5qU7p7yOY8",
+      "youtubeId": "g5qU7p7yOY8",
+      "title": "Love Me Harder",
+      "artist": "Ariana Grande, The Weeknd",
+      "cover": "https://i.ytimg.com/vi/g5qU7p7yOY8/hqdefault.jpg",
+      "views": 903000000,
+      "viral": true
+    },
+    {
+      "id": "qU9mHegkTc4",
+      "youtubeId": "qU9mHegkTc4",
+      "title": "505",
+      "artist": "Official Arctic Monkeys",
+      "cover": "https://i.ytimg.com/vi/qU9mHegkTc4/hqdefault.jpg",
+      "views": 886000000,
+      "viral": true
+    },
+    {
+      "id": "nmjdaBaZe8Y",
+      "youtubeId": "nmjdaBaZe8Y",
+      "title": "With You",
+      "artist": "Chris Brown",
+      "cover": "https://i.ytimg.com/vi/nmjdaBaZe8Y/hqdefault.jpg",
+      "views": 883000000,
+      "viral": true
+    },
+    {
+      "id": "n-D1EB74Ckg",
+      "youtubeId": "n-D1EB74Ckg",
+      "title": "Come & Get It",
+      "artist": "Selena Gomez",
+      "cover": "https://i.ytimg.com/vi/n-D1EB74Ckg/hqdefault.jpg",
+      "views": 849000000,
+      "viral": true
+    },
+    {
+      "id": "8xg3vE8Ie_E",
+      "youtubeId": "8xg3vE8Ie_E",
+      "title": "Love Story",
+      "artist": "Taylor Swift",
+      "cover": "https://i.ytimg.com/vi/8xg3vE8Ie_E/hqdefault.jpg",
+      "views": 838000000
+    },
+    {
+      "id": "NdYWuo9OFAw",
+      "youtubeId": "NdYWuo9OFAw",
+      "title": "Iris",
+      "artist": "Goo Goo Dolls",
+      "cover": "https://i.ytimg.com/vi/NdYWuo9OFAw/hqdefault.jpg",
+      "views": 837000000,
+      "viral": true
+    },
+    {
+      "id": "JQbjS0_ZfJ0",
+      "youtubeId": "JQbjS0_ZfJ0",
+      "title": "All The Stars",
+      "artist": "Kendrick Lamar, SZA",
+      "cover": "https://i.ytimg.com/vi/JQbjS0_ZfJ0/hqdefault.jpg",
+      "views": 786000000,
+      "viral": true
+    },
+    {
+      "id": "YQ-qToZUybM",
+      "youtubeId": "YQ-qToZUybM",
+      "title": "Die For You",
+      "artist": "The Weeknd, Ariana Grande",
+      "cover": "https://i.ytimg.com/vi/YQ-qToZUybM/hqdefault.jpg",
+      "views": 728000000
+    },
+    {
+      "id": "eVli-tstM5E",
+      "youtubeId": "eVli-tstM5E",
+      "title": "Espresso",
+      "artist": "Sabrina Carpenter",
+      "cover": "https://i.ytimg.com/vi/eVli-tstM5E/hqdefault.jpg",
+      "views": 721000000,
+      "viral": true
+    },
+    {
+      "id": "U2waT9TxPU0",
+      "youtubeId": "U2waT9TxPU0",
+      "title": "Low (feat. T-Pain)",
+      "artist": "Flo Rida",
+      "cover": "https://i.ytimg.com/vi/U2waT9TxPU0/hqdefault.jpg",
+      "views": 684000000,
+      "viral": true
+    },
+    {
+      "id": "GxldQ9eX2wo",
+      "youtubeId": "GxldQ9eX2wo",
+      "title": "Until I Found You",
+      "artist": "Stephen Sanchez",
+      "cover": "https://i.ytimg.com/vi/GxldQ9eX2wo/hqdefault.jpg",
+      "views": 670000000,
+      "viral": true
+    },
+    {
+      "id": "QU9c0053UAU",
+      "youtubeId": "QU9c0053UAU",
+      "title": "정국 (Jung Kook) 'Seven (feat. Latto)' Official MV",
+      "artist": "HYBE LABELS",
+      "cover": "https://i.ytimg.com/vi/QU9c0053UAU/hqdefault.jpg",
+      "views": 666000000,
+      "viral": true
+    },
+    {
+      "id": "ZmDBbnmKpqQ",
+      "youtubeId": "ZmDBbnmKpqQ",
+      "title": "drivers license",
+      "artist": "Olivia Rodrigo",
+      "cover": "https://i.ytimg.com/vi/ZmDBbnmKpqQ/hqdefault.jpg",
+      "views": 649000000,
+      "viral": true
+    },
+    {
+      "id": "koJlIGDImiU",
+      "youtubeId": "koJlIGDImiU",
+      "title": "Hero",
+      "artist": "Enrique Iglesias",
+      "cover": "https://i.ytimg.com/vi/koJlIGDImiU/hqdefault.jpg",
+      "views": 648000000,
+      "viral": true
+    },
+    {
+      "id": "wagn8Wrmzuc",
+      "youtubeId": "wagn8Wrmzuc",
+      "title": "Judas",
+      "artist": "Lady Gaga",
+      "cover": "https://i.ytimg.com/vi/wagn8Wrmzuc/hqdefault.jpg",
+      "views": 618000000,
+      "viral": true
+    },
+    {
+      "id": "ko70cExuzZM",
+      "youtubeId": "ko70cExuzZM",
+      "title": "The Fate of Ophelia",
+      "artist": "Taylor Swift",
+      "cover": "https://i.ytimg.com/vi/ko70cExuzZM/hqdefault.jpg",
+      "views": 596000000,
+      "viral": true
+    },
+    {
+      "id": "pjTj-_55WZ8",
+      "youtubeId": "pjTj-_55WZ8",
+      "title": "These Days (feat. Jess Glynne, Macklemore & Dan Caplen)",
+      "artist": "Rudimental",
+      "cover": "https://i.ytimg.com/vi/pjTj-_55WZ8/hqdefault.jpg",
+      "views": 556000000,
+      "viral": true
+    },
+    {
+      "id": "9gWIIIr2Asw",
+      "youtubeId": "9gWIIIr2Asw",
+      "title": "Lose Control (The Village Sessions)",
+      "artist": "Teddy Swims",
+      "cover": "https://i.ytimg.com/vi/9gWIIIr2Asw/hqdefault.jpg",
+      "views": 553000000,
+      "viral": true
+    },
+    {
+      "id": "H58vbez_m4E",
+      "youtubeId": "H58vbez_m4E",
+      "title": "Not Like Us",
+      "artist": "Kendrick Lamar",
+      "cover": "https://i.ytimg.com/vi/H58vbez_m4E/hqdefault.jpg",
+      "views": 524000000,
+      "viral": true
+    },
+    {
+      "id": "KtlgYxa6BMU",
+      "youtubeId": "KtlgYxa6BMU",
+      "title": "The Night We Met",
+      "artist": "Lord Huron",
+      "cover": "https://i.ytimg.com/vi/KtlgYxa6BMU/hqdefault.jpg",
+      "views": 517000000,
+      "viral": true
+    },
+    {
+      "id": "u2ah9tWTkmk",
+      "youtubeId": "u2ah9tWTkmk",
+      "title": "Ordinary",
+      "artist": "Alex Warren",
+      "cover": "https://i.ytimg.com/vi/u2ah9tWTkmk/hqdefault.jpg",
+      "views": 513000000,
+      "viral": true
+    },
+    {
+      "id": "f1r0XZLNlGQ",
+      "youtubeId": "f1r0XZLNlGQ",
+      "title": "One Of The Girls",
+      "artist": "The Weeknd, JENNIE & Lily Rose Depp",
+      "cover": "https://i.ytimg.com/vi/f1r0XZLNlGQ/hqdefault.jpg",
+      "views": 502000000,
+      "viral": true
+    }
+  ]
+}

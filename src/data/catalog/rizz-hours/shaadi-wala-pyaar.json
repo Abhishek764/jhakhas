@@ -1,0 +1,458 @@
+{
+  "query": "romantic wedding songs bollywood",
+  "reelsQuery": "instagram reels trending romantic wedding bollywood songs",
+  "rankedBy": "views",
+  "sources": [
+    {
+      "id": "PL-DoPbz30Cwa2VGU__RhoWG2vJxWEQpsB",
+      "title": "Best Pre-Wedding Teasers & Love Stories 2026 | Cinematic Indian Weddings",
+      "viral": true
+    },
+    {
+      "id": "PLFFyMei_d85XtKpbefBYEKfRtYcttsjyh",
+      "title": "Punjabi Love Songs 2026 Most Romantic Collection Of Punjabi Songs 2026",
+      "viral": true
+    },
+    {
+      "id": "PLLGzCf1Fv0JGnuEyaXTSLMRxGSO63ZUXT",
+      "title": "Romantic Song 2026 Punjabi - Popular Punjabi Music 2026 Romantic Playlist (Best Punjabi Romantic Songs 2026)",
+      "viral": true
+    },
+    {
+      "id": "PLgaVoMglkXkyNob8YDW9WFC5GgI3YmtiE",
+      "title": "Bollywood Wedding Love Songs 💍 | Mehndi & Sangeet Playlist | Romantic Celebration Hits",
+      "viral": false
+    },
+    {
+      "id": "PLVBIyo62BVlOqWIGmL4cf-e8ArT41UC1Z",
+      "title": "90s wedding songs",
+      "viral": false
+    },
+    {
+      "id": "PLx-w3AV6zlXc9_Lb7XCu9pUqKwx5Ks-gT",
+      "title": "Indian Wedding Songs",
+      "viral": false
+    },
+    {
+      "id": "PLYmK3JHhP4fdCl2NVP30MFIAQMFXVeBCG",
+      "title": "Wedding songs bollywood (part 1)",
+      "viral": false
+    }
+  ],
+  "tracks": [
+    {
+      "id": "6qBdQzPnw4E",
+      "youtubeId": "6qBdQzPnw4E",
+      "title": "Dil Laga Liya Maine Tumse Pyaar Karke",
+      "artist": "Alka Yagnik",
+      "cover": "https://i.ytimg.com/vi/6qBdQzPnw4E/hqdefault.jpg",
+      "views": 1300000000
+    },
+    {
+      "id": "8LZgzAZ2lpQ",
+      "youtubeId": "8LZgzAZ2lpQ",
+      "title": "Abhi Toh Party Shuru Hui Hai'",
+      "artist": "Sonam Kapoor",
+      "cover": "https://i.ytimg.com/vi/8LZgzAZ2lpQ/hqdefault.jpg",
+      "views": 1300000000
+    },
+    {
+      "id": "k4yXQkG2s1E",
+      "youtubeId": "k4yXQkG2s1E",
+      "title": "Baar Baar Dekho",
+      "artist": "Sidharth M",
+      "cover": "https://i.ytimg.com/vi/k4yXQkG2s1E/hqdefault.jpg",
+      "views": 1200000000
+    },
+    {
+      "id": "dZ0fwJojhrs",
+      "youtubeId": "dZ0fwJojhrs",
+      "title": "Guru Randhawa: Lahore Bhushan Kumar",
+      "artist": "T-Series",
+      "cover": "https://i.ytimg.com/vi/dZ0fwJojhrs/hqdefault.jpg",
+      "views": 1100000000
+    },
+    {
+      "id": "5Eqb_-j3FDA",
+      "youtubeId": "5Eqb_-j3FDA",
+      "title": "Coke Studio",
+      "artist": "Season 14",
+      "cover": "https://i.ytimg.com/vi/5Eqb_-j3FDA/hqdefault.jpg",
+      "views": 1000000000,
+      "viral": true
+    },
+    {
+      "id": "zpsVpnvFfZQ",
+      "youtubeId": "zpsVpnvFfZQ",
+      "title": "Chittiyaan Kalaiyaan'",
+      "artist": "Meet Bros Anjjan",
+      "cover": "https://i.ytimg.com/vi/zpsVpnvFfZQ/hqdefault.jpg",
+      "views": 1000000000,
+      "viral": true
+    },
+    {
+      "id": "2eliQ_KR8yA",
+      "youtubeId": "2eliQ_KR8yA",
+      "title": "Khaab",
+      "artist": "Parmish Verma",
+      "cover": "https://i.ytimg.com/vi/2eliQ_KR8yA/hqdefault.jpg",
+      "views": 1000000000,
+      "viral": true
+    },
+    {
+      "id": "YPohR_9v6HA",
+      "youtubeId": "YPohR_9v6HA",
+      "title": "Titliaan",
+      "artist": "Harrdy Sandhu",
+      "cover": "https://i.ytimg.com/vi/YPohR_9v6HA/hqdefault.jpg",
+      "views": 1000000000,
+      "viral": true
+    },
+    {
+      "id": "bPk9bSvQQoc",
+      "youtubeId": "bPk9bSvQQoc",
+      "title": "PREM RATAN DHAN PAYO' Title",
+      "artist": "Salman Khan",
+      "cover": "https://i.ytimg.com/vi/bPk9bSvQQoc/hqdefault.jpg",
+      "views": 1000000000
+    },
+    {
+      "id": "IBvg3WeqP1U",
+      "youtubeId": "IBvg3WeqP1U",
+      "title": "Udit Narayan",
+      "artist": "Amitabh",
+      "cover": "https://i.ytimg.com/vi/IBvg3WeqP1U/hqdefault.jpg",
+      "views": 1000000000
+    },
+    {
+      "id": "qpIdoaaPa6U",
+      "youtubeId": "qpIdoaaPa6U",
+      "title": "Jeene Laga Hoon Lyrical - Ramaiya Vastavaiya",
+      "artist": "Girish Kumar",
+      "cover": "https://i.ytimg.com/vi/qpIdoaaPa6U/hqdefault.jpg",
+      "views": 1000000000
+    },
+    {
+      "id": "1YBl3Zbt80A",
+      "youtubeId": "1YBl3Zbt80A",
+      "title": "Badri Ki Dulhania",
+      "artist": "Varun",
+      "cover": "https://i.ytimg.com/vi/1YBl3Zbt80A/hqdefault.jpg",
+      "views": 1000000000
+    },
+    {
+      "id": "2nBJ_FFQuLI",
+      "youtubeId": "2nBJ_FFQuLI",
+      "title": "Mere Rashke Qamar Tu Ne Pehli Nazar (UNFAK) Remix By Junaid Asghar @Irfan Malik",
+      "artist": "Irfan Malik",
+      "cover": "https://i.ytimg.com/vi/2nBJ_FFQuLI/hqdefault.jpg",
+      "views": 912000000
+    },
+    {
+      "id": "V5En3Ks3OjE",
+      "youtubeId": "V5En3Ks3OjE",
+      "title": "Kaka New",
+      "artist": "Single Track Studio",
+      "cover": "https://i.ytimg.com/vi/V5En3Ks3OjE/hqdefault.jpg",
+      "views": 877000000,
+      "viral": true
+    },
+    {
+      "id": "asYxxtiWUyw",
+      "youtubeId": "asYxxtiWUyw",
+      "title": "Chogada With",
+      "artist": "Aayush Sharma",
+      "cover": "https://i.ytimg.com/vi/asYxxtiWUyw/hqdefault.jpg",
+      "views": 848000000
+    },
+    {
+      "id": "ggJMQHltiQc",
+      "youtubeId": "ggJMQHltiQc",
+      "title": "Diamond",
+      "artist": "Gurnam Bhullar",
+      "cover": "https://i.ytimg.com/vi/ggJMQHltiQc/hqdefault.jpg",
+      "views": 788000000,
+      "viral": true
+    },
+    {
+      "id": "H7_yY3yr-jE",
+      "youtubeId": "H7_yY3yr-jE",
+      "title": "Illegal Weapon",
+      "artist": "Fresh Media Records",
+      "cover": "https://i.ytimg.com/vi/H7_yY3yr-jE/hqdefault.jpg",
+      "views": 783000000
+    },
+    {
+      "id": "TYaNfLLOLNY",
+      "youtubeId": "TYaNfLLOLNY",
+      "title": "Baarish Ki Jaaye",
+      "artist": "B Praak Nawazuddin Siddiqui",
+      "cover": "https://i.ytimg.com/vi/TYaNfLLOLNY/hqdefault.jpg",
+      "views": 739000000,
+      "viral": true
+    },
+    {
+      "id": "jCEdTq3j-0U",
+      "youtubeId": "jCEdTq3j-0U",
+      "title": "Gallan Goodiyaan'",
+      "artist": "Dil Dhadakne Do",
+      "cover": "https://i.ytimg.com/vi/jCEdTq3j-0U/hqdefault.jpg",
+      "views": 722000000
+    },
+    {
+      "id": "AEIVhBS6baE",
+      "youtubeId": "AEIVhBS6baE",
+      "title": "Gerua - Shah Rukh Khan",
+      "artist": "Arijit Singh",
+      "cover": "https://i.ytimg.com/vi/AEIVhBS6baE/hqdefault.jpg",
+      "views": 701000000
+    },
+    {
+      "id": "VuG7ge_8I2Y",
+      "youtubeId": "VuG7ge_8I2Y",
+      "title": "Maan Meri Jaan",
+      "artist": "Champagne Talk",
+      "cover": "https://i.ytimg.com/vi/VuG7ge_8I2Y/hqdefault.jpg",
+      "views": 696000000,
+      "viral": true
+    },
+    {
+      "id": "C8kSrkz8Hz8",
+      "youtubeId": "C8kSrkz8Hz8",
+      "title": "Kamli",
+      "artist": "Katrina Kaif",
+      "cover": "https://i.ytimg.com/vi/C8kSrkz8Hz8/hqdefault.jpg",
+      "views": 687000000
+    },
+    {
+      "id": "B2aHXbnu9dI",
+      "youtubeId": "B2aHXbnu9dI",
+      "title": "Main Agar Saamne",
+      "artist": "Abhijeet",
+      "cover": "https://i.ytimg.com/vi/B2aHXbnu9dI/hqdefault.jpg",
+      "views": 638000000
+    },
+    {
+      "id": "8XtXLVylOoU",
+      "youtubeId": "8XtXLVylOoU",
+      "title": "Alka Yagnik",
+      "artist": "Shah Rukh Khan",
+      "cover": "https://i.ytimg.com/vi/8XtXLVylOoU/hqdefault.jpg",
+      "views": 632000000
+    },
+    {
+      "id": "1jjDs69WWUQ",
+      "youtubeId": "1jjDs69WWUQ",
+      "title": "Lal Dupatta",
+      "artist": "Salman Khan",
+      "cover": "https://i.ytimg.com/vi/1jjDs69WWUQ/hqdefault.jpg",
+      "views": 630000000
+    },
+    {
+      "id": "kZqH9Kfv6BI",
+      "youtubeId": "kZqH9Kfv6BI",
+      "title": "Radha - SOTY",
+      "artist": "Alia Bhatt",
+      "cover": "https://i.ytimg.com/vi/kZqH9Kfv6BI/hqdefault.jpg",
+      "views": 624000000
+    },
+    {
+      "id": "dUaCEs3HfdI",
+      "youtubeId": "dUaCEs3HfdI",
+      "title": "Priyank Sharma",
+      "artist": "Sony Music India",
+      "cover": "https://i.ytimg.com/vi/dUaCEs3HfdI/hqdefault.jpg",
+      "views": 619000000
+    },
+    {
+      "id": "WlWlGlvN4L4",
+      "youtubeId": "WlWlGlvN4L4",
+      "title": "Ladki Badi Anjani Hai",
+      "artist": "Shah Rukh Khan",
+      "cover": "https://i.ytimg.com/vi/WlWlGlvN4L4/hqdefault.jpg",
+      "views": 615000000
+    },
+    {
+      "id": "uQ763VvqiEM",
+      "youtubeId": "uQ763VvqiEM",
+      "title": "Suit",
+      "artist": "Guru Randhawa Arjun",
+      "cover": "https://i.ytimg.com/vi/uQ763VvqiEM/hqdefault.jpg",
+      "views": 601000000
+    },
+    {
+      "id": "h6lHUn20J5g",
+      "youtubeId": "h6lHUn20J5g",
+      "title": "Deewani Mastani",
+      "artist": "Deepika Padukone",
+      "cover": "https://i.ytimg.com/vi/h6lHUn20J5g/hqdefault.jpg",
+      "views": 597000000
+    },
+    {
+      "id": "NwdQx2P_ytk",
+      "youtubeId": "NwdQx2P_ytk",
+      "title": "Jaani",
+      "artist": "Arvindr Khaira",
+      "cover": "https://i.ytimg.com/vi/NwdQx2P_ytk/hqdefault.jpg",
+      "views": 585000000,
+      "viral": true
+    },
+    {
+      "id": "rTuxUAuJRyY",
+      "youtubeId": "rTuxUAuJRyY",
+      "title": "Tera Hone Laga Hoon Lyrical - Ajab Prem Ki Ghazab Kahani",
+      "artist": "Ranbir",
+      "cover": "https://i.ytimg.com/vi/rTuxUAuJRyY/hqdefault.jpg",
+      "views": 585000000
+    },
+    {
+      "id": "rCoPr8UwRMc",
+      "youtubeId": "rCoPr8UwRMc",
+      "title": "Waalian : Harnoor Gifty",
+      "artist": "The Kidd",
+      "cover": "https://i.ytimg.com/vi/rCoPr8UwRMc/hqdefault.jpg",
+      "views": 576000000,
+      "viral": true
+    },
+    {
+      "id": "BE8_rNJOQ-0",
+      "youtubeId": "BE8_rNJOQ-0",
+      "title": "Shah Rukh Khan",
+      "artist": "Udit Narayan",
+      "cover": "https://i.ytimg.com/vi/BE8_rNJOQ-0/hqdefault.jpg",
+      "views": 573000000
+    },
+    {
+      "id": "caEfgyFv4SM",
+      "youtubeId": "caEfgyFv4SM",
+      "title": "Chhote Chhote Bhaiyon Ke Bade Bhaiyya - Hum Saath Saath Hain - Bollywood Wedding",
+      "artist": "Rajshri",
+      "cover": "https://i.ytimg.com/vi/caEfgyFv4SM/hqdefault.jpg",
+      "views": 567000000
+    },
+    {
+      "id": "AKH6ZNSnWOA",
+      "youtubeId": "AKH6ZNSnWOA",
+      "title": "SUNIYAN SUNIYAN Juss x MixSingh",
+      "artist": "MixSingh",
+      "cover": "https://i.ytimg.com/vi/AKH6ZNSnWOA/hqdefault.jpg",
+      "views": 550000000,
+      "viral": true
+    },
+    {
+      "id": "RX3Xenjc-GE",
+      "youtubeId": "RX3Xenjc-GE",
+      "title": "Odhani Odh Ke Nachu",
+      "artist": "Salman Khan",
+      "cover": "https://i.ytimg.com/vi/RX3Xenjc-GE/hqdefault.jpg",
+      "views": 534000000
+    },
+    {
+      "id": "MQM7CNoAsBI",
+      "youtubeId": "MQM7CNoAsBI",
+      "title": "Chikni Chameli",
+      "artist": "Katrina",
+      "cover": "https://i.ytimg.com/vi/MQM7CNoAsBI/hqdefault.jpg",
+      "views": 527000000
+    },
+    {
+      "id": "cWMxCE2HTag",
+      "youtubeId": "cWMxCE2HTag",
+      "title": "Softly Karan Aujla",
+      "artist": "Karan Aujla",
+      "cover": "https://i.ytimg.com/vi/cWMxCE2HTag/hqdefault.jpg",
+      "views": 517000000,
+      "viral": true
+    },
+    {
+      "id": "0WtRNGubWGA",
+      "youtubeId": "0WtRNGubWGA",
+      "title": "Balam Pichkari",
+      "artist": "Ranbir Kapoor",
+      "cover": "https://i.ytimg.com/vi/0WtRNGubWGA/hqdefault.jpg",
+      "views": 515000000
+    },
+    {
+      "id": "Umqb9KENgmk",
+      "youtubeId": "Umqb9KENgmk",
+      "title": "Tum Hi Ho Aashiqui 2 Full Song With",
+      "artist": "T-Series",
+      "cover": "https://i.ytimg.com/vi/Umqb9KENgmk/hqdefault.jpg",
+      "views": 514000000
+    },
+    {
+      "id": "Jyst8oIHOAY",
+      "youtubeId": "Jyst8oIHOAY",
+      "title": "Mercy - Badshah Feat. Lauren Gottlieb",
+      "artist": "Sony Music India",
+      "cover": "https://i.ytimg.com/vi/Jyst8oIHOAY/hqdefault.jpg",
+      "views": 506000000
+    },
+    {
+      "id": "iMdH_G4N9nY",
+      "youtubeId": "iMdH_G4N9nY",
+      "title": "Wakhra Swag",
+      "artist": "Navv Inder",
+      "cover": "https://i.ytimg.com/vi/iMdH_G4N9nY/hqdefault.jpg",
+      "views": 502000000
+    },
+    {
+      "id": "9LtJYw1eY30",
+      "youtubeId": "9LtJYw1eY30",
+      "title": "Kamariya",
+      "artist": "Aastha Gill",
+      "cover": "https://i.ytimg.com/vi/9LtJYw1eY30/hqdefault.jpg",
+      "views": 492000000
+    },
+    {
+      "id": "-bNwqXvMuB8",
+      "youtubeId": "-bNwqXvMuB8",
+      "title": "Mehndi Laga Ke Rakhna",
+      "artist": "Shah Rukh Khan",
+      "cover": "https://i.ytimg.com/vi/-bNwqXvMuB8/hqdefault.jpg",
+      "views": 489000000
+    },
+    {
+      "id": "-lDmXk8pBNI",
+      "youtubeId": "-lDmXk8pBNI",
+      "title": "Kisi Se Tum Pyar Karo",
+      "artist": "Sadromanticsongs",
+      "cover": "https://i.ytimg.com/vi/-lDmXk8pBNI/hqdefault.jpg",
+      "views": 487000000
+    },
+    {
+      "id": "v6eMKfr8qEY",
+      "youtubeId": "v6eMKfr8qEY",
+      "title": "Asees Kaur",
+      "artist": "Ishtar Punjabi",
+      "cover": "https://i.ytimg.com/vi/v6eMKfr8qEY/hqdefault.jpg",
+      "views": 485000000,
+      "viral": true
+    },
+    {
+      "id": "BukHiHrbFpA",
+      "youtubeId": "BukHiHrbFpA",
+      "title": "Rabb Kare Tujhko Bhi",
+      "artist": "Salman Khan",
+      "cover": "https://i.ytimg.com/vi/BukHiHrbFpA/hqdefault.jpg",
+      "views": 483000000
+    },
+    {
+      "id": "2lfETGiIDf8",
+      "youtubeId": "2lfETGiIDf8",
+      "title": "Darling",
+      "artist": "Adaab Kharoud",
+      "cover": "https://i.ytimg.com/vi/2lfETGiIDf8/hqdefault.jpg",
+      "views": 473000000,
+      "viral": true
+    },
+    {
+      "id": "0tjVtYtZ384",
+      "youtubeId": "0tjVtYtZ384",
+      "title": "Maine Payal Hai Chhankai",
+      "artist": "Falguni Pathak",
+      "cover": "https://i.ytimg.com/vi/0tjVtYtZ384/hqdefault.jpg",
+      "views": 473000000
+    }
+  ]
+}
