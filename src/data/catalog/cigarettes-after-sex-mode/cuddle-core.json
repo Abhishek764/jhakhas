@@ -1,0 +1,468 @@
+{
+  "query": "cuddle songs slow romantic indie playlist",
+  "reelsQuery": "instagram reels trending cuddle slow romantic indie songs",
+  "rankedBy": "views",
+  "sources": [
+    {
+      "id": "PLZzyUfYacyoIla0zSWQqNXuaYUOIIY6BX",
+      "title": "Love Songs 2025 - Best Pop and Indie Love Songs (Updated Weekly 2025)",
+      "viral": true
+    },
+    {
+      "id": "PLgzTt0k8mXzE6H9DDgiY7Pd8pKZteis48",
+      "title": "Best Love Songs and Romantic Songs - Spotify Playlist 2026",
+      "viral": true
+    },
+    {
+      "id": "PLatBjuCC2J-UcII0bmguAbzK3C2We_Kl4",
+      "title": "Car Playlist songs for Gen Z-Alpha",
+      "viral": true
+    },
+    {
+      "id": "PLxZHtuv5hUL8t9vgt_R3VbdSn2kPXZLts",
+      "title": "Cozy Fall 2026 - Best Songs for Rainy Days 2026 Playlist (Warm and Cozy Music 2026)",
+      "viral": false
+    },
+    {
+      "id": "PLinS5uF49IBqNvkIBlLUg8rYPLOb21Z0U",
+      "title": "Chill Alternative Rock Music Playlist - Chill Out Alternative Songs (Updated 2026)",
+      "viral": false
+    },
+    {
+      "id": "PL3-sRm8xAzY-v_i64uZfriFSPYHnQd8Vl",
+      "title": "Breakup Songs 2026 - Heartbreak Songs - Sad Song 2026",
+      "viral": false
+    },
+    {
+      "id": "PLj1lzMuovjRy-WbyMjqbeFA8QwjXstgLC",
+      "title": "Bedroom Lofi Music - Lofi for Making Love (Slow Jams Lofi)",
+      "viral": false
+    }
+  ],
+  "tracks": [
+    {
+      "id": "OPf0YbXqDm0",
+      "youtubeId": "OPf0YbXqDm0",
+      "title": "Uptown Funk ft. Bruno Mars",
+      "artist": "Mark Ronson",
+      "cover": "https://i.ytimg.com/vi/OPf0YbXqDm0/hqdefault.jpg",
+      "views": 5900000000
+    },
+    {
+      "id": "3AtDnEC4zak",
+      "youtubeId": "3AtDnEC4zak",
+      "title": "We Don't Talk Anymore (feat. Selena Gomez)",
+      "artist": "Charlie Puth",
+      "cover": "https://i.ytimg.com/vi/3AtDnEC4zak/hqdefault.jpg",
+      "views": 3600000000,
+      "viral": true
+    },
+    {
+      "id": "2vjPBrBU-TM",
+      "youtubeId": "2vjPBrBU-TM",
+      "title": "Chandelier",
+      "artist": "Sia",
+      "cover": "https://i.ytimg.com/vi/2vjPBrBU-TM/hqdefault.jpg",
+      "views": 2900000000
+    },
+    {
+      "id": "lY2yjAdbvdQ",
+      "youtubeId": "lY2yjAdbvdQ",
+      "title": "Treat You Better",
+      "artist": "Shawn Mendes",
+      "cover": "https://i.ytimg.com/vi/lY2yjAdbvdQ/hqdefault.jpg",
+      "views": 2800000000,
+      "viral": true
+    },
+    {
+      "id": "V1Pl8CzNzCw",
+      "youtubeId": "V1Pl8CzNzCw",
+      "title": "lovely",
+      "artist": "Billie Eilish, Khalid",
+      "cover": "https://i.ytimg.com/vi/V1Pl8CzNzCw/hqdefault.jpg",
+      "views": 2500000000
+    },
+    {
+      "id": "AJtDXIazrMo",
+      "youtubeId": "AJtDXIazrMo",
+      "title": "Love Me Like You Do",
+      "artist": "Ellie Goulding",
+      "cover": "https://i.ytimg.com/vi/AJtDXIazrMo/hqdefault.jpg",
+      "views": 2400000000,
+      "viral": true
+    },
+    {
+      "id": "tt2k8PGm-TI",
+      "youtubeId": "tt2k8PGm-TI",
+      "title": "Dusk Till Dawn ft. Sia",
+      "artist": "ZAYN",
+      "cover": "https://i.ytimg.com/vi/tt2k8PGm-TI/hqdefault.jpg",
+      "views": 2400000000,
+      "viral": true
+    },
+    {
+      "id": "Pkh8UtuejGw",
+      "youtubeId": "Pkh8UtuejGw",
+      "title": "Señorita",
+      "artist": "Shawn Mendes, Camila Cabello",
+      "cover": "https://i.ytimg.com/vi/Pkh8UtuejGw/hqdefault.jpg",
+      "views": 2000000000,
+      "viral": true
+    },
+    {
+      "id": "kPa7bsKwL-c",
+      "youtubeId": "kPa7bsKwL-c",
+      "title": "Die With A Smile",
+      "artist": "Lady Gaga, Bruno Mars",
+      "cover": "https://i.ytimg.com/vi/kPa7bsKwL-c/hqdefault.jpg",
+      "views": 1900000000,
+      "viral": true
+    },
+    {
+      "id": "0yW7w8F2TVA",
+      "youtubeId": "0yW7w8F2TVA",
+      "title": "Say You Won't Let Go",
+      "artist": "James Arthur",
+      "cover": "https://i.ytimg.com/vi/0yW7w8F2TVA/hqdefault.jpg",
+      "views": 1900000000
+    },
+    {
+      "id": "bnVUHWCynig",
+      "youtubeId": "bnVUHWCynig",
+      "title": "Halo",
+      "artist": "Beyoncé",
+      "cover": "https://i.ytimg.com/vi/bnVUHWCynig/hqdefault.jpg",
+      "views": 1800000000,
+      "viral": true
+    },
+    {
+      "id": "nfs8NYg7yQM",
+      "youtubeId": "nfs8NYg7yQM",
+      "title": "Attention",
+      "artist": "Charlie Puth",
+      "cover": "https://i.ytimg.com/vi/nfs8NYg7yQM/hqdefault.jpg",
+      "views": 1800000000,
+      "viral": true
+    },
+    {
+      "id": "oyEuk8j8imI",
+      "youtubeId": "oyEuk8j8imI",
+      "title": "Love Yourself (PURPOSE : The Movement)",
+      "artist": "Justin Bieber",
+      "cover": "https://i.ytimg.com/vi/oyEuk8j8imI/hqdefault.jpg",
+      "views": 1800000000,
+      "viral": true
+    },
+    {
+      "id": "bo_efYhYU2A",
+      "youtubeId": "bo_efYhYU2A",
+      "title": "Shallow",
+      "artist": "Lady Gaga, Bradley Cooper",
+      "cover": "https://i.ytimg.com/vi/bo_efYhYU2A/hqdefault.jpg",
+      "views": 1800000000
+    },
+    {
+      "id": "UqyT8IEBkvY",
+      "youtubeId": "UqyT8IEBkvY",
+      "title": "24K Magic",
+      "artist": "Bruno Mars",
+      "cover": "https://i.ytimg.com/vi/UqyT8IEBkvY/hqdefault.jpg",
+      "views": 1800000000
+    },
+    {
+      "id": "QJO3ROT-A4E",
+      "youtubeId": "QJO3ROT-A4E",
+      "title": "What Makes You Beautiful",
+      "artist": "One Direction",
+      "cover": "https://i.ytimg.com/vi/QJO3ROT-A4E/hqdefault.jpg",
+      "views": 1700000000,
+      "viral": true
+    },
+    {
+      "id": "7QU1nvuxaMA",
+      "youtubeId": "7QU1nvuxaMA",
+      "title": "Like a Stone",
+      "artist": "Audioslave",
+      "cover": "https://i.ytimg.com/vi/7QU1nvuxaMA/hqdefault.jpg",
+      "views": 1600000000
+    },
+    {
+      "id": "QYh6mYIJG2Y",
+      "youtubeId": "QYh6mYIJG2Y",
+      "title": "7 rings",
+      "artist": "Ariana Grande",
+      "cover": "https://i.ytimg.com/vi/QYh6mYIJG2Y/hqdefault.jpg",
+      "views": 1600000000
+    },
+    {
+      "id": "dT2owtxkU8k",
+      "youtubeId": "dT2owtxkU8k",
+      "title": "There's Nothing Holdin' Me Back",
+      "artist": "Shawn Mendes",
+      "cover": "https://i.ytimg.com/vi/dT2owtxkU8k/hqdefault.jpg",
+      "views": 1500000000,
+      "viral": true
+    },
+    {
+      "id": "nSDgHBxUbVQ",
+      "youtubeId": "nSDgHBxUbVQ",
+      "title": "Photograph",
+      "artist": "Ed Sheeran",
+      "cover": "https://i.ytimg.com/vi/nSDgHBxUbVQ/hqdefault.jpg",
+      "views": 1500000000,
+      "viral": true
+    },
+    {
+      "id": "xwtdhWltSIg",
+      "youtubeId": "xwtdhWltSIg",
+      "title": "Losing My Religion",
+      "artist": "R.E.M.",
+      "cover": "https://i.ytimg.com/vi/xwtdhWltSIg/hqdefault.jpg",
+      "views": 1400000000
+    },
+    {
+      "id": "zABLecsR5UE",
+      "youtubeId": "zABLecsR5UE",
+      "title": "Someone You Loved",
+      "artist": "Lewis Capaldi",
+      "cover": "https://i.ytimg.com/vi/zABLecsR5UE/hqdefault.jpg",
+      "views": 1400000000
+    },
+    {
+      "id": "1lyu1KKwC74",
+      "youtubeId": "1lyu1KKwC74",
+      "title": "Bitter Sweet Symphony",
+      "artist": "The Verve",
+      "cover": "https://i.ytimg.com/vi/1lyu1KKwC74/hqdefault.jpg",
+      "views": 1300000000
+    },
+    {
+      "id": "tg00YEETFzg",
+      "youtubeId": "tg00YEETFzg",
+      "title": "We Found Love ft. Calvin Harris",
+      "artist": "Rihanna",
+      "cover": "https://i.ytimg.com/vi/tg00YEETFzg/hqdefault.jpg",
+      "views": 1200000000,
+      "viral": true
+    },
+    {
+      "id": "MwpMEbgC7DA",
+      "youtubeId": "MwpMEbgC7DA",
+      "title": "Another Love",
+      "artist": "Tom Odell",
+      "cover": "https://i.ytimg.com/vi/MwpMEbgC7DA/hqdefault.jpg",
+      "views": 1200000000,
+      "viral": true
+    },
+    {
+      "id": "1ekZEVeXwek",
+      "youtubeId": "1ekZEVeXwek",
+      "title": "Into You",
+      "artist": "Ariana Grande",
+      "cover": "https://i.ytimg.com/vi/1ekZEVeXwek/hqdefault.jpg",
+      "views": 1200000000,
+      "viral": true
+    },
+    {
+      "id": "SlPhMPnQ58k",
+      "youtubeId": "SlPhMPnQ58k",
+      "title": "Memories",
+      "artist": "Maroon 5",
+      "cover": "https://i.ytimg.com/vi/SlPhMPnQ58k/hqdefault.jpg",
+      "views": 1200000000
+    },
+    {
+      "id": "ZAfAud_M_mg",
+      "youtubeId": "ZAfAud_M_mg",
+      "title": "Without Me",
+      "artist": "Halsey",
+      "cover": "https://i.ytimg.com/vi/ZAfAud_M_mg/hqdefault.jpg",
+      "views": 1200000000
+    },
+    {
+      "id": "6GUm5g8SG4o",
+      "youtubeId": "6GUm5g8SG4o",
+      "title": "R. City - Locked Away ft. Adam Levine",
+      "artist": "Rock City",
+      "cover": "https://i.ytimg.com/vi/6GUm5g8SG4o/hqdefault.jpg",
+      "views": 1100000000,
+      "viral": true
+    },
+    {
+      "id": "Oa_RSwwpPaA",
+      "youtubeId": "Oa_RSwwpPaA",
+      "title": "Beautiful Things",
+      "artist": "Benson Boone",
+      "cover": "https://i.ytimg.com/vi/Oa_RSwwpPaA/hqdefault.jpg",
+      "views": 1100000000
+    },
+    {
+      "id": "3AyMjyHu1bA",
+      "youtubeId": "3AyMjyHu1bA",
+      "title": "Intentions (Official Video ) ft. Quavo",
+      "artist": "Justin Bieber",
+      "cover": "https://i.ytimg.com/vi/3AyMjyHu1bA/hqdefault.jpg",
+      "views": 1000000000,
+      "viral": true
+    },
+    {
+      "id": "V9PVRfjEBTI",
+      "youtubeId": "V9PVRfjEBTI",
+      "title": "BIRDS OF A FEATHER",
+      "artist": "Billie Eilish",
+      "cover": "https://i.ytimg.com/vi/V9PVRfjEBTI/hqdefault.jpg",
+      "views": 1000000000
+    },
+    {
+      "id": "adLGHcj_fmA",
+      "youtubeId": "adLGHcj_fmA",
+      "title": "Leave the Door Open",
+      "artist": "Bruno Mars, Anderson .Paak, Silk Sonic",
+      "cover": "https://i.ytimg.com/vi/adLGHcj_fmA/hqdefault.jpg",
+      "views": 980000000,
+      "viral": true
+    },
+    {
+      "id": "Soa3gO7tL-c",
+      "youtubeId": "Soa3gO7tL-c",
+      "title": "Boulevard Of Broken Dreams",
+      "artist": "Green Day",
+      "cover": "https://i.ytimg.com/vi/Soa3gO7tL-c/hqdefault.jpg",
+      "views": 974000000
+    },
+    {
+      "id": "g5qU7p7yOY8",
+      "youtubeId": "g5qU7p7yOY8",
+      "title": "Love Me Harder",
+      "artist": "Ariana Grande, The Weeknd",
+      "cover": "https://i.ytimg.com/vi/g5qU7p7yOY8/hqdefault.jpg",
+      "views": 903000000,
+      "viral": true
+    },
+    {
+      "id": "IPXIgEAGe4U",
+      "youtubeId": "IPXIgEAGe4U",
+      "title": "High Hopes",
+      "artist": "Panic! At The Disco",
+      "cover": "https://i.ytimg.com/vi/IPXIgEAGe4U/hqdefault.jpg",
+      "views": 867000000
+    },
+    {
+      "id": "XjwZAa2EjKA",
+      "youtubeId": "XjwZAa2EjKA",
+      "title": "Unconditionally",
+      "artist": "Katy Perry",
+      "cover": "https://i.ytimg.com/vi/XjwZAa2EjKA/hqdefault.jpg",
+      "views": 838000000,
+      "viral": true
+    },
+    {
+      "id": "8ofCZObsnOo",
+      "youtubeId": "8ofCZObsnOo",
+      "title": "Hold On",
+      "artist": "Chord Overstreet",
+      "cover": "https://i.ytimg.com/vi/8ofCZObsnOo/hqdefault.jpg",
+      "views": 799000000
+    },
+    {
+      "id": "7F37r50VUTQ",
+      "youtubeId": "7F37r50VUTQ",
+      "title": "I Don’t Wanna Live Forever (Fifty Shades Darker)",
+      "artist": "ZAYN, Taylor Swift",
+      "cover": "https://i.ytimg.com/vi/7F37r50VUTQ/hqdefault.jpg",
+      "views": 783000000,
+      "viral": true
+    },
+    {
+      "id": "9ssQKlLxBdQ",
+      "youtubeId": "9ssQKlLxBdQ",
+      "title": "Thunder",
+      "artist": "ImagineDragons",
+      "cover": "https://i.ytimg.com/vi/9ssQKlLxBdQ/hqdefault.jpg",
+      "views": 694000000
+    },
+    {
+      "id": "MoN9ql6Yymw",
+      "youtubeId": "MoN9ql6Yymw",
+      "title": "Daylight",
+      "artist": "David Kushner",
+      "cover": "https://i.ytimg.com/vi/MoN9ql6Yymw/hqdefault.jpg",
+      "views": 683000000
+    },
+    {
+      "id": "YNSxNsr4wmA",
+      "youtubeId": "YNSxNsr4wmA",
+      "title": "Don't Cha ft. Busta Rhymes",
+      "artist": "The Pussycat Dolls",
+      "cover": "https://i.ytimg.com/vi/YNSxNsr4wmA/hqdefault.jpg",
+      "views": 672000000
+    },
+    {
+      "id": "GxldQ9eX2wo",
+      "youtubeId": "GxldQ9eX2wo",
+      "title": "Until I Found You",
+      "artist": "Stephen Sanchez",
+      "cover": "https://i.ytimg.com/vi/GxldQ9eX2wo/hqdefault.jpg",
+      "views": 670000000,
+      "viral": true
+    },
+    {
+      "id": "mzJj5-lubeM",
+      "youtubeId": "mzJj5-lubeM",
+      "title": "Scar Tissue",
+      "artist": "Red Hot Chili Peppers",
+      "cover": "https://i.ytimg.com/vi/mzJj5-lubeM/hqdefault.jpg",
+      "views": 654000000
+    },
+    {
+      "id": "ZmDBbnmKpqQ",
+      "youtubeId": "ZmDBbnmKpqQ",
+      "title": "drivers license",
+      "artist": "Olivia Rodrigo",
+      "cover": "https://i.ytimg.com/vi/ZmDBbnmKpqQ/hqdefault.jpg",
+      "views": 649000000
+    },
+    {
+      "id": "hn3wJ1_1Zsg",
+      "youtubeId": "hn3wJ1_1Zsg",
+      "title": "Lost On You",
+      "artist": "LP",
+      "cover": "https://i.ytimg.com/vi/hn3wJ1_1Zsg/hqdefault.jpg",
+      "views": 622000000
+    },
+    {
+      "id": "Ho32Oh6b4jc",
+      "youtubeId": "Ho32Oh6b4jc",
+      "title": "Perfect",
+      "artist": "One Direction",
+      "cover": "https://i.ytimg.com/vi/Ho32Oh6b4jc/hqdefault.jpg",
+      "views": 619000000,
+      "viral": true
+    },
+    {
+      "id": "XCQK6LmhYqc",
+      "youtubeId": "XCQK6LmhYqc",
+      "title": "Let You Love Me",
+      "artist": "Rita Ora",
+      "cover": "https://i.ytimg.com/vi/XCQK6LmhYqc/hqdefault.jpg",
+      "views": 617000000,
+      "viral": true
+    },
+    {
+      "id": "jLNrvmXboj8",
+      "youtubeId": "jLNrvmXboj8",
+      "title": "Alec Benjamin - Let Me Down Slowly",
+      "artist": "a paradise bird",
+      "cover": "https://i.ytimg.com/vi/jLNrvmXboj8/hqdefault.jpg",
+      "views": 553000000
+    },
+    {
+      "id": "jH1RNk8954Q",
+      "youtubeId": "jH1RNk8954Q",
+      "title": "Kings & Queens",
+      "artist": "Ava Max",
+      "cover": "https://i.ytimg.com/vi/jH1RNk8954Q/hqdefault.jpg",
+      "views": 535000000
+    }
+  ]
+}
