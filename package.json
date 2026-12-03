@@ -1,8 +1,8 @@
 {
-  "name": "horn-ok-please-fm",
+  "name": "jhakhas",
   "version": "0.1.0",
   "private": true,
-  "description": "A single-page jukebox for the 90s Bollywood bangers that play on Indian buses at 2am.",
+  "description": "Jhakhas: pick a vibe, get a Top 50. Gen Z categories for desi ears.",
   "license": "MIT",
   "engines": {
     "node": ">=20.9"
@@ -13,13 +13,21 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "playlist": "node scripts/build-playlist.mjs"
+    "playlist": "node scripts/build-playlist.mjs",
+    "catalog": "node --no-warnings scripts/build-catalog.mjs"
   },
   "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "clsx": "^2.1.1",
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.30",
+    "motion": "^14.14.0",
     "next": "^15.5.4",
     "ogl": "^1.0.11",
     "react": "^19.1.0",
-    "react-dom": "^19.1.0"
+    "react-dom": "^19.1.0",
+    "server-only": "^0.0.1",
+    "tailwind-merge": "^3.7.3"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.6",
