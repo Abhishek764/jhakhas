@@ -1,3 +1,10 @@
+/* Hallmark · checked: 2026-12-03 · genre: atmospheric (inferred: music)
+ * floor: 0 FAIL · fixed: 2, 7, 9, 10, 11, 27, 28a, 33, 34, 44d, 48, 50, 54, 63, 67, F20 · structural: 4 printed (44a, 44c, 59, 77)
+ * built: the project · redesign: polish · v2.0.0 */
+/* Hallmark · dismissed 29 · the glass is the app's own look, kept from the truck-art build; each slab sits over a moving WebGL canvas that a solid fill would hide */
+/* Hallmark · waive 39b · the tracklist rows stand 64px around a 44px cover · each row is one song in a fifty-song list, sized to its artwork, not a marketing control */
+/* Hallmark · waive 81 · the gradient layers are the Magic UI pointer spotlight on each vibe card, transparent until hover · every vibe card already shows real tape covers from its songs */
+/* Hallmark · dismissed 40 · measured over the vibe card spotlight, which sits at opacity 0 until hover; at rest each card name is white on its dark ground */
 @import "tailwindcss";
 
 /*
@@ -13,6 +20,10 @@
   --color-bus-green: #3ec98a;
   --color-tail-red: #e5484d;
   --color-ink: #2b0f04;
+
+  /* shadcn-style tokens the Magic UI components expect. */
+  --color-background: #07050a;
+  --color-border: rgba(255, 255, 255, 0.1);
 }
 
 /* next/font exposes CSS variables on <html>; wire them into Tailwind here. */
@@ -20,10 +31,81 @@
   --font-sans: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-space-mono), ui-monospace, "SFMono-Regular", Menlo, monospace;
 
-  --animate-marquee: marquee 16s linear infinite;
-  @keyframes marquee {
+  --font-serif: var(--font-instrument), ui-serif, Georgia, serif;
+  --font-heavy: var(--font-anton), Impact, "Arial Narrow", sans-serif;
+  --font-deva: var(--font-baloo), "Nirmala UI", "Mangal", sans-serif;
+  --font-round: var(--font-unbounded), ui-sans-serif, system-ui, sans-serif;
+
+  --animate-ticker: ticker 16s linear infinite;
+  @keyframes ticker {
     to {
       transform: translateX(-50%);
+    }
+  }
+
+  /* Magic UI */
+  --animate-marquee: marquee var(--duration) infinite linear;
+  --animate-marquee-vertical: marquee-vertical var(--duration) linear infinite;
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(calc(-100% - var(--gap)));
+    }
+  }
+  @keyframes marquee-vertical {
+    from {
+      transform: translateY(0);
+    }
+    to {
+      transform: translateY(calc(-100% - var(--gap)));
+    }
+  }
+  --animate-shimmer-slide: shimmer-slide var(--speed) ease-in-out infinite alternate;
+  --animate-spin-around: spin-around calc(var(--speed) * 2) infinite linear;
+  @keyframes shimmer-slide {
+    to {
+      transform: translate(calc(100cqw - 100%), 0);
+    }
+  }
+  @keyframes spin-around {
+    0% {
+      transform: translateZ(0) rotate(0);
+    }
+    15%,
+    35% {
+      transform: translateZ(0) rotate(90deg);
+    }
+    65%,
+    85% {
+      transform: translateZ(0) rotate(270deg);
+    }
+    100% {
+      transform: translateZ(0) rotate(360deg);
+    }
+  }
+  --animate-aurora: aurora 8s ease-in-out infinite alternate;
+  @keyframes aurora {
+    0% {
+      background-position: 0% 50%;
+      transform: rotate(-5deg) scale(0.9);
+    }
+    25% {
+      background-position: 50% 100%;
+      transform: rotate(5deg) scale(1.1);
+    }
+    50% {
+      background-position: 100% 50%;
+      transform: rotate(-3deg) scale(0.95);
+    }
+    75% {
+      background-position: 50% 0%;
+      transform: rotate(3deg) scale(1.05);
+    }
+    100% {
+      background-position: 0% 50%;
+      transform: rotate(-5deg) scale(0.9);
     }
   }
 }
@@ -32,8 +114,36 @@ html {
   color-scheme: dark;
 }
 
+html,
+body {
+  overflow-x: clip;
+}
+
 body {
   background-color: var(--color-night);
+}
+
+/* Display heads never push the layout sideways. */
+.display-head {
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+
+/* Reveal-on-load headings start hidden only when scripting runs. */
+.js [data-split] {
+  visibility: hidden;
+}
+
+/* Magic UI loops stand still for reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-marquee-vertical,
+  .animate-aurora,
+  .animate-shimmer-slide,
+  .animate-spin-around,
+  .animate-ticker {
+    animation: none !important;
+  }
 }
 
 ::selection {
@@ -43,98 +153,41 @@ body {
 
 /* Visible keyboard focus everywhere, amber to match the accent. */
 :where(a, button, [role="slider"], [tabindex]):focus-visible {
-  outline: 2px solid var(--color-marigold);
+  outline: 2px solid var(--t-accent, var(--color-marigold));
   outline-offset: 2px;
   border-radius: inherit;
 }
 
 /*
- * Apple-style "liquid glass": deep backdrop blur with a saturation lift, a
- * hairline translucent border, and a specular highlight along the top edge
- * so panels read as one molded slab of glass over the aurora backdrop.
+ * Liquid glass over the WebGL layer: a deep backdrop blur with a saturation
+ * lift, a hairline edge and a specular line along the top.
  */
+.glass,
+.glass-chip {
+  background-color: var(--glass-fill);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.7);
+  backdrop-filter: blur(var(--glass-blur)) saturate(1.7);
+  border: 1px solid var(--edge);
+  box-shadow: inset 0 1px 0 var(--shine);
+}
+
 .glass {
-  background-color: rgba(26, 16, 10, 0.42);
-  -webkit-backdrop-filter: blur(28px) saturate(1.7);
-  backdrop-filter: blur(28px) saturate(1.7);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.22),
-    inset 0 -1px 0 rgba(255, 255, 255, 0.05),
-    0 24px 60px -16px rgba(0, 0, 0, 0.6);
+  --glass-blur: 28px;
 }
 
 .glass-chip {
-  background-color: rgba(26, 16, 10, 0.36);
-  -webkit-backdrop-filter: blur(16px) saturate(1.6);
-  backdrop-filter: blur(16px) saturate(1.6);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.18),
-    0 4px 18px -6px rgba(0, 0, 0, 0.5);
+  --glass-blur: 16px;
+  --glass-fill: var(--glass-fill-chip);
 }
 
 /* Users who turn transparency off get the same surfaces, solid. */
 @media (prefers-reduced-transparency: reduce) {
   .glass,
   .glass-chip {
-    background-color: #1a100a;
+    background-color: var(--glass-solid);
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
   }
-}
-
-/*
- * Hero backdrop. Layered CSS-only artwork so the site ships with no
- * photographic asset: a night-highway gradient plus the painted stripes you
- * see on the back of an Indian bus.
- *
- * Drop a real photo at public/bg.webp (and optionally public/bg.avif) and the
- * .hero-bg--photo rule below will take over automatically.
- */
-.hero-bg {
-  background-color: var(--color-night);
-  background-image:
-    radial-gradient(120% 80% at 50% 0%, rgba(255, 194, 71, 0.3) 0%, transparent 60%),
-    radial-gradient(90% 60% at 15% 100%, rgba(62, 201, 138, 0.18) 0%, transparent 65%),
-    radial-gradient(90% 60% at 85% 100%, rgba(229, 72, 77, 0.16) 0%, transparent 65%),
-    repeating-linear-gradient(
-      115deg,
-      rgba(255, 255, 255, 0.03) 0px,
-      rgba(255, 255, 255, 0.03) 2px,
-      transparent 2px,
-      transparent 26px
-    ),
-    linear-gradient(180deg, #1a0f08 0%, #0b0705 55%, #050303 100%);
-}
-
-/* Vignette + top/bottom shading so fixed chrome and the player stay legible. */
-.hero-vignette {
-  background:
-    radial-gradient(120% 90% at 50% 42%, transparent 55%, rgba(5, 3, 2, 0.5) 100%),
-    linear-gradient(180deg, rgba(5, 3, 2, 0.3) 0%, transparent 20%, transparent 68%, rgba(5, 3, 2, 0.55) 100%);
-}
-
-@supports (background-image: image-set("/bg.webp" 1x type("image/webp"))) {
-  .hero-bg--photo {
-    background-image: image-set("/bg.avif" 1x type("image/avif"), "/bg.webp" 1x type("image/webp"));
-  }
-}
-
-/* Slow horizontal drift, so the backdrop is never completely static. */
-@keyframes hero-drift {
-  0%,
-  100% {
-    background-position: 50% 50%;
-  }
-  50% {
-    background-position: 52% 48%;
-  }
-}
-
-.hero-bg {
-  background-size: cover;
-  animation: hero-drift 40s ease-in-out infinite;
 }
 
 /* Fixed film-grain overlay; breaks up the digital flatness of pure gradients. */
@@ -166,10 +219,6 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero-bg {
-    animation: none;
-  }
-
   .marquee-track {
     animation: none;
     width: 100%;
@@ -185,4 +234,812 @@ body {
     text-overflow: ellipsis;
     padding-inline-end: 0;
   }
+}
+
+/* ------------------------------------------------------------------ */
+/* Per-category theming. ThemeScope sets these on a wrapper element.  */
+/* ------------------------------------------------------------------ */
+:root {
+  /* Surfaces: glass, edges and shade, shared by every theme. */
+  --glass-fill: rgba(26, 16, 10, 0.42);
+  --glass-fill-chip: rgba(26, 16, 10, 0.36);
+  --glass-solid: #1a100a;
+  --edge: rgba(255, 255, 255, 0.14);
+  --shine: rgba(255, 255, 255, 0.2);
+  --shine-strong: rgba(255, 255, 255, 0.25);
+  --shade: rgba(0, 0, 0, 0.55);
+  --shade-strong: rgba(0, 0, 0, 0.72);
+  --mask: #000;
+
+  /* Texture inks for the per-theme overlays. */
+  --ink-stripe: rgba(255, 255, 255, 0.035);
+  --ink-green: rgba(62, 201, 138, 0.16);
+  --ink-red: rgba(229, 72, 77, 0.14);
+  --ink-groove: rgba(0, 0, 0, 0.22);
+  --ink-scan: rgba(0, 0, 0, 0.35);
+  --ink-smoke: rgba(255, 255, 255, 0.06);
+
+  --t-base: #0b0705;
+  --t-accent: #ffc247;
+  --t-accent2: #e5484d;
+  --t-on-accent: #2b0f04;
+  --t-font: var(--font-bricolage);
+}
+
+.font-theme {
+  font-family: var(--t-font), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Heavy condensed faces (Anton) read best uppercase and a touch looser. */
+[data-font="heavy"] .font-theme {
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+}
+
+[data-font="serif"] .font-theme {
+  font-style: italic;
+  letter-spacing: -0.01em;
+}
+
+.theme-glass {
+  background-color: color-mix(in oklab, var(--t-base) 55%, transparent);
+  -webkit-backdrop-filter: blur(24px) saturate(1.6);
+  backdrop-filter: blur(24px) saturate(1.6);
+  border: 1px solid var(--edge);
+  box-shadow: inset 0 1px 0 var(--shine);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .theme-glass {
+    background-color: var(--t-base);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+/*
+ * Liquid glass, for the player. Layers, bottom to top:
+ *  1. the backdrop, blurred, saturated and (in Chromium) bent through the
+ *     #liquid-lens SVG filter so what's behind it refracts;
+ *  2. a thin spectral rim (::before), a conic rainbow masked to a ring that
+ *     turns while music plays;
+ *  3. an iridescent sheen (::after) drifting across, soft-light blended;
+ *  4. a specular top line and an inner glare.
+ */
+:root {
+  --rb-1: #ff5f6d;
+  --rb-2: #ffc371;
+  --rb-3: #f9f871;
+  --rb-4: #5ef3c3;
+  --rb-5: #5ec8ff;
+  --rb-6: #a78bfa;
+  --rb-7: #ff7ae6;
+  --glass-tint: rgba(255, 255, 255, 0.07);
+  --glass-tint-deep: rgba(8, 8, 18, 0.26);
+  --prism-red: rgba(255, 92, 60, 0.55);
+  --prism-gold: rgba(255, 196, 110, 0.45);
+  --prism-blue: rgba(70, 150, 255, 0.55);
+  --prism-violet: rgba(150, 120, 255, 0.4);
+  --glass-glare: rgba(255, 255, 255, 0.22);
+  --glass-spec: rgba(255, 255, 255, 0.6);
+  --glass-depth: rgba(0, 0, 0, 0.45);
+  --pearl: #ffffff;
+  --pearl-ink: #0b0b12;
+}
+
+@property --rim-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+.liquid-glass {
+  position: relative;
+  isolation: isolate;
+  background:
+    radial-gradient(120% 90% at 12% 0%, var(--glass-glare), transparent 55%),
+    linear-gradient(180deg, var(--glass-tint), var(--glass-tint-deep));
+  -webkit-backdrop-filter: blur(22px) saturate(1.9) brightness(1.08);
+  backdrop-filter: blur(22px) saturate(1.9) brightness(1.08);
+  box-shadow:
+    inset 0 1px 0 var(--glass-spec),
+    inset 0 -1px 0 var(--shine),
+    inset 0 0 24px var(--shine),
+    0 24px 60px -18px var(--glass-depth),
+    0 2px 8px var(--shade);
+}
+
+/* Chromium only (Player adds .lens there): the backdrop bends through the lens. */
+.liquid-glass.lens {
+  backdrop-filter: url(#liquid-lens) blur(18px) saturate(1.9) brightness(1.08);
+}
+
+.liquid-glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  padding: 1px;
+  border-radius: inherit;
+  background: conic-gradient(
+    from var(--rim-angle),
+    var(--rb-1),
+    var(--rb-2),
+    var(--rb-3),
+    var(--rb-4),
+    var(--rb-5),
+    var(--rb-6),
+    var(--rb-7),
+    var(--rb-1)
+  );
+  -webkit-mask:
+    linear-gradient(var(--mask) 0 0) content-box,
+    linear-gradient(var(--mask) 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(var(--mask) 0 0) content-box exclude,
+    linear-gradient(var(--mask) 0 0);
+  opacity: 0.6;
+  pointer-events: none;
+  animation: rim-turn 9s linear infinite;
+  animation-play-state: paused;
+}
+
+.liquid-glass[data-playing="true"]::before {
+  animation-play-state: running;
+  opacity: 0.85;
+}
+
+.liquid-glass::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+  background: linear-gradient(
+    115deg,
+    transparent 40%,
+    var(--rb-5) 46%,
+    var(--rb-7) 49%,
+    var(--rb-3) 52%,
+    transparent 58%
+  );
+  background-size: 300% 100%;
+  mix-blend-mode: screen;
+  opacity: 0.18;
+  pointer-events: none;
+  animation: sheen-drift 7s ease-in-out infinite alternate;
+}
+
+.liquid-glass > * {
+  position: relative;
+  z-index: 3;
+}
+
+@keyframes rim-turn {
+  to {
+    --rim-angle: 360deg;
+  }
+}
+
+@keyframes sheen-drift {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: 0% 0;
+  }
+}
+
+/*
+ * Prism edges: light splitting at the glass rim, warm on the top-left,
+ * cool on the bottom-right, like the dispersion in real thick glass.
+ */
+.liquid-glass.prism {
+  text-shadow: 0 1px 8px var(--shade);
+  box-shadow:
+    inset 2px 2px 3px -1px var(--prism-red),
+    inset 1px 3px 6px -3px var(--prism-gold),
+    inset -2px -2px 3px -1px var(--prism-blue),
+    inset -3px -1px 8px -4px var(--prism-violet),
+    inset 0 1px 0 var(--glass-spec),
+    inset 0 0 28px var(--shine),
+    0 24px 60px -18px var(--glass-depth),
+    0 2px 8px var(--shade);
+}
+
+/* Seek knob: a small lens of its own. */
+.glass-knob {
+  background: radial-gradient(70% 70% at 35% 30%, var(--glass-spec), var(--glass-tint) 70%);
+  -webkit-backdrop-filter: blur(6px) saturate(1.8);
+  backdrop-filter: blur(6px) saturate(1.8);
+  box-shadow:
+    inset 1px 1px 2px -0.5px var(--prism-red),
+    inset -1px -1px 2px -0.5px var(--prism-blue),
+    inset 0 0 0 1px var(--glass-spec),
+    0 2px 8px var(--glass-depth);
+}
+
+/* The play button: a clear glass ring around the icon. */
+.glass-ring {
+  background: radial-gradient(75% 75% at 35% 25%, var(--glass-glare), var(--glass-tint) 65%);
+  -webkit-backdrop-filter: blur(10px) saturate(1.6);
+  backdrop-filter: blur(10px) saturate(1.6);
+  box-shadow:
+    inset 0 0 0 1.5px var(--glass-spec),
+    inset 2px 2px 4px -2px var(--prism-red),
+    inset -2px -2px 4px -2px var(--prism-blue),
+    0 8px 22px -8px var(--glass-depth);
+}
+
+/* Waveform bars beside the title. */
+.wave-bar {
+  transform: scaleY(0.35);
+  transition: transform 0.4s ease;
+}
+.wave-bar[data-on="true"] {
+  animation: wave 0.9s ease-in-out infinite;
+}
+@keyframes wave {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wave-bar[data-on="true"] {
+    animation: none;
+    transform: scaleY(0.8);
+  }
+}
+
+/* The pearl play button with a rainbow halo while playing. */
+.pearl {
+  background:
+    radial-gradient(80% 80% at 30% 25%, var(--pearl), color-mix(in oklab, var(--pearl) 82%, var(--rb-6)) 70%);
+  color: var(--pearl-ink);
+  box-shadow:
+    inset 0 -3px 8px color-mix(in oklab, var(--rb-5) 30%, transparent),
+    inset 0 2px 2px var(--pearl),
+    0 6px 18px -4px var(--glass-depth);
+}
+
+.pearl-halo {
+  position: absolute;
+  inset: -5px;
+  border-radius: 999px;
+  background: conic-gradient(var(--rb-1), var(--rb-3), var(--rb-4), var(--rb-5), var(--rb-6), var(--rb-7), var(--rb-1));
+  filter: blur(8px);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  animation: halo-spin 4s linear infinite;
+  z-index: -1;
+}
+
+[data-playing="true"] .pearl-halo {
+  opacity: 0.6;
+}
+
+@keyframes halo-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Rainbow progress fill and its glinting knob. */
+.rainbow-fill {
+  background: linear-gradient(90deg, var(--rb-1), var(--rb-2), var(--rb-3), var(--rb-4), var(--rb-5), var(--rb-6), var(--rb-7));
+}
+
+.glass-track {
+  background-color: var(--shine);
+  box-shadow: inset 0 1px 2px var(--glass-depth);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .liquid-glass::before,
+  .liquid-glass::after,
+  .pearl-halo {
+    animation: none;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .liquid-glass,
+  .liquid-glass.lens {
+    background: var(--glass-solid);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .liquid-glass::after {
+    display: none;
+  }
+}
+
+/* Soft edge so WebGL never fights the text. */
+.theme-vignette {
+  background:
+    radial-gradient(130% 95% at 50% 35%, transparent 45%, color-mix(in oklab, var(--t-base) 85%, transparent) 100%),
+    linear-gradient(180deg, color-mix(in oklab, var(--t-base) 35%, transparent) 0%, transparent 22%, transparent 70%, var(--t-base) 100%);
+}
+
+/* --- CSS textures, one per theme family ---------------------------- */
+
+/* Truck-art: painted diagonal stripes from the back of a bus. */
+.overlay-stripes {
+  background-image:
+    repeating-linear-gradient(115deg, var(--ink-stripe) 0 2px, transparent 2px 26px),
+    radial-gradient(90% 60% at 15% 100%, var(--ink-green), transparent 65%),
+    radial-gradient(90% 60% at 85% 100%, var(--ink-red), transparent 65%);
+}
+
+/* Vinyl: concentric grooves around an off-screen spindle. */
+.overlay-vinyl {
+  background-image: repeating-radial-gradient(circle at 85% 110%, var(--ink-groove) 0 1px, transparent 1px 5px);
+  mix-blend-mode: multiply;
+  animation: vinyl-turn 60s linear infinite;
+  transform-origin: 85% 110%;
+  inset: -40%;
+}
+
+@keyframes vinyl-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Dopamine Drive: horizontal speed streaks. */
+.overlay-speed {
+  background-image: repeating-linear-gradient(
+    180deg,
+    transparent 0 46px,
+    color-mix(in oklab, var(--t-accent) 22%, transparent) 46px 47px
+  );
+  mask-image: radial-gradient(60% 50% at 50% 50%, transparent 30%, black 100%);
+  -webkit-mask-image: radial-gradient(60% 50% at 50% 50%, transparent 30%, black 100%);
+  animation: speed-streak 0.6s linear infinite;
+}
+
+@keyframes speed-streak {
+  to {
+    background-position: 0 47px;
+  }
+}
+
+/* Villain Era: CRT scanlines. */
+.overlay-scanlines {
+  background-image: repeating-linear-gradient(0deg, var(--ink-scan) 0 1px, transparent 1px 3px);
+}
+
+/* Situationship Hours: black-and-white haze drifting up. */
+.overlay-smoke {
+  background:
+    radial-gradient(40% 30% at 20% 80%, var(--ink-smoke), transparent 70%),
+    radial-gradient(50% 35% at 75% 60%, var(--ink-smoke), transparent 70%),
+    radial-gradient(35% 25% at 50% 30%, var(--ink-smoke), transparent 70%);
+  filter: blur(8px);
+  animation: smoke-drift 22s ease-in-out infinite alternate;
+}
+
+@keyframes smoke-drift {
+  to {
+    transform: translate3d(3%, -6%, 0) scale(1.08);
+  }
+}
+
+/* Bhojpuri / Bhakti: a warm halo from above. */
+.overlay-halo {
+  background: radial-gradient(70% 45% at 50% 0%, color-mix(in oklab, var(--t-accent2) 22%, transparent), transparent 70%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .overlay-vinyl,
+  .overlay-speed,
+  .overlay-smoke {
+    animation: none;
+  }
+}
+
+/* Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Split text: chars animate in, so they need to be inline blocks. */
+.split-char {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+/* Song change: the toast rises over the deck, the deck's cover and title swap in. */
+.now-toast {
+  animation: now-rise 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+.now-swap {
+  animation: now-swap 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+@keyframes now-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.96);
+  }
+}
+@keyframes now-swap {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .now-toast,
+  .now-swap {
+    animation: none;
+  }
+}
+
+/* Home hero: a dark pool behind the centred words, open at the edges. */
+.hero-scrim {
+  background: radial-gradient(ellipse 60% 48% at 50% 46%, var(--shade-strong), transparent 72%);
+}
+
+/* Home title: rises once into place. Plain CSS, so it shows without JS too. */
+.title-rise {
+  animation: title-rise 1.1s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+@keyframes title-rise {
+  from {
+    opacity: 0;
+    transform: translateY(0.25em) scale(0.97);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .title-rise {
+    animation: none;
+  }
+}
+
+/* "Viral on Reels": an accent pill wherever that tape is named. */
+@layer components {
+  .viral-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45em;
+    border: 1.5px solid color-mix(in oklab, var(--t-accent) 55%, transparent);
+    border-radius: 999px;
+    color: var(--t-accent);
+    background-color: color-mix(in oklab, var(--t-accent) 12%, transparent);
+  }
+}
+
+/* Track-list equalizer bars. */
+@keyframes eq {
+  0%,
+  100% {
+    transform: scaleY(0.3);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Record player background (Cigarettes After Sex Mode).              */
+/* ------------------------------------------------------------------ */
+:root {
+  --vinyl-room: #0a0908;
+  --vinyl-lamp: rgba(233, 196, 140, 0.16);
+  --vinyl-wood-light: #3a2818;
+  --vinyl-wood-dark: #140d08;
+  --vinyl-edge: rgba(255, 236, 210, 0.1);
+  --vinyl-metal-light: #5b5853;
+  --vinyl-metal-dark: #1d1c1a;
+  --vinyl-black: #0d0d0d;
+  --vinyl-groove: #1b1b1b;
+  --vinyl-shine: rgba(255, 255, 255, 0.16);
+  --vinyl-paper: #e9e4da;
+  --vinyl-ink: #2b2620;
+  --vinyl-led: #ffb347;
+}
+
+.vinyl-room {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: radial-gradient(120% 90% at 20% 10%, var(--vinyl-lamp), transparent 60%), var(--vinyl-room);
+  filter: grayscale(0.35) contrast(1.05);
+}
+
+/* A warm lamp somewhere off to the left. */
+.vinyl-lamp {
+  position: absolute;
+  inset: -20% auto auto -20%;
+  width: 70vmax;
+  height: 70vmax;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--vinyl-lamp), transparent 65%);
+}
+
+/* The deck sits low and to the right, bigger than the screen on purpose. */
+.vinyl-deck {
+  position: absolute;
+  right: -14vmin;
+  top: 50%;
+  width: min(108vmin, 1000px);
+  aspect-ratio: 1.18;
+  transform: translateY(-42%) rotate(-6deg);
+}
+
+@media (max-width: 767px) {
+  .vinyl-deck {
+    right: -30vmin;
+    top: 62%;
+    width: 130vmin;
+    opacity: 0.75;
+  }
+}
+
+.vinyl-plinth {
+  position: absolute;
+  inset: 0;
+  border-radius: 28px;
+  background:
+    repeating-linear-gradient(92deg, var(--vinyl-edge) 0 1px, transparent 1px 9px),
+    linear-gradient(160deg, var(--vinyl-wood-light), var(--vinyl-wood-dark) 70%);
+  box-shadow:
+    inset 0 1px 0 var(--vinyl-edge),
+    0 60px 120px -30px var(--shade);
+}
+
+.vinyl-platter {
+  position: absolute;
+  left: 6%;
+  top: 8%;
+  width: 72%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--vinyl-metal-dark) 64%, var(--vinyl-metal-light) 66%, var(--vinyl-metal-dark) 70%);
+  box-shadow: 0 18px 40px -10px var(--shade);
+}
+
+.vinyl-record {
+  position: absolute;
+  inset: 3.5%;
+  border-radius: 50%;
+  background: var(--vinyl-black);
+  animation: vinyl-spin 1.8s linear infinite;
+}
+
+.vinyl-grooves {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, transparent 33%, var(--vinyl-black) 33.5%, transparent 35%),
+    radial-gradient(circle, transparent 60%, var(--vinyl-black) 60.4%, transparent 61.5%),
+    repeating-radial-gradient(circle, var(--vinyl-black) 0 2px, var(--vinyl-groove) 2px 3px);
+}
+
+.vinyl-label {
+  position: absolute;
+  inset: 34%;
+  display: grid;
+  place-content: center;
+  gap: 4px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--vinyl-paper) 60%, color-mix(in oklab, var(--vinyl-paper) 80%, var(--vinyl-ink)) 100%);
+  color: var(--vinyl-ink);
+  text-align: center;
+  font-family: var(--font-instrument), ui-serif, Georgia, serif;
+  font-style: italic;
+}
+
+.vinyl-label-side {
+  font-size: clamp(0.9rem, 1.8vmin, 1.4rem);
+  transform: translateY(-120%);
+}
+
+.vinyl-label-speed {
+  font-size: clamp(0.8rem, 1.4vmin, 1.1rem);
+  transform: translateY(120%);
+}
+
+.vinyl-spindle {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 2.2%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--vinyl-metal-light), var(--vinyl-metal-dark));
+  transform: translate(-50%, -50%);
+}
+
+.vinyl-sheen {
+  position: absolute;
+  inset: 3.5%;
+  border-radius: 50%;
+  background: conic-gradient(
+    from 200deg,
+    transparent 0deg,
+    var(--vinyl-shine) 25deg,
+    transparent 55deg,
+    transparent 180deg,
+    var(--vinyl-shine) 205deg,
+    transparent 235deg
+  );
+  mask-image: radial-gradient(circle, transparent 34%, var(--mask) 35%);
+  -webkit-mask-image: radial-gradient(circle, transparent 34%, var(--mask) 35%);
+  pointer-events: none;
+}
+
+.vinyl-arm {
+  position: absolute;
+  right: 2%;
+  top: 2%;
+  width: 52%;
+  height: auto;
+  overflow: visible;
+}
+
+.vinyl-arm-base {
+  fill: var(--vinyl-metal-dark);
+  stroke: var(--vinyl-metal-light);
+  stroke-width: 3;
+}
+
+.vinyl-arm-cap,
+.vinyl-arm-weight,
+.vinyl-arm-head {
+  fill: var(--vinyl-metal-light);
+}
+
+.vinyl-arm-tube {
+  fill: none;
+  stroke: var(--vinyl-metal-light);
+  stroke-width: 9;
+  stroke-linecap: round;
+}
+
+.vinyl-controls {
+  position: absolute;
+  right: 6%;
+  bottom: 9%;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.vinyl-knob {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, var(--vinyl-metal-light), var(--vinyl-metal-dark));
+  box-shadow: 0 6px 14px -4px var(--shade);
+}
+
+.vinyl-led {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--vinyl-led);
+  box-shadow: 0 0 12px var(--vinyl-led);
+}
+
+@keyframes vinyl-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.vinyl-room[data-spinning="false"] .vinyl-record {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vinyl-record {
+    animation: none;
+  }
+}
+
+/*
+ * Logo: four big dots, three white and the top-right one the odd one out
+ * (solid black on the pink app tile, a ring on the dark page), beside a
+ * lowercase, tightly set wordmark.
+ */
+:root {
+  --logo-tile: #ff3d6e;
+  --logo-white: #ffffff;
+  --logo-black: #0b0705;
+}
+
+.logo-tile {
+  fill: var(--logo-tile);
+}
+
+.logo-dot {
+  fill: var(--logo-white);
+}
+
+.logo-dot-black {
+  fill: var(--logo-black);
+}
+
+.logo-ring {
+  fill: none;
+  stroke: var(--logo-white);
+  stroke-width: 1.5;
+}
+
+.logo-word {
+  font-family: var(--font-sans);
+  font-size: 27px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.055em;
+  color: var(--logo-white);
+  /* Optical: lowercase sits low against the mark. */
+  transform: translateY(-1px);
+}
+
+/* ------------------------------------------------------------------ */
+/* Lite mode (html[data-lite], set by the boot script for low-end      */
+/* devices): no backdrop blur, grain or ambient animation; still,      */
+/* solid surfaces that cost the GPU almost nothing.                    */
+/* ------------------------------------------------------------------ */
+.lite-wash {
+  background:
+    radial-gradient(70% 60% at 20% 10%, color-mix(in oklab, var(--t-accent) 35%, transparent), transparent 70%),
+    radial-gradient(60% 60% at 85% 80%, color-mix(in oklab, var(--t-accent2) 30%, transparent), transparent 70%),
+    var(--t-base);
+}
+
+[data-lite] .glass,
+[data-lite] .glass-chip,
+[data-lite] .theme-glass,
+[data-lite] .liquid-glass,
+[data-lite] .glass-knob,
+[data-lite] .glass-ring {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+[data-lite] .glass,
+[data-lite] .glass-chip,
+[data-lite] .theme-glass {
+  background-color: var(--glass-solid);
+}
+
+[data-lite] .liquid-glass {
+  background: linear-gradient(180deg, var(--glass-solid), color-mix(in oklab, var(--glass-solid) 85%, var(--mask)));
+}
+
+[data-lite] .grain,
+[data-lite] .liquid-glass::after {
+  display: none;
+}
+
+[data-lite] .liquid-glass::before,
+[data-lite] .pearl-halo,
+[data-lite] .wave-bar[data-on="true"],
+[data-lite] .vinyl-record,
+[data-lite] .animate-ticker,
+[data-lite] .overlay-speed,
+[data-lite] .overlay-smoke {
+  animation: none;
 }
