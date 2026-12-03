@@ -1,0 +1,465 @@
+{
+  "query": "global top 50 songs 2026 hits",
+  "reelsQuery": "instagram reels trending global 50 songs",
+  "rankedBy": "views",
+  "sources": [
+    {
+      "id": "PLMCcUbO--M9QW9cf-QtnKSeWOnY_x_Y5d",
+      "title": "Top Songs Instagram 2026 | Instagram Reels Hits | Trending Songs | Top Playlist",
+      "viral": true
+    },
+    {
+      "id": "PLGBKsNyGY-ae6Mjs7XOM9FmPIFSzPlH-r",
+      "title": "Top Songs Instagram 2026 | Instagram Reels Hits | Trending Songs | Top Viral Playlist",
+      "viral": true
+    },
+    {
+      "id": "PLhcVVbS7iNzCyEMIVbUmUVthl5LmNCG-g",
+      "title": "Indie india- top trending songs 2025-2026 - best indie Spotify playlist(trending indie songs of 2025-26)",
+      "viral": true
+    },
+    {
+      "id": "PLOHoVaTp8R7dqEEhhaOG7yfDoj_y2BrZ4",
+      "title": "Top 50 Spotify 2026 - Top 50 - Spotify Playlist 2026",
+      "viral": false
+    },
+    {
+      "id": "PLgzTt0k8mXzEk586ze4BjvDXR7c-TUSnx",
+      "title": "Top 50 Global - Spotify Playlist 2026 - [Weekly Update]",
+      "viral": false
+    },
+    {
+      "id": "PLg48S-qywklvkpUTFRQ3MLaAbHdl_BXMY",
+      "title": "Billboard top 50 this week 2026 ★ Top Billboard Hot 100 Songs 2026 Hits Playlist",
+      "viral": false
+    },
+    {
+      "id": "PLDIoUOhQQPlXr63I_vwF9GD8sAKh77dWU",
+      "title": "Top Songs 2026 - Playlist 2026 - Top Hits & Music 2026",
+      "viral": false
+    }
+  ],
+  "tracks": [
+    {
+      "id": "ekr2nIex040",
+      "youtubeId": "ekr2nIex040",
+      "title": "ROSÉ & Bruno Mars - APT",
+      "artist": "ROSÉ",
+      "cover": "https://i.ytimg.com/vi/ekr2nIex040/hqdefault.jpg",
+      "views": 2700000000,
+      "viral": true
+    },
+    {
+      "id": "kPa7bsKwL-c",
+      "youtubeId": "kPa7bsKwL-c",
+      "title": "Die With A Smile",
+      "artist": "Lady Gaga, Bruno Mars",
+      "cover": "https://i.ytimg.com/vi/kPa7bsKwL-c/hqdefault.jpg",
+      "views": 1900000000,
+      "viral": true
+    },
+    {
+      "id": "yebNIHKAC4A",
+      "youtubeId": "yebNIHKAC4A",
+      "title": "Golden",
+      "artist": "KPop Demon Hunters",
+      "cover": "https://i.ytimg.com/vi/yebNIHKAC4A/hqdefault.jpg",
+      "views": 1800000000,
+      "viral": true
+    },
+    {
+      "id": "fcnDmrtj6Sk",
+      "youtubeId": "fcnDmrtj6Sk",
+      "title": "Dai Dai",
+      "artist": "Shakira, Burna Boy",
+      "cover": "https://i.ytimg.com/vi/fcnDmrtj6Sk/hqdefault.jpg",
+      "views": 1400000000
+    },
+    {
+      "id": "Oa_RSwwpPaA",
+      "youtubeId": "Oa_RSwwpPaA",
+      "title": "Beautiful Things",
+      "artist": "Benson Boone",
+      "cover": "https://i.ytimg.com/vi/Oa_RSwwpPaA/hqdefault.jpg",
+      "views": 1100000000
+    },
+    {
+      "id": "V9PVRfjEBTI",
+      "youtubeId": "V9PVRfjEBTI",
+      "title": "BIRDS OF A FEATHER",
+      "artist": "Billie Eilish",
+      "cover": "https://i.ytimg.com/vi/V9PVRfjEBTI/hqdefault.jpg",
+      "views": 1000000000,
+      "viral": true
+    },
+    {
+      "id": "YQ-qToZUybM",
+      "youtubeId": "YQ-qToZUybM",
+      "title": "Die For You",
+      "artist": "The Weeknd, Ariana Grande",
+      "cover": "https://i.ytimg.com/vi/YQ-qToZUybM/hqdefault.jpg",
+      "views": 728000000
+    },
+    {
+      "id": "eVli-tstM5E",
+      "youtubeId": "eVli-tstM5E",
+      "title": "Espresso",
+      "artist": "Sabrina Carpenter",
+      "cover": "https://i.ytimg.com/vi/eVli-tstM5E/hqdefault.jpg",
+      "views": 721000000
+    },
+    {
+      "id": "U2waT9TxPU0",
+      "youtubeId": "U2waT9TxPU0",
+      "title": "Low (feat. T-Pain)",
+      "artist": "Flo Rida",
+      "cover": "https://i.ytimg.com/vi/U2waT9TxPU0/hqdefault.jpg",
+      "views": 684000000,
+      "viral": true
+    },
+    {
+      "id": "ZmDBbnmKpqQ",
+      "youtubeId": "ZmDBbnmKpqQ",
+      "title": "drivers license",
+      "artist": "Olivia Rodrigo",
+      "cover": "https://i.ytimg.com/vi/ZmDBbnmKpqQ/hqdefault.jpg",
+      "views": 649000000,
+      "viral": true
+    },
+    {
+      "id": "ko70cExuzZM",
+      "youtubeId": "ko70cExuzZM",
+      "title": "The Fate of Ophelia",
+      "artist": "Taylor Swift",
+      "cover": "https://i.ytimg.com/vi/ko70cExuzZM/hqdefault.jpg",
+      "views": 596000000
+    },
+    {
+      "id": "u2ah9tWTkmk",
+      "youtubeId": "u2ah9tWTkmk",
+      "title": "Ordinary",
+      "artist": "Alex Warren",
+      "cover": "https://i.ytimg.com/vi/u2ah9tWTkmk/hqdefault.jpg",
+      "views": 513000000,
+      "viral": true
+    },
+    {
+      "id": "MEg-oqI9qmw",
+      "youtubeId": "MEg-oqI9qmw",
+      "title": "Astronaut In The Ocean",
+      "artist": "Masked Wolf",
+      "cover": "https://i.ytimg.com/vi/MEg-oqI9qmw/hqdefault.jpg",
+      "views": 458000000,
+      "viral": true
+    },
+    {
+      "id": "co-TFLbaZAE",
+      "youtubeId": "co-TFLbaZAE",
+      "title": "Gabriela” Performance",
+      "artist": "KATSEYE",
+      "cover": "https://i.ytimg.com/vi/co-TFLbaZAE/hqdefault.jpg",
+      "views": 438000000
+    },
+    {
+      "id": "dI3xkL7qUAc",
+      "youtubeId": "dI3xkL7qUAc",
+      "title": "Need to Know",
+      "artist": "Doja Cat",
+      "cover": "https://i.ytimg.com/vi/dI3xkL7qUAc/hqdefault.jpg",
+      "views": 430000000,
+      "viral": true
+    },
+    {
+      "id": "XoiOOiuH8iI",
+      "youtubeId": "XoiOOiuH8iI",
+      "title": "Water",
+      "artist": "Tyla",
+      "cover": "https://i.ytimg.com/vi/XoiOOiuH8iI/hqdefault.jpg",
+      "views": 423000000
+    },
+    {
+      "id": "t7bQwwqW-Hc",
+      "youtubeId": "t7bQwwqW-Hc",
+      "title": "A Bar Song (Tipsy)",
+      "artist": "Shaboozey",
+      "cover": "https://i.ytimg.com/vi/t7bQwwqW-Hc/hqdefault.jpg",
+      "views": 422000000
+    },
+    {
+      "id": "l08Zw-RY__Q",
+      "youtubeId": "l08Zw-RY__Q",
+      "title": "WILDFLOWER",
+      "artist": "Billie Eilish",
+      "cover": "https://i.ytimg.com/vi/l08Zw-RY__Q/hqdefault.jpg",
+      "views": 413000000
+    },
+    {
+      "id": "KNtJGQkC-WI",
+      "youtubeId": "KNtJGQkC-WI",
+      "title": "we can't be friends (wait for your love)",
+      "artist": "Ariana Grande",
+      "cover": "https://i.ytimg.com/vi/KNtJGQkC-WI/hqdefault.jpg",
+      "views": 404000000
+    },
+    {
+      "id": "NT4eF9YsYnM",
+      "youtubeId": "NT4eF9YsYnM",
+      "title": "PASSO BEM SOLTO (Slowed)",
+      "artist": "ATLXS",
+      "cover": "https://i.ytimg.com/vi/NT4eF9YsYnM/hqdefault.jpg",
+      "views": 389000000,
+      "viral": true
+    },
+    {
+      "id": "yoZy2E17-50",
+      "youtubeId": "yoZy2E17-50",
+      "title": "Phao - 2 Phut Hon",
+      "artist": "Light Night Music",
+      "cover": "https://i.ytimg.com/vi/yoZy2E17-50/hqdefault.jpg",
+      "views": 383000000,
+      "viral": true
+    },
+    {
+      "id": "zgaCZOQCpp8",
+      "youtubeId": "zgaCZOQCpp8",
+      "title": "Lady Gaga, Bruno Mars - Die With A Smile",
+      "artist": "7clouds",
+      "cover": "https://i.ytimg.com/vi/zgaCZOQCpp8/hqdefault.jpg",
+      "views": 381000000,
+      "viral": true
+    },
+    {
+      "id": "Sv5yCzPCkv8",
+      "youtubeId": "Sv5yCzPCkv8",
+      "title": "Snooze",
+      "artist": "SZA",
+      "cover": "https://i.ytimg.com/vi/Sv5yCzPCkv8/hqdefault.jpg",
+      "views": 376000000
+    },
+    {
+      "id": "HCq1OcAEAm0",
+      "youtubeId": "HCq1OcAEAm0",
+      "title": "Lil Nas X - Industry Baby ft. Jack Harlow",
+      "artist": "The Vibe Guide",
+      "cover": "https://i.ytimg.com/vi/HCq1OcAEAm0/hqdefault.jpg",
+      "views": 364000000,
+      "viral": true
+    },
+    {
+      "id": "VSXT4a2kRHA",
+      "youtubeId": "VSXT4a2kRHA",
+      "title": "The Door",
+      "artist": "Teddy Swims",
+      "cover": "https://i.ytimg.com/vi/VSXT4a2kRHA/hqdefault.jpg",
+      "views": 350000000
+    },
+    {
+      "id": "Jkj36B1YuDU",
+      "youtubeId": "Jkj36B1YuDU",
+      "title": "Tom Odell - Another Love",
+      "artist": "7clouds",
+      "cover": "https://i.ytimg.com/vi/Jkj36B1YuDU/hqdefault.jpg",
+      "views": 348000000,
+      "viral": true
+    },
+    {
+      "id": "JgDNFQ2RaLQ",
+      "youtubeId": "JgDNFQ2RaLQ",
+      "title": "Sapphire",
+      "artist": "Ed Sheeran",
+      "cover": "https://i.ytimg.com/vi/JgDNFQ2RaLQ/hqdefault.jpg",
+      "views": 341000000
+    },
+    {
+      "id": "SOJpE1KMUbo",
+      "youtubeId": "SOJpE1KMUbo",
+      "title": "Raindance (ft. Tems)",
+      "artist": "Dave",
+      "cover": "https://i.ytimg.com/vi/SOJpE1KMUbo/hqdefault.jpg",
+      "views": 325000000
+    },
+    {
+      "id": "cF1Na4AIecM",
+      "youtubeId": "cF1Na4AIecM",
+      "title": "Please Please Please",
+      "artist": "Sabrina Carpenter",
+      "cover": "https://i.ytimg.com/vi/cF1Na4AIecM/hqdefault.jpg",
+      "views": 324000000
+    },
+    {
+      "id": "ic8j13piAhQ",
+      "youtubeId": "ic8j13piAhQ",
+      "title": "Cruel Summer",
+      "artist": "Taylor Swift",
+      "cover": "https://i.ytimg.com/vi/ic8j13piAhQ/hqdefault.jpg",
+      "views": 312000000
+    },
+    {
+      "id": "NTpbbQUBbuo",
+      "youtubeId": "NTpbbQUBbuo",
+      "title": "Too Sweet",
+      "artist": "Hozier",
+      "cover": "https://i.ytimg.com/vi/NTpbbQUBbuo/hqdefault.jpg",
+      "views": 305000000
+    },
+    {
+      "id": "Gwg_KYNgu6Y",
+      "youtubeId": "Gwg_KYNgu6Y",
+      "title": "Witt Lowry - Into Your Arms ft. Ava Max - [No Rap]",
+      "artist": "Airwave Trends",
+      "cover": "https://i.ytimg.com/vi/Gwg_KYNgu6Y/hqdefault.jpg",
+      "views": 289000000,
+      "viral": true
+    },
+    {
+      "id": "To4SWGZkEPk",
+      "youtubeId": "To4SWGZkEPk",
+      "title": "greedy",
+      "artist": "Tate McRae",
+      "cover": "https://i.ytimg.com/vi/To4SWGZkEPk/hqdefault.jpg",
+      "views": 287000000
+    },
+    {
+      "id": "KZGWfHdfWQs",
+      "youtubeId": "KZGWfHdfWQs",
+      "title": "Gigi Perez - Sailor",
+      "artist": "7clouds Rock",
+      "cover": "https://i.ytimg.com/vi/KZGWfHdfWQs/hqdefault.jpg",
+      "views": 286000000,
+      "viral": true
+    },
+    {
+      "id": "yWHrYNP6j4k",
+      "youtubeId": "yWHrYNP6j4k",
+      "title": "The Kid LAROI, Justin Bieber - Stay",
+      "artist": "7clouds",
+      "cover": "https://i.ytimg.com/vi/yWHrYNP6j4k/hqdefault.jpg",
+      "views": 283000000,
+      "viral": true
+    },
+    {
+      "id": "vBynw9Isr28",
+      "youtubeId": "vBynw9Isr28",
+      "title": "Abracadabra",
+      "artist": "Lady Gaga",
+      "cover": "https://i.ytimg.com/vi/vBynw9Isr28/hqdefault.jpg",
+      "views": 274000000
+    },
+    {
+      "id": "4QIZE708gJ4",
+      "youtubeId": "4QIZE708gJ4",
+      "title": "I Had Some Help (feat. Morgan Wallen)",
+      "artist": "Post Malone",
+      "cover": "https://i.ytimg.com/vi/4QIZE708gJ4/hqdefault.jpg",
+      "views": 265000000
+    },
+    {
+      "id": "evJ6gX1lp2o",
+      "youtubeId": "evJ6gX1lp2o",
+      "title": "i like the way you kiss me",
+      "artist": "Artemas",
+      "cover": "https://i.ytimg.com/vi/evJ6gX1lp2o/hqdefault.jpg",
+      "views": 265000000
+    },
+    {
+      "id": "Qh8QwVYOSVU",
+      "youtubeId": "Qh8QwVYOSVU",
+      "title": "Bad Dreams",
+      "artist": "Teddy Swims",
+      "cover": "https://i.ytimg.com/vi/Qh8QwVYOSVU/hqdefault.jpg",
+      "views": 264000000
+    },
+    {
+      "id": "fXw0jcYbqdo",
+      "youtubeId": "fXw0jcYbqdo",
+      "title": "Talking To The Moon",
+      "artist": "Bruno Mars",
+      "cover": "https://i.ytimg.com/vi/fXw0jcYbqdo/hqdefault.jpg",
+      "views": 254000000,
+      "viral": true
+    },
+    {
+      "id": "aSugSGCC12I",
+      "youtubeId": "aSugSGCC12I",
+      "title": "Manchild",
+      "artist": "Sabrina Carpenter",
+      "cover": "https://i.ytimg.com/vi/aSugSGCC12I/hqdefault.jpg",
+      "views": 253000000
+    },
+    {
+      "id": "c8zq4kAn_O0",
+      "youtubeId": "c8zq4kAn_O0",
+      "title": "Back To Friends",
+      "artist": "Sombr",
+      "cover": "https://i.ytimg.com/vi/c8zq4kAn_O0/hqdefault.jpg",
+      "views": 225000000,
+      "viral": true
+    },
+    {
+      "id": "g7X9X6TlrUo",
+      "youtubeId": "g7X9X6TlrUo",
+      "title": "Doja Cat - Woman",
+      "artist": "Vibe Music",
+      "cover": "https://i.ytimg.com/vi/g7X9X6TlrUo/hqdefault.jpg",
+      "views": 225000000,
+      "viral": true
+    },
+    {
+      "id": "byxFUKxhT3s",
+      "youtubeId": "byxFUKxhT3s",
+      "title": "Alex Warren - Ordinary",
+      "artist": "7clouds",
+      "cover": "https://i.ytimg.com/vi/byxFUKxhT3s/hqdefault.jpg",
+      "views": 210000000,
+      "viral": true
+    },
+    {
+      "id": "lY5V4hSLWY8",
+      "youtubeId": "lY5V4hSLWY8",
+      "title": "Risk It All",
+      "artist": "Bruno Mars",
+      "cover": "https://i.ytimg.com/vi/lY5V4hSLWY8/hqdefault.jpg",
+      "views": 188000000
+    },
+    {
+      "id": "mrV8kK5t0V8",
+      "youtubeId": "mrV8kK5t0V8",
+      "title": "I Just Might",
+      "artist": "Bruno Mars",
+      "cover": "https://i.ytimg.com/vi/mrV8kK5t0V8/hqdefault.jpg",
+      "views": 188000000
+    },
+    {
+      "id": "HfWLgELllZs",
+      "youtubeId": "HfWLgELllZs",
+      "title": "luther",
+      "artist": "Kendrick Lamar",
+      "cover": "https://i.ytimg.com/vi/HfWLgELllZs/hqdefault.jpg",
+      "views": 187000000
+    },
+    {
+      "id": "Av9DvtlJ9_M",
+      "youtubeId": "Av9DvtlJ9_M",
+      "title": "지민 (Jimin) 'Who' Official MV",
+      "artist": "HYBE LABELS",
+      "cover": "https://i.ytimg.com/vi/Av9DvtlJ9_M/hqdefault.jpg",
+      "views": 186000000
+    },
+    {
+      "id": "q3zqJs7JUCQ",
+      "youtubeId": "q3zqJs7JUCQ",
+      "title": "Fortnight (feat. Post Malone)",
+      "artist": "Taylor Swift",
+      "cover": "https://i.ytimg.com/vi/q3zqJs7JUCQ/hqdefault.jpg",
+      "views": 184000000
+    },
+    {
+      "id": "rK5TyISxZ_M",
+      "youtubeId": "rK5TyISxZ_M",
+      "title": "Where Is My Husband!",
+      "artist": "Raye",
+      "cover": "https://i.ytimg.com/vi/rK5TyISxZ_M/hqdefault.jpg",
+      "views": 183000000
+    }
+  ]
+}

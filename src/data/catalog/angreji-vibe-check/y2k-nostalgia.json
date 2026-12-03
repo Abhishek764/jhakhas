@@ -1,0 +1,471 @@
+{
+  "query": "2000s pop rnb hits",
+  "reelsQuery": "instagram reels trending 2000s pop rnb songs",
+  "rankedBy": "views",
+  "sources": [
+    {
+      "id": "PLmMoCUI44F_uQTTMVSBELjPWsjnXBWAIh",
+      "title": "Instagram Reels Trending Songs - Playlist 2027",
+      "viral": true
+    },
+    {
+      "id": "PLetgZKHHaF-Zq1Abh-ZGC4liPd_CV3Uo4",
+      "title": "Top Hip Hop Songs 2025 - Best Rap Music Playlist",
+      "viral": true
+    },
+    {
+      "id": "PLSR9lWowvoE3A9i4JVVHtQFjlJt0_LItG",
+      "title": "TikTok Songs 2026 - Trending Songs & Popular Songs - TikTok Playlist 2026",
+      "viral": true
+    },
+    {
+      "id": "PLzZvTUwyftsfWDQZYjkdgGD1RH00PtJdx",
+      "title": "BEST OF 2000’s R&B | R&B HITS | GREATEST HITS",
+      "viral": false
+    },
+    {
+      "id": "PL0LGes0nnZ5WIgHZ6fCDIA8IKFXNFCrUZ",
+      "title": "throw back 2000's r&b hip hop hits",
+      "viral": false
+    },
+    {
+      "id": "PL4xqRMQ2GXamHodZ9kAj5pC4SKTaDfOyC",
+      "title": "R&B 2000s Hits - Best 00s RNB Music Videos",
+      "viral": false
+    },
+    {
+      "id": "PLl0-6Zmi2s5euyavgjlTjY77jT67yaFPQ",
+      "title": "2000 R&B hits",
+      "viral": false
+    }
+  ],
+  "tracks": [
+    {
+      "id": "aJOTlE1K90k",
+      "youtubeId": "aJOTlE1K90k",
+      "title": "Girls Like You ft. Cardi B",
+      "artist": "Maroon 5",
+      "cover": "https://i.ytimg.com/vi/aJOTlE1K90k/hqdefault.jpg",
+      "views": 4100000000,
+      "viral": true
+    },
+    {
+      "id": "wnJ6LuUFpMo",
+      "youtubeId": "wnJ6LuUFpMo",
+      "title": "Mi Gente",
+      "artist": "J Balvin, Willy William",
+      "cover": "https://i.ytimg.com/vi/wnJ6LuUFpMo/hqdefault.jpg",
+      "views": 3700000000,
+      "viral": true
+    },
+    {
+      "id": "ekr2nIex040",
+      "youtubeId": "ekr2nIex040",
+      "title": "ROSÉ & Bruno Mars - APT",
+      "artist": "ROSÉ",
+      "cover": "https://i.ytimg.com/vi/ekr2nIex040/hqdefault.jpg",
+      "views": 2700000000,
+      "viral": true
+    },
+    {
+      "id": "gdZLi9oWNZg",
+      "youtubeId": "gdZLi9oWNZg",
+      "title": "BTS (방탄소년단) 'Dynamite' Official MV",
+      "artist": "HYBE LABELS",
+      "cover": "https://i.ytimg.com/vi/gdZLi9oWNZg/hqdefault.jpg",
+      "views": 2100000000,
+      "viral": true
+    },
+    {
+      "id": "kPa7bsKwL-c",
+      "youtubeId": "kPa7bsKwL-c",
+      "title": "Die With A Smile",
+      "artist": "Lady Gaga, Bruno Mars",
+      "cover": "https://i.ytimg.com/vi/kPa7bsKwL-c/hqdefault.jpg",
+      "views": 1900000000,
+      "viral": true
+    },
+    {
+      "id": "8WYHDfJDPDc",
+      "youtubeId": "8WYHDfJDPDc",
+      "title": "Dilemma ft. Kelly Rowland",
+      "artist": "Nelly",
+      "cover": "https://i.ytimg.com/vi/8WYHDfJDPDc/hqdefault.jpg",
+      "views": 1800000000
+    },
+    {
+      "id": "ZyhrYis509A",
+      "youtubeId": "ZyhrYis509A",
+      "title": "Barbie Girl",
+      "artist": "Aqua",
+      "cover": "https://i.ytimg.com/vi/ZyhrYis509A/hqdefault.jpg",
+      "views": 1700000000,
+      "viral": true
+    },
+    {
+      "id": "bKDdT_nyP54",
+      "youtubeId": "bKDdT_nyP54",
+      "title": "Smack That ft. Eminem",
+      "artist": "Akon",
+      "cover": "https://i.ytimg.com/vi/bKDdT_nyP54/hqdefault.jpg",
+      "views": 1700000000,
+      "viral": true
+    },
+    {
+      "id": "_CL6n0FJZpk",
+      "youtubeId": "_CL6n0FJZpk",
+      "title": "Still D.R.E. ft. Snoop Dogg",
+      "artist": "Dr. Dre",
+      "cover": "https://i.ytimg.com/vi/_CL6n0FJZpk/hqdefault.jpg",
+      "views": 1700000000
+    },
+    {
+      "id": "S9bCLPwzSC0",
+      "youtubeId": "S9bCLPwzSC0",
+      "title": "Mockingbird",
+      "artist": "Eminem",
+      "cover": "https://i.ytimg.com/vi/S9bCLPwzSC0/hqdefault.jpg",
+      "views": 1600000000,
+      "viral": true
+    },
+    {
+      "id": "WcIcVapfqXw",
+      "youtubeId": "WcIcVapfqXw",
+      "title": "Calm Down",
+      "artist": "Rema, Selena Gomez",
+      "cover": "https://i.ytimg.com/vi/WcIcVapfqXw/hqdefault.jpg",
+      "views": 1500000000,
+      "viral": true
+    },
+    {
+      "id": "G7KNmW9a75Y",
+      "youtubeId": "G7KNmW9a75Y",
+      "title": "Flowers",
+      "artist": "Miley Cyrus",
+      "cover": "https://i.ytimg.com/vi/G7KNmW9a75Y/hqdefault.jpg",
+      "views": 1300000000,
+      "viral": true
+    },
+    {
+      "id": "DyDfgMOUjCI",
+      "youtubeId": "DyDfgMOUjCI",
+      "title": "bad guy",
+      "artist": "Billie Eilish",
+      "cover": "https://i.ytimg.com/vi/DyDfgMOUjCI/hqdefault.jpg",
+      "views": 1300000000,
+      "viral": true
+    },
+    {
+      "id": "GxBSyx85Kp8",
+      "youtubeId": "GxBSyx85Kp8",
+      "title": "Yeah! ft. Lil Jon, Ludacris",
+      "artist": "Usher",
+      "cover": "https://i.ytimg.com/vi/GxBSyx85Kp8/hqdefault.jpg",
+      "views": 1300000000
+    },
+    {
+      "id": "oC-GflRB0y4",
+      "youtubeId": "oC-GflRB0y4",
+      "title": "Bad ft.Vassy",
+      "artist": "David Guetta & Showtek",
+      "cover": "https://i.ytimg.com/vi/oC-GflRB0y4/hqdefault.jpg",
+      "views": 1200000000,
+      "viral": true
+    },
+    {
+      "id": "k4yXQkG2s1E",
+      "youtubeId": "k4yXQkG2s1E",
+      "title": "Baar Baar Dekho",
+      "artist": "Sidharth M",
+      "cover": "https://i.ytimg.com/vi/k4yXQkG2s1E/hqdefault.jpg",
+      "views": 1200000000,
+      "viral": true
+    },
+    {
+      "id": "nidQCt_HEsY",
+      "youtubeId": "nidQCt_HEsY",
+      "title": "Miyagi & Эндшпиль feat. Рем Дигга - I Got Love",
+      "artist": "Hajime",
+      "cover": "https://i.ytimg.com/vi/nidQCt_HEsY/hqdefault.jpg",
+      "views": 1200000000,
+      "viral": true
+    },
+    {
+      "id": "T3E9Wjbq44E",
+      "youtubeId": "T3E9Wjbq44E",
+      "title": "Gym Class Heroes: Stereo Hearts ft. Adam Levine",
+      "artist": "Fueled By Ramen",
+      "cover": "https://i.ytimg.com/vi/T3E9Wjbq44E/hqdefault.jpg",
+      "views": 1100000000,
+      "viral": true
+    },
+    {
+      "id": "IPfJnp1guPc",
+      "youtubeId": "IPfJnp1guPc",
+      "title": "Young Dumb & Broke",
+      "artist": "Khalid",
+      "cover": "https://i.ytimg.com/vi/IPfJnp1guPc/hqdefault.jpg",
+      "views": 1100000000
+    },
+    {
+      "id": "znlFu_lemsU",
+      "youtubeId": "znlFu_lemsU",
+      "title": "Family Affair",
+      "artist": "Mary J. Blige",
+      "cover": "https://i.ytimg.com/vi/znlFu_lemsU/hqdefault.jpg",
+      "views": 1100000000
+    },
+    {
+      "id": "vJwKKKd2ZYE",
+      "youtubeId": "vJwKKKd2ZYE",
+      "title": "Hot N*gga",
+      "artist": "Bobby Shmurda",
+      "cover": "https://i.ytimg.com/vi/vJwKKKd2ZYE/hqdefault.jpg",
+      "views": 1000000000
+    },
+    {
+      "id": "ViwtNLUqkMY",
+      "youtubeId": "ViwtNLUqkMY",
+      "title": "Crazy In Love ft. JAY Z",
+      "artist": "Beyoncé",
+      "cover": "https://i.ytimg.com/vi/ViwtNLUqkMY/hqdefault.jpg",
+      "views": 1000000000
+    },
+    {
+      "id": "OZLUa8JUR18",
+      "youtubeId": "OZLUa8JUR18",
+      "title": "Mirror ft. Bruno Mars ft. Bruno Mars",
+      "artist": "Lil Wayne",
+      "cover": "https://i.ytimg.com/vi/OZLUa8JUR18/hqdefault.jpg",
+      "views": 999000000
+    },
+    {
+      "id": "rywUS-ohqeE",
+      "youtubeId": "rywUS-ohqeE",
+      "title": "No One",
+      "artist": "Alicia Keys",
+      "cover": "https://i.ytimg.com/vi/rywUS-ohqeE/hqdefault.jpg",
+      "views": 974000000
+    },
+    {
+      "id": "Wa5B22KAkEk",
+      "youtubeId": "Wa5B22KAkEk",
+      "title": "Young, Wild and Free ft. Bruno Mars",
+      "artist": "Snoop Dogg & Wiz Khalifa",
+      "cover": "https://i.ytimg.com/vi/Wa5B22KAkEk/hqdefault.jpg",
+      "views": 947000000
+    },
+    {
+      "id": "YaEG2aWJnZ8",
+      "youtubeId": "YaEG2aWJnZ8",
+      "title": "Unstoppable",
+      "artist": "Sia",
+      "cover": "https://i.ytimg.com/vi/YaEG2aWJnZ8/hqdefault.jpg",
+      "views": 931000000,
+      "viral": true
+    },
+    {
+      "id": "p03TIGqEc8o",
+      "youtubeId": "p03TIGqEc8o",
+      "title": "1, 2, 3 (feat. Jason Derulo & De La Ghetto)",
+      "artist": "Sofia Reyes",
+      "cover": "https://i.ytimg.com/vi/p03TIGqEc8o/hqdefault.jpg",
+      "views": 920000000,
+      "viral": true
+    },
+    {
+      "id": "gl1aHhXnN1k",
+      "youtubeId": "gl1aHhXnN1k",
+      "title": "thank u, next",
+      "artist": "Ariana Grande",
+      "cover": "https://i.ytimg.com/vi/gl1aHhXnN1k/hqdefault.jpg",
+      "views": 903000000,
+      "viral": true
+    },
+    {
+      "id": "J3UjJ4wKLkg",
+      "youtubeId": "J3UjJ4wKLkg",
+      "title": "Take A Bow",
+      "artist": "Rihanna",
+      "cover": "https://i.ytimg.com/vi/J3UjJ4wKLkg/hqdefault.jpg",
+      "views": 902000000
+    },
+    {
+      "id": "nmjdaBaZe8Y",
+      "youtubeId": "nmjdaBaZe8Y",
+      "title": "With You",
+      "artist": "Chris Brown",
+      "cover": "https://i.ytimg.com/vi/nmjdaBaZe8Y/hqdefault.jpg",
+      "views": 883000000
+    },
+    {
+      "id": "GKSRyLdjsPA",
+      "youtubeId": "GKSRyLdjsPA",
+      "title": "The Greatest",
+      "artist": "Sia",
+      "cover": "https://i.ytimg.com/vi/GKSRyLdjsPA/hqdefault.jpg",
+      "views": 843000000,
+      "viral": true
+    },
+    {
+      "id": "p1JPKLa-Ofc",
+      "youtubeId": "p1JPKLa-Ofc",
+      "title": "Drunk in Love (Explicit) ft. JAY Z",
+      "artist": "Beyoncé",
+      "cover": "https://i.ytimg.com/vi/p1JPKLa-Ofc/hqdefault.jpg",
+      "views": 827000000
+    },
+    {
+      "id": "0habxsuXW4g",
+      "youtubeId": "0habxsuXW4g",
+      "title": "We Belong Together",
+      "artist": "Mariah Carey",
+      "cover": "https://i.ytimg.com/vi/0habxsuXW4g/hqdefault.jpg",
+      "views": 808000000
+    },
+    {
+      "id": "oygrmJFKYZY",
+      "youtubeId": "oygrmJFKYZY",
+      "title": "Don't Start Now",
+      "artist": "Dua Lipa",
+      "cover": "https://i.ytimg.com/vi/oygrmJFKYZY/hqdefault.jpg",
+      "views": 783000000,
+      "viral": true
+    },
+    {
+      "id": "H64QG4UsrGI",
+      "youtubeId": "H64QG4UsrGI",
+      "title": "Let Me Love You",
+      "artist": "Mario",
+      "cover": "https://i.ytimg.com/vi/H64QG4UsrGI/hqdefault.jpg",
+      "views": 774000000
+    },
+    {
+      "id": "KV2ssT8lzj8",
+      "youtubeId": "KV2ssT8lzj8",
+      "title": "No Love ft. Lil Wayne",
+      "artist": "Eminem",
+      "cover": "https://i.ytimg.com/vi/KV2ssT8lzj8/hqdefault.jpg",
+      "views": 772000000
+    },
+    {
+      "id": "2IH8tNQAzSs",
+      "youtubeId": "2IH8tNQAzSs",
+      "title": "Lollipop ft. Static",
+      "artist": "Lil Wayne",
+      "cover": "https://i.ytimg.com/vi/2IH8tNQAzSs/hqdefault.jpg",
+      "views": 757000000
+    },
+    {
+      "id": "nWAGLkyxQG0",
+      "youtubeId": "nWAGLkyxQG0",
+      "title": "Black And Yellow [G-Mix] ft. Snoop Dogg, Juicy J & T-Pain",
+      "artist": "Wiz Khalifa",
+      "cover": "https://i.ytimg.com/vi/nWAGLkyxQG0/hqdefault.jpg",
+      "views": 743000000
+    },
+    {
+      "id": "MsXdUtlDVhk",
+      "youtubeId": "MsXdUtlDVhk",
+      "title": "Lady Gaga - Bloody Mary",
+      "artist": "itsAirLow",
+      "cover": "https://i.ytimg.com/vi/MsXdUtlDVhk/hqdefault.jpg",
+      "views": 741000000,
+      "viral": true
+    },
+    {
+      "id": "50VNCymT-Cs",
+      "youtubeId": "50VNCymT-Cs",
+      "title": "Let Me Down Slowly",
+      "artist": "Alec Benjamin",
+      "cover": "https://i.ytimg.com/vi/50VNCymT-Cs/hqdefault.jpg",
+      "views": 738000000,
+      "viral": true
+    },
+    {
+      "id": "YQ-qToZUybM",
+      "youtubeId": "YQ-qToZUybM",
+      "title": "Die For You",
+      "artist": "The Weeknd, Ariana Grande",
+      "cover": "https://i.ytimg.com/vi/YQ-qToZUybM/hqdefault.jpg",
+      "views": 728000000,
+      "viral": true
+    },
+    {
+      "id": "5D3crqpClPY",
+      "youtubeId": "5D3crqpClPY",
+      "title": "Many Men (Wish Death)",
+      "artist": "50 Cent",
+      "cover": "https://i.ytimg.com/vi/5D3crqpClPY/hqdefault.jpg",
+      "views": 696000000
+    },
+    {
+      "id": "k6M5C-oKw9k",
+      "youtubeId": "k6M5C-oKw9k",
+      "title": "Miss Independent",
+      "artist": "Ne-Yo",
+      "cover": "https://i.ytimg.com/vi/k6M5C-oKw9k/hqdefault.jpg",
+      "views": 689000000
+    },
+    {
+      "id": "Eo-KmOd3i7s",
+      "youtubeId": "Eo-KmOd3i7s",
+      "title": "Bye Bye Bye",
+      "artist": "NSYNC",
+      "cover": "https://i.ytimg.com/vi/Eo-KmOd3i7s/hqdefault.jpg",
+      "views": 649000000,
+      "viral": true
+    },
+    {
+      "id": "ZmDBbnmKpqQ",
+      "youtubeId": "ZmDBbnmKpqQ",
+      "title": "drivers license",
+      "artist": "Olivia Rodrigo",
+      "cover": "https://i.ytimg.com/vi/ZmDBbnmKpqQ/hqdefault.jpg",
+      "views": 649000000,
+      "viral": true
+    },
+    {
+      "id": "6swmTBVI83k",
+      "youtubeId": "6swmTBVI83k",
+      "title": "MONTERO (Call Me By Your Name)",
+      "artist": "Lil Nas X",
+      "cover": "https://i.ytimg.com/vi/6swmTBVI83k/hqdefault.jpg",
+      "views": 644000000,
+      "viral": true
+    },
+    {
+      "id": "2EwViQxSJJQ",
+      "youtubeId": "2EwViQxSJJQ",
+      "title": "Irreplaceable",
+      "artist": "Beyoncé",
+      "cover": "https://i.ytimg.com/vi/2EwViQxSJJQ/hqdefault.jpg",
+      "views": 629000000
+    },
+    {
+      "id": "DksSPZTZES0",
+      "youtubeId": "DksSPZTZES0",
+      "title": "Cry Me A River",
+      "artist": "Justin Timberlake",
+      "cover": "https://i.ytimg.com/vi/DksSPZTZES0/hqdefault.jpg",
+      "views": 623000000
+    },
+    {
+      "id": "GrAchTdepsU",
+      "youtubeId": "GrAchTdepsU",
+      "title": "Mood ft. iann dior",
+      "artist": "24kGoldn",
+      "cover": "https://i.ytimg.com/vi/GrAchTdepsU/hqdefault.jpg",
+      "views": 576000000,
+      "viral": true
+    },
+    {
+      "id": "HwctEiWLe84",
+      "youtubeId": "HwctEiWLe84",
+      "title": "New Flame ft. Usher, Rick Ross",
+      "artist": "Chris Brown",
+      "cover": "https://i.ytimg.com/vi/HwctEiWLe84/hqdefault.jpg",
+      "views": 572000000
+    }
+  ]
+}
