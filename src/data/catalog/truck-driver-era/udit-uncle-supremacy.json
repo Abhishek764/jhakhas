@@ -1,0 +1,480 @@
+{
+  "query": "udit narayan 90s hit songs",
+  "reelsQuery": "instagram reels trending udit narayan 90s songs",
+  "rankedBy": "views",
+  "sources": [
+    {
+      "id": "PLpde7PPT3W3_MSdd4ln3pnr81N5ycvQSb",
+      "title": "Meri Aankhon Mai Hai Vo, Meri Saanson Mai Hai Vo 💗| Koi Mil Gaya Type Songs | Old Bollywood Classic Songs Trending On Reels",
+      "viral": true
+    },
+    {
+      "id": "PL3ieNOeF-_sLs1WHXjigS2WG_LroeyijY",
+      "title": "90s song",
+      "viral": true
+    },
+    {
+      "id": "PLApiqZGU_L0_62oaY2A6pTTX9-g0f5bgy",
+      "title": "90s songs",
+      "viral": true
+    },
+    {
+      "id": "PLEdaGDsioLP4",
+      "title": "Udit Narayan Hits",
+      "viral": false
+    },
+    {
+      "id": "PLVCunFqPPOVTI9BNs-_IQwUlxU3A1ctu_",
+      "title": "Hits of udit narayan",
+      "viral": false
+    },
+    {
+      "id": "PLYIexFLR0T0kR84HfNZ4HEwpC8anKzTug",
+      "title": "Udit Narayan All Time Jhankar Favourites | 90's Hits Hindi Songs",
+      "viral": false
+    },
+    {
+      "id": "PLO6WOx_nE9UIidHu4YvaynSdRy76KKaSm",
+      "title": "Ishtar Music Golden Voices : Kumar Sanu & Anuradha Paudwal ~ Bollywood Romantic Hits !!",
+      "viral": false
+    }
+  ],
+  "tracks": [
+    {
+      "id": "6qBdQzPnw4E",
+      "youtubeId": "6qBdQzPnw4E",
+      "title": "Dil Laga Liya Maine Tumse Pyaar Karke",
+      "artist": "Alka Yagnik",
+      "cover": "https://i.ytimg.com/vi/6qBdQzPnw4E/hqdefault.jpg",
+      "views": 1300000000,
+      "viral": true
+    },
+    {
+      "id": "6z1U-kJ3xJE",
+      "youtubeId": "6z1U-kJ3xJE",
+      "title": "Chunnari Chunnari",
+      "artist": "Biwi No.1",
+      "cover": "https://i.ytimg.com/vi/6z1U-kJ3xJE/hqdefault.jpg",
+      "views": 841000000,
+      "viral": true
+    },
+    {
+      "id": "eM8Mjuq4MwQ",
+      "youtubeId": "eM8Mjuq4MwQ",
+      "title": "Aankhein Khuli",
+      "artist": "Shah Rukh Khan",
+      "cover": "https://i.ytimg.com/vi/eM8Mjuq4MwQ/hqdefault.jpg",
+      "views": 689000000
+    },
+    {
+      "id": "m6Y8xEfyXTs",
+      "youtubeId": "m6Y8xEfyXTs",
+      "title": "Main Yahaan Hoon",
+      "artist": "Shah Rukh Khan",
+      "cover": "https://i.ytimg.com/vi/m6Y8xEfyXTs/hqdefault.jpg",
+      "views": 668000000,
+      "viral": true
+    },
+    {
+      "id": "B2aHXbnu9dI",
+      "youtubeId": "B2aHXbnu9dI",
+      "title": "Main Agar Saamne",
+      "artist": "Abhijeet",
+      "cover": "https://i.ytimg.com/vi/B2aHXbnu9dI/hqdefault.jpg",
+      "views": 638000000,
+      "viral": true
+    },
+    {
+      "id": "sWqjZpBtcxc",
+      "youtubeId": "sWqjZpBtcxc",
+      "title": "Aye Mere Humsafar",
+      "artist": "Aamir Khan",
+      "cover": "https://i.ytimg.com/vi/sWqjZpBtcxc/hqdefault.jpg",
+      "views": 628000000
+    },
+    {
+      "id": "lZ2PhyBF3GQ",
+      "youtubeId": "lZ2PhyBF3GQ",
+      "title": "Dil To Pagal Hai",
+      "artist": "Shah Rukh Khan",
+      "cover": "https://i.ytimg.com/vi/lZ2PhyBF3GQ/hqdefault.jpg",
+      "views": 619000000,
+      "viral": true
+    },
+    {
+      "id": "VOZEBZKd2Pc",
+      "youtubeId": "VOZEBZKd2Pc",
+      "title": "Jo Beech Bajariya Tune",
+      "artist": "Sapna Awasthi",
+      "cover": "https://i.ytimg.com/vi/VOZEBZKd2Pc/hqdefault.jpg",
+      "views": 614000000,
+      "viral": true
+    },
+    {
+      "id": "ZfZPVSiNasI",
+      "youtubeId": "ZfZPVSiNasI",
+      "title": "Kasam Khake Kaho",
+      "artist": "Preity Zinta Arjun",
+      "cover": "https://i.ytimg.com/vi/ZfZPVSiNasI/hqdefault.jpg",
+      "views": 600000000,
+      "viral": true
+    },
+    {
+      "id": "yIzCBU0_LyY",
+      "youtubeId": "yIzCBU0_LyY",
+      "title": "Mere Mehboob Qayamat Hogi (Original) - Mr. X In Bombay - Kishore Kumar's Greatest Hits - Old",
+      "artist": "Bollywood Classics",
+      "cover": "https://i.ytimg.com/vi/yIzCBU0_LyY/hqdefault.jpg",
+      "views": 575000000,
+      "viral": true
+    },
+    {
+      "id": "BE8_rNJOQ-0",
+      "youtubeId": "BE8_rNJOQ-0",
+      "title": "Shah Rukh Khan",
+      "artist": "Udit Narayan",
+      "cover": "https://i.ytimg.com/vi/BE8_rNJOQ-0/hqdefault.jpg",
+      "views": 573000000
+    },
+    {
+      "id": "caEfgyFv4SM",
+      "youtubeId": "caEfgyFv4SM",
+      "title": "Chhote Chhote Bhaiyon Ke Bade Bhaiyya - Hum Saath Saath Hain - Bollywood Wedding",
+      "artist": "Rajshri",
+      "cover": "https://i.ytimg.com/vi/caEfgyFv4SM/hqdefault.jpg",
+      "views": 567000000
+    },
+    {
+      "id": "XR7qvTgQ19o",
+      "youtubeId": "XR7qvTgQ19o",
+      "title": "Taaron Ka Chamakta Hum Tumhare Hain Sanam",
+      "artist": "T-Series",
+      "cover": "https://i.ytimg.com/vi/XR7qvTgQ19o/hqdefault.jpg",
+      "views": 544000000
+    },
+    {
+      "id": "kzTWRX9Dhrg",
+      "youtubeId": "kzTWRX9Dhrg",
+      "title": "Chalte Chalte",
+      "artist": "Shah Rukh Khan",
+      "cover": "https://i.ytimg.com/vi/kzTWRX9Dhrg/hqdefault.jpg",
+      "views": 494000000,
+      "viral": true
+    },
+    {
+      "id": "zWPsjhBaRb0",
+      "youtubeId": "zWPsjhBaRb0",
+      "title": "Humko Humise Chura Lo",
+      "artist": "Shah Rukh Khan",
+      "cover": "https://i.ytimg.com/vi/zWPsjhBaRb0/hqdefault.jpg",
+      "views": 486000000
+    },
+    {
+      "id": "g0eO74UmRBs",
+      "youtubeId": "g0eO74UmRBs",
+      "title": "Kal Ho Naa Ho",
+      "artist": "Shah Rukh Khan",
+      "cover": "https://i.ytimg.com/vi/g0eO74UmRBs/hqdefault.jpg",
+      "views": 402000000,
+      "viral": true
+    },
+    {
+      "id": "iZAv9zDeFSc",
+      "youtubeId": "iZAv9zDeFSc",
+      "title": "Dulhe Ka Sehra",
+      "artist": "AkshayKumar",
+      "cover": "https://i.ytimg.com/vi/iZAv9zDeFSc/hqdefault.jpg",
+      "views": 398000000,
+      "viral": true
+    },
+    {
+      "id": "OtKa_eN88Qo",
+      "youtubeId": "OtKa_eN88Qo",
+      "title": "Pehle Kabhi Na Mera Haal",
+      "artist": "Salman Khan",
+      "cover": "https://i.ytimg.com/vi/OtKa_eN88Qo/hqdefault.jpg",
+      "views": 384000000
+    },
+    {
+      "id": "EGxJr68XhR0",
+      "youtubeId": "EGxJr68XhR0",
+      "title": "Milte Milte Haseen Wadiyon Mein",
+      "artist": "Vipin Sachdevan",
+      "cover": "https://i.ytimg.com/vi/EGxJr68XhR0/hqdefault.jpg",
+      "views": 383000000,
+      "viral": true
+    },
+    {
+      "id": "PqiddY3o3aY",
+      "youtubeId": "PqiddY3o3aY",
+      "title": "Dil Kehta Hai",
+      "artist": "Kumar Sanu",
+      "cover": "https://i.ytimg.com/vi/PqiddY3o3aY/hqdefault.jpg",
+      "views": 366000000,
+      "viral": true
+    },
+    {
+      "id": "fBSYNez5d8o",
+      "youtubeId": "fBSYNez5d8o",
+      "title": "Gori Hain Kalaiyan",
+      "artist": "Shabbir Kumar",
+      "cover": "https://i.ytimg.com/vi/fBSYNez5d8o/hqdefault.jpg",
+      "views": 353000000,
+      "viral": true
+    },
+    {
+      "id": "bBvlfHU4nDI",
+      "youtubeId": "bBvlfHU4nDI",
+      "title": "Andekhi Anjaani",
+      "artist": "Hrithik Roshan",
+      "cover": "https://i.ytimg.com/vi/bBvlfHU4nDI/hqdefault.jpg",
+      "views": 326000000
+    },
+    {
+      "id": "Swlik5Hfu-A",
+      "youtubeId": "Swlik5Hfu-A",
+      "title": "Pardesi Pardesi",
+      "artist": "Udit Narayan",
+      "cover": "https://i.ytimg.com/vi/Swlik5Hfu-A/hqdefault.jpg",
+      "views": 320000000,
+      "viral": true
+    },
+    {
+      "id": "Kd57YHWqrsI",
+      "youtubeId": "Kd57YHWqrsI",
+      "title": "Hostel Sharry Mann",
+      "artist": "Parmish Verma",
+      "cover": "https://i.ytimg.com/vi/Kd57YHWqrsI/hqdefault.jpg",
+      "views": 319000000,
+      "viral": true
+    },
+    {
+      "id": "BIX8Dfa05lQ",
+      "youtubeId": "BIX8Dfa05lQ",
+      "title": "Mubarak Ho Tumko Ye Shaadi",
+      "artist": "Abhishek B",
+      "cover": "https://i.ytimg.com/vi/BIX8Dfa05lQ/hqdefault.jpg",
+      "views": 319000000
+    },
+    {
+      "id": "bKZTnnFU9HA",
+      "youtubeId": "bKZTnnFU9HA",
+      "title": "Kuch Kuch Hota Hai: Title Track",
+      "artist": "Shah Rukh Khan",
+      "cover": "https://i.ytimg.com/vi/bKZTnnFU9HA/hqdefault.jpg",
+      "views": 313000000,
+      "viral": true
+    },
+    {
+      "id": "PlN6oP-Nlno",
+      "youtubeId": "PlN6oP-Nlno",
+      "title": "Sona Kitna Sona Hai",
+      "artist": "Govinda",
+      "cover": "https://i.ytimg.com/vi/PlN6oP-Nlno/hqdefault.jpg",
+      "views": 308000000
+    },
+    {
+      "id": "e1edxTqJnKk",
+      "youtubeId": "e1edxTqJnKk",
+      "title": "Maahi",
+      "artist": "Kangana Ranaut",
+      "cover": "https://i.ytimg.com/vi/e1edxTqJnKk/hqdefault.jpg",
+      "views": 307000000,
+      "viral": true
+    },
+    {
+      "id": "C9efe0rjDlE",
+      "youtubeId": "C9efe0rjDlE",
+      "title": "Dil Hai Ki Manta Nahin",
+      "artist": "Anuradha Paudwal",
+      "cover": "https://i.ytimg.com/vi/C9efe0rjDlE/hqdefault.jpg",
+      "views": 286000000,
+      "viral": true
+    },
+    {
+      "id": "M5QjaZ7XgF0",
+      "youtubeId": "M5QjaZ7XgF0",
+      "title": "Sajan Tumse Pyar",
+      "artist": "Udit N",
+      "cover": "https://i.ytimg.com/vi/M5QjaZ7XgF0/hqdefault.jpg",
+      "views": 282000000,
+      "viral": true
+    },
+    {
+      "id": "zNDIZ7ujgFE",
+      "youtubeId": "zNDIZ7ujgFE",
+      "title": "Ankhiyon Se Goli Mare",
+      "artist": "Govinda",
+      "cover": "https://i.ytimg.com/vi/zNDIZ7ujgFE/hqdefault.jpg",
+      "views": 281000000,
+      "viral": true
+    },
+    {
+      "id": "dc5bEPnBZEk",
+      "youtubeId": "dc5bEPnBZEk",
+      "title": "Pyar Dilon Ka Mela Hai",
+      "artist": "Salman",
+      "cover": "https://i.ytimg.com/vi/dc5bEPnBZEk/hqdefault.jpg",
+      "views": 271000000,
+      "viral": true
+    },
+    {
+      "id": "lzEop75AeOk",
+      "youtubeId": "lzEop75AeOk",
+      "title": "Naiyo Lagda - Kisi Ka Bhai Kisi Ki Jaan",
+      "artist": "Salman Khan",
+      "cover": "https://i.ytimg.com/vi/lzEop75AeOk/hqdefault.jpg",
+      "views": 269000000,
+      "viral": true
+    },
+    {
+      "id": "Jn5hsfbhWx4",
+      "youtubeId": "Jn5hsfbhWx4",
+      "title": "Munni Badnaam Hui",
+      "artist": "Malaika Arora",
+      "cover": "https://i.ytimg.com/vi/Jn5hsfbhWx4/hqdefault.jpg",
+      "views": 269000000,
+      "viral": true
+    },
+    {
+      "id": "r-u7UY3yagM",
+      "youtubeId": "r-u7UY3yagM",
+      "title": "Tumsa Koi Pyaara",
+      "artist": "Kumar Sanu",
+      "cover": "https://i.ytimg.com/vi/r-u7UY3yagM/hqdefault.jpg",
+      "views": 258000000,
+      "viral": true
+    },
+    {
+      "id": "-u1YYyRmmsc",
+      "youtubeId": "-u1YYyRmmsc",
+      "title": "Dhadkan",
+      "artist": "Mahima Choudhary",
+      "cover": "https://i.ytimg.com/vi/-u1YYyRmmsc/hqdefault.jpg",
+      "views": 257000000,
+      "viral": true
+    },
+    {
+      "id": "rrZcR4GzWq8",
+      "youtubeId": "rrZcR4GzWq8",
+      "title": "Mujhe Neend Na Aaye",
+      "artist": "Aamir Khan",
+      "cover": "https://i.ytimg.com/vi/rrZcR4GzWq8/hqdefault.jpg",
+      "views": 253000000
+    },
+    {
+      "id": "q7xvPRREcJs",
+      "youtubeId": "q7xvPRREcJs",
+      "title": "Kab Ban Jayega Tere Kabil Mera Dil - Hai Dil",
+      "artist": "Alka",
+      "cover": "https://i.ytimg.com/vi/q7xvPRREcJs/hqdefault.jpg",
+      "views": 241000000,
+      "viral": true
+    },
+    {
+      "id": "bWNkpJdkOj4",
+      "youtubeId": "bWNkpJdkOj4",
+      "title": "Dholna",
+      "artist": "Shah Rukh Khan",
+      "cover": "https://i.ytimg.com/vi/bWNkpJdkOj4/hqdefault.jpg",
+      "views": 239000000
+    },
+    {
+      "id": "BOEOSdwC7RA",
+      "youtubeId": "BOEOSdwC7RA",
+      "title": "Hai Dil Full Video",
+      "artist": "Dil Ka Rishta",
+      "cover": "https://i.ytimg.com/vi/BOEOSdwC7RA/hqdefault.jpg",
+      "views": 237000000,
+      "viral": true
+    },
+    {
+      "id": "NXDcea-5IfA",
+      "youtubeId": "NXDcea-5IfA",
+      "title": "Dil Na Diya",
+      "artist": "Hrithik Roshan",
+      "cover": "https://i.ytimg.com/vi/NXDcea-5IfA/hqdefault.jpg",
+      "views": 232000000,
+      "viral": true
+    },
+    {
+      "id": "1BWdglekty0",
+      "youtubeId": "1BWdglekty0",
+      "title": "Maahi Ve",
+      "artist": "Shah Rukh Khan",
+      "cover": "https://i.ytimg.com/vi/1BWdglekty0/hqdefault.jpg",
+      "views": 231000000,
+      "viral": true
+    },
+    {
+      "id": "3Z_x7vBqr6E",
+      "youtubeId": "3Z_x7vBqr6E",
+      "title": "Tum Dil Ki Dhadkan Mein",
+      "artist": "Suniel Shetty",
+      "cover": "https://i.ytimg.com/vi/3Z_x7vBqr6E/hqdefault.jpg",
+      "views": 217000000,
+      "viral": true
+    },
+    {
+      "id": "OgocnLh9P1M",
+      "youtubeId": "OgocnLh9P1M",
+      "title": "Aankh Hai Bhari Bhari",
+      "artist": "Ishtar Music",
+      "cover": "https://i.ytimg.com/vi/OgocnLh9P1M/hqdefault.jpg",
+      "views": 212000000,
+      "viral": true
+    },
+    {
+      "id": "WAxsu_6lnkY",
+      "youtubeId": "WAxsu_6lnkY",
+      "title": "Dil Ka Rishta Song - Aishwarya Rai,Arjun Rampal, Alka Yagnik,Udit Narayan,Kumar Sanu, Nadeem-Shravan",
+      "artist": "Tips",
+      "cover": "https://i.ytimg.com/vi/WAxsu_6lnkY/hqdefault.jpg",
+      "views": 208000000
+    },
+    {
+      "id": "Rcu2AAjdTjE",
+      "youtubeId": "Rcu2AAjdTjE",
+      "title": "Aayega Maza Ab Barsaat Ka",
+      "artist": "Akshay Kumar",
+      "cover": "https://i.ytimg.com/vi/Rcu2AAjdTjE/hqdefault.jpg",
+      "views": 207000000,
+      "viral": true
+    },
+    {
+      "id": "G_cPeALjy0s",
+      "youtubeId": "G_cPeALjy0s",
+      "title": "Pyaar Karte Ho Na Javed-Mohsin",
+      "artist": "Stebin B",
+      "cover": "https://i.ytimg.com/vi/G_cPeALjy0s/hqdefault.jpg",
+      "views": 199000000,
+      "viral": true
+    },
+    {
+      "id": "Zj4kxvejV2Q",
+      "youtubeId": "Zj4kxvejV2Q",
+      "title": "Dil Tote Tote Ho Gaya",
+      "artist": "Shweta Shetty",
+      "cover": "https://i.ytimg.com/vi/Zj4kxvejV2Q/hqdefault.jpg",
+      "views": 197000000,
+      "viral": true
+    },
+    {
+      "id": "_4Ft9UIKzwk",
+      "youtubeId": "_4Ft9UIKzwk",
+      "title": "Yeh Dil Deewana",
+      "artist": "Shah Rukh Khan",
+      "cover": "https://i.ytimg.com/vi/_4Ft9UIKzwk/hqdefault.jpg",
+      "views": 190000000,
+      "viral": true
+    },
+    {
+      "id": "2zVujkj8pBg",
+      "youtubeId": "2zVujkj8pBg",
+      "title": "Bheed Mein Tanhaai Mein",
+      "artist": "Tumsa Nahin Dekha",
+      "cover": "https://i.ytimg.com/vi/2zVujkj8pBg/hqdefault.jpg",
+      "views": 190000000
+    }
+  ]
+}
