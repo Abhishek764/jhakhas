@@ -1,0 +1,36 @@
+name: Vibe or tape request
+description: Suggest a new vibe or tape, or flag a song that doesn't belong.
+labels: [catalog]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Request
+      options:
+        - A new tape in an existing vibe
+        - A new vibe
+        - A wrong or missing song
+        - A badly written title or artist
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Vibe or tape
+      description: The page it's about, or the name you'd give a new one.
+      placeholder: Villain Era / Sigma Grindset
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: The mood in a sentence, or which song is wrong and why.
+    validations:
+      required: true
+  - type: input
+    id: playlist
+    attributes:
+      label: YouTube playlist
+      description: A public playlist that captures the mood helps the most.
+      placeholder: https://www.youtube.com/playlist?list=...
