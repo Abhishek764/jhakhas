@@ -1,7 +1,10 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import LiquidLens from "@/components/LiquidLens";
 import type { Track } from "@/data/types";
+import { whenIdle } from "@/lib/cover";
+import { isLite } from "@/lib/device";
 
 type YTPlayer = {
   playVideo: () => void;
@@ -55,91 +58,145 @@ function formatTime(seconds: number): string {
   return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, "0")}`;
 }
 
-export default function Player({ tracks }: { tracks: Track[] }) {
-  const [index, setIndex] = useState(0);
+/**
+ * Audio-only YouTube player. The parent owns which track is current
+ * (`index`), so a track list elsewhere on the page can drive it. Colours come
+ * from the surrounding ThemeScope's CSS variables.
+ */
+export default function Player({
+  tracks,
+  index: rawIndex,
+  onIndexChange,
+  onPlayingChange,
+  playToken = 0,
+}: {
+  tracks: Track[];
+  index: number;
+  onIndexChange: (next: number) => void;
+  onPlayingChange?: (playing: boolean) => void;
+  /** Bump to ask for playback of the current track (e.g. a "Play" button elsewhere). */
+  playToken?: number;
+}) {
+  // Clamp so a stale or bad index from the parent can never crash the deck.
+  const index = Math.min(Math.max(0, rawIndex), tracks.length - 1);
   const [ready, setReady] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [position, setPosition] = useState(0);
   const [duration, setDuration] = useState(0);
+  // SVG-filter refraction in backdrop-filter only renders in Chromium.
+  const [lens, setLens] = useState(false);
+  useEffect(() => {
+    const brands = (navigator as Navigator & { userAgentData?: { brands?: { brand: string }[] } }).userAgentData?.brands;
+    setLens(!isLite() && Boolean(brands?.some((b) => /Chromium/i.test(b.brand))));
+  }, []);
 
   const playerRef = useRef<YTPlayer | null>(null);
   const mountRef = useRef<HTMLDivElement | null>(null);
   const barRef = useRef<HTMLDivElement | null>(null);
-  // Kept in a ref so the onStateChange handler always advances from the
-  // current track without being re-registered on every index change.
-  const indexRef = useRef(0);
+  // The YouTube callbacks are registered once; refs keep them current.
+  const indexRef = useRef(index);
   indexRef.current = index;
+  const loadedRef = useRef(index);
+  const onIndexChangeRef = useRef(onIndexChange);
+  onIndexChangeRef.current = onIndexChange;
+  const onPlayingChangeRef = useRef(onPlayingChange);
+  onPlayingChangeRef.current = onPlayingChange;
 
   const track = tracks[index];
 
-  // Start somewhere random so two people opening the site hear different songs.
-  useEffect(() => {
-    setIndex(Math.floor(Math.random() * tracks.length));
-  }, [tracks.length]);
+  const setPlayingBoth = useCallback((value: boolean) => {
+    setPlaying(value);
+    onPlayingChangeRef.current?.(value);
+  }, []);
 
-  const goTo = useCallback(
-    (next: number) => {
-      const wrapped = ((next % tracks.length) + tracks.length) % tracks.length;
-      setIndex(wrapped);
-      setPosition(0);
-      setDuration(0);
-      const player = playerRef.current;
-      if (player) {
-        player.loadVideoById({
-          videoId: tracks[wrapped].youtubeId,
-          startSeconds: tracks[wrapped].startAt ?? 0,
-        });
-        setPlaying(true);
-      }
+  const step = useCallback(
+    (delta: number) => {
+      const next = (((indexRef.current + delta) % tracks.length) + tracks.length) % tracks.length;
+      onIndexChangeRef.current(next);
     },
-    [tracks],
+    [tracks.length],
   );
 
   useEffect(() => {
     let cancelled = false;
 
-    loadIframeApi().then(() => {
+    // The IFrame API is ~1 MB of YouTube script: fetch it once the page is
+    // idle, or straight away if the visitor reaches for the deck first.
+    let started = false;
+    const start = () => {
+      if (started) return;
+      started = true;
+      loadIframeApi().then(build);
+    };
+    const cancelIdle = whenIdle(start, 2500);
+    window.addEventListener("pointerdown", start, { once: true });
+    window.addEventListener("keydown", start, { once: true });
+
+    function build() {
       if (cancelled || !mountRef.current || !window.YT) return;
+      const first = tracks[indexRef.current];
+      loadedRef.current = indexRef.current;
       playerRef.current = new window.YT.Player(mountRef.current, {
-        videoId: tracks[indexRef.current].youtubeId,
+        videoId: first.youtubeId,
         playerVars: {
           controls: 0,
           disablekb: 1,
           playsinline: 1,
           rel: 0,
           modestbranding: 1,
-          start: tracks[indexRef.current].startAt ?? 0,
+          start: first.startAt ?? 0,
         },
         events: {
           onReady: (event: { target: YTPlayer }) => {
             if (cancelled) return;
-            // The embed restores the viewer's watch-history position for a
-            // video; pin it to our own start point instead.
-            event.target.seekTo(tracks[indexRef.current].startAt ?? 0, true);
+            // The embed restores the viewer's watch-history position; pin it.
+            event.target.seekTo(first.startAt ?? 0, true);
             event.target.pauseVideo();
             setReady(true);
           },
           onStateChange: (event: { data: number }) => {
             if (cancelled || !window.YT) return;
             const state = window.YT.PlayerState;
-            if (event.data === state.ENDED) goTo(indexRef.current + 1);
-            else if (event.data === state.PLAYING) setPlaying(true);
-            else if (event.data === state.PAUSED) setPlaying(false);
+            if (event.data === state.ENDED) step(1);
+            else if (event.data === state.PLAYING) setPlayingBoth(true);
+            else if (event.data === state.PAUSED) setPlayingBoth(false);
           },
         },
       });
-    });
+    }
 
     return () => {
       cancelled = true;
+      cancelIdle();
+      window.removeEventListener("pointerdown", start);
+      window.removeEventListener("keydown", start);
       playerRef.current?.destroy();
       playerRef.current = null;
     };
-    // Built once; track changes go through loadVideoById.
+    // Built once per tape; track changes go through loadVideoById below.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }, [tracks]);
 
-  // Poll transport state — the IFrame API exposes no time-update event.
+  // The parent picked a different track: load it (loadVideoById autoplays).
+  useEffect(() => {
+    const player = playerRef.current;
+    if (!ready || !player || loadedRef.current === index) return;
+    loadedRef.current = index;
+    setPosition(0);
+    setDuration(0);
+    player.loadVideoById({ videoId: tracks[index].youtubeId, startSeconds: tracks[index].startAt ?? 0 });
+    setPlayingBoth(true);
+  }, [index, ready, tracks, setPlayingBoth]);
+
+  // Outside "play" request for the track that's already loaded.
+  useEffect(() => {
+    if (playToken === 0 || !ready) return;
+    if (loadedRef.current === index) playerRef.current?.playVideo();
+    // Only the token should trigger this; index changes load via the effect above.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [playToken, ready]);
+
+  // Poll transport state: the IFrame API has no time-update event.
   useEffect(() => {
     if (!ready) return;
     const id = window.setInterval(() => {
@@ -150,6 +207,61 @@ export default function Player({ tracks }: { tracks: Track[] }) {
     }, 250);
     return () => window.clearInterval(id);
   }, [ready]);
+
+  // The tab title names the song once listening starts, and is restored on leave.
+  const baseTitleRef = useRef<string | null>(null);
+  const startedRef = useRef(false);
+  useEffect(() => {
+    if (baseTitleRef.current === null) baseTitleRef.current = document.title;
+    if (playing) startedRef.current = true;
+    if (!startedRef.current) return;
+    document.title = `${track.title} - ${track.artist} | Jhakhas`;
+  }, [track, playing]);
+  useEffect(
+    () => () => {
+      if (baseTitleRef.current !== null) document.title = baseTitleRef.current;
+    },
+    [],
+  );
+
+  // Lock screen, headset keys and the OS media panel.
+  useEffect(() => {
+    if (!("mediaSession" in navigator) || typeof MediaMetadata === "undefined") return;
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: track.title,
+      artist: track.artist,
+      album: "Jhakhas",
+      artwork: [{ src: track.cover, sizes: "480x360", type: "image/jpeg" }],
+    });
+  }, [track]);
+  useEffect(() => {
+    if (!("mediaSession" in navigator)) return;
+    navigator.mediaSession.playbackState = playing ? "playing" : "paused";
+  }, [playing]);
+  useEffect(() => {
+    if (!("mediaSession" in navigator)) return;
+    const session = navigator.mediaSession;
+    const handlers: [MediaSessionAction, MediaSessionActionHandler][] = [
+      ["play", () => playerRef.current?.playVideo()],
+      ["pause", () => playerRef.current?.pauseVideo()],
+      ["nexttrack", () => step(1)],
+      ["previoustrack", () => step(-1)],
+    ];
+    for (const [action, handler] of handlers) {
+      try {
+        session.setActionHandler(action, handler);
+      } catch {
+        // Older browsers reject actions they do not know.
+      }
+    }
+    return () => {
+      for (const [action] of handlers) {
+        try {
+          session.setActionHandler(action, null);
+        } catch {}
+      }
+    };
+  }, [step]);
 
   const togglePlay = useCallback(() => {
     const player = playerRef.current;
@@ -173,101 +285,96 @@ export default function Player({ tracks }: { tracks: Track[] }) {
 
   const progress = duration > 0 ? (position / duration) * 100 : 0;
 
-  const boardLine = (
-    <>
-      {track.title} <span className="text-white/35">/</span> {track.artist}
-    </>
-  );
+  const seekBy = (delta: number) => {
+    const player = playerRef.current;
+    if (!player || duration <= 0) return;
+    const to = Math.min(duration, Math.max(0, position + delta));
+    player.seekTo(to, true);
+    setPosition(to);
+  };
 
   return (
-    <div className="w-full max-w-xl">
-      {/*
-       * One molded glass slab: destination board on top (route-sign marquee,
-       * scrolling only while the tape plays; content duplicated so the -50%
-       * translate loops seamlessly), transport deck below.
-       */}
-      <div className="glass overflow-hidden rounded-2xl">
-        <div className="flex items-center gap-3 border-b border-white/10 px-4 py-2.5">
-          <span className="shrink-0 font-mono text-[10px] uppercase tracking-[0.2em] text-white/40">
-            Now playing
-          </span>
-          <div className="marquee min-w-0 flex-1">
-            <div
-              className="marquee-track animate-marquee font-mono text-[12.5px] uppercase tracking-[0.08em] text-marigold"
-              style={{ animationPlayState: playing ? "running" : "paused" }}
-            >
-              <span>{boardLine}</span>
-              <span aria-hidden="true">{boardLine}</span>
-            </div>
-          </div>
-        </div>
-
-        <div className="relative flex items-center gap-3 p-3 pr-4 sm:gap-4 sm:p-4 sm:pr-5">
-        {/* The video element itself is never shown — this is an audio experience. */}
+    <div className="w-full">
+      {lens && <LiquidLens />}
+      {/* Clear liquid glass: cover and title, the seek line, then the transport. */}
+      <div
+        data-playing={playing}
+        className={`liquid-glass prism overflow-hidden rounded-[34px] px-5 pb-3 pt-4 sm:px-7${lens ? " lens" : ""}`}
+      >
+        {/* The video element itself is never shown: this is an audio experience. */}
         <div className="pointer-events-none absolute h-px w-px overflow-hidden opacity-0">
           <div ref={mountRef} />
         </div>
 
-        <div className="relative h-14 w-14 shrink-0 sm:h-20 sm:w-20">
-          <div
-            className="h-full w-full animate-[spin_8s_linear_infinite] overflow-hidden rounded-full shadow-[0_6px_20px_rgba(0,0,0,0.5)] ring-1 ring-white/15 motion-reduce:animate-none"
-            style={{ animationPlayState: playing ? "running" : "paused" }}
-          >
+        <div className="flex items-center gap-4">
+          <div key={`cover-${track.id}-${index}`} className="now-swap shrink-0">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={track.cover}
-              alt={`${track.title} artwork`}
-              className="h-full w-full object-cover"
+              alt=""
+              className="h-14 w-14 rounded-[14px] object-cover shadow-[0_6px_18px_var(--shade)] ring-1 ring-white/25"
             />
           </div>
-          <div className="pointer-events-none absolute left-1/2 top-1/2 h-3 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-black/70 ring-2 ring-white/40" />
+          <div key={`line-${track.id}-${index}`} className="now-swap min-w-0 flex-1">
+            <p className="truncate text-[18px] font-semibold leading-tight tracking-[-0.01em] text-white sm:text-[20px]">
+              {track.title}
+            </p>
+            <p className="truncate text-[15px] text-white/70 sm:text-[16px]">{track.artist}</p>
+          </div>
+          {/* Live waveform: bounces while playing, flat when paused. */}
+          <span aria-hidden="true" className="flex h-6 shrink-0 items-center gap-[3px] self-start pt-1">
+            {[0.55, 1, 0.7, 0.9, 0.45].map((h, i) => (
+              <span
+                key={i}
+                className="wave-bar w-[3px] origin-center rounded-full bg-white/85"
+                data-on={playing}
+                style={{ height: `${h * 100}%`, animationDelay: `${i * -0.18}s` }}
+              />
+            ))}
+          </span>
         </div>
 
-        <div className="min-w-0 flex-1">
-          <p className="truncate text-[14px] font-semibold leading-snug sm:text-[15px]">{track.title}</p>
-          <p className="truncate text-[12.5px] text-white/60 sm:text-[13px]">{track.artist}</p>
-
-          <div className="mt-2.5">
-            <div
-              ref={barRef}
-              role="slider"
-              aria-label="Seek"
-              aria-valuemin={0}
-              aria-valuemax={100}
-              aria-valuenow={Math.round(progress)}
-              tabIndex={0}
-              className="group/bar relative h-2.5 w-full cursor-pointer"
-              onPointerDown={(e) => seekFromPointer(e.clientX)}
-              onKeyDown={(e) => {
-                const player = playerRef.current;
-                if (!player || duration <= 0) return;
-                if (e.key === "ArrowRight") player.seekTo(Math.min(duration, position + 5), true);
-                else if (e.key === "ArrowLeft") player.seekTo(Math.max(0, position - 5), true);
-              }}
-            >
-              <div className="absolute inset-x-0 top-1/2 h-1 -translate-y-1/2 overflow-hidden rounded-full bg-white/15">
-                <div className="h-full rounded-full bg-marigold" style={{ width: `${progress}%` }} />
-              </div>
+        <div className="mt-3.5 flex items-center gap-3">
+          <span className="w-10 shrink-0 text-[13px] tabular-nums text-white/75">{formatTime(position)}</span>
+          <div
+            ref={barRef}
+            role="slider"
+            aria-label="Seek"
+            aria-valuemin={0}
+            aria-valuemax={100}
+            aria-valuenow={Math.round(progress)}
+            aria-valuetext={`${formatTime(position)} of ${formatTime(duration)}`}
+            tabIndex={0}
+            className="group/bar relative h-5 flex-1 cursor-pointer"
+            onPointerDown={(e) => seekFromPointer(e.clientX)}
+            onKeyDown={(e) => {
+              if (e.key === "ArrowRight") seekBy(5);
+              else if (e.key === "ArrowLeft") seekBy(-5);
+            }}
+          >
+            <div className="glass-track absolute inset-x-0 top-1/2 h-[5px] -translate-y-1/2 overflow-hidden rounded-full">
               <div
-                className="absolute top-1/2 h-3 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-marigold opacity-0 shadow transition-opacity group-hover/bar:opacity-100"
-                style={{ left: `${progress}%` }}
+                className="rainbow-fill h-full w-full origin-left rounded-full"
+                style={{ transform: `scaleX(${progress / 100})` }}
               />
             </div>
-            <div className="mt-1.5 whitespace-nowrap text-left font-mono text-[11px] tabular-nums text-white/50">
-              {formatTime(position)} / {formatTime(duration)}
-            </div>
+            <div
+              className="glass-knob absolute top-1/2 h-5 w-5 -translate-x-1/2 -translate-y-1/2 rounded-full transition-transform duration-200 group-hover/bar:scale-110"
+              style={{ left: `${progress}%` }}
+            />
           </div>
+          <span className="w-10 shrink-0 text-right text-[13px] tabular-nums text-white/75">{formatTime(duration)}</span>
         </div>
 
-        <div className="flex items-center gap-1">
+        <div className="mt-1.5 flex items-center justify-center gap-8 sm:gap-12">
           <button
             type="button"
             aria-label="Previous track"
-            onClick={() => goTo(index - 1)}
-            className="grid h-9 w-9 place-items-center rounded-full text-white/70 transition duration-200 hover:bg-white/10 hover:text-white active:scale-90"
+            onClick={() => step(-1)}
+            className="grid h-11 w-11 place-items-center rounded-full text-white/90 transition-[background-color,transform] duration-200 hover:bg-white/12 active:scale-90"
           >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M6 6h2v12H6zm3.5 6l8.5 6V6z" />
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M11 6v12L2.5 12zM21.5 6v12L13 12z" />
             </svg>
           </button>
           <button
@@ -276,36 +383,32 @@ export default function Player({ tracks }: { tracks: Track[] }) {
             aria-pressed={playing}
             disabled={!ready}
             onClick={togglePlay}
-            className="grid h-11 w-11 place-items-center rounded-full bg-marigold text-ink shadow-[0_4px_16px_rgba(255,194,71,0.35)] transition duration-200 hover:bg-[#ffd06b] active:scale-90 disabled:cursor-wait disabled:opacity-50 disabled:shadow-none"
+            className="glass-ring relative isolate grid h-14 w-14 place-items-center rounded-full text-white transition-transform duration-200 hover:scale-105 active:scale-90 disabled:cursor-wait disabled:opacity-60"
           >
+            <span aria-hidden="true" className="pearl-halo" />
             {playing ? (
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M6 5h4v14H6zm8 0h4v14h-4z" />
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <rect x="6" y="5" width="4" height="14" rx="1.2" />
+                <rect x="14" y="5" width="4" height="14" rx="1.2" />
               </svg>
             ) : (
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M8 5v14l11-7z" />
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className="translate-x-[1px]">
+                <path d="M8 5.5v13a1 1 0 0 0 1.5.86l10-6.5a1 1 0 0 0 0-1.72l-10-6.5A1 1 0 0 0 8 5.5z" />
               </svg>
             )}
           </button>
           <button
             type="button"
             aria-label="Next track"
-            onClick={() => goTo(index + 1)}
-            className="grid h-9 w-9 place-items-center rounded-full text-white/70 transition duration-200 hover:bg-white/10 hover:text-white active:scale-90"
+            onClick={() => step(1)}
+            className="grid h-11 w-11 place-items-center rounded-full text-white/90 transition-[background-color,transform] duration-200 hover:bg-white/12 active:scale-90"
           >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M16 6h2v12h-2zm-2 6L5.5 6v12z" />
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M13 6v12l8.5-6zM2.5 6v12L11 12z" />
             </svg>
           </button>
         </div>
-        </div>
       </div>
-
-      <p className="mt-3 text-center font-mono text-[10px] uppercase tracking-[0.16em] text-white/35">
-        Audio streams from YouTube Music
-        <span className="hidden sm:inline">, covers from YouTube</span>
-      </p>
     </div>
   );
 }
