@@ -13,7 +13,6 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "playlist": "node scripts/build-playlist.mjs",
     "catalog": "node --no-warnings scripts/build-catalog.mjs"
   },
   "dependencies": {
