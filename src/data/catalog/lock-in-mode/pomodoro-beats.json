@@ -1,0 +1,488 @@
+{
+  "query": "focus study beats songs playlist",
+  "reelsQuery": "instagram reels trending focus study beats songs",
+  "rankedBy": "views",
+  "sources": [
+    {
+      "id": "PLX5918cE2U3y-AQkIvLhnzVXcn-KvUPyi",
+      "title": "English X Hindi Trending Mix Mashup Song||MUSIC_WORLD",
+      "viral": true
+    },
+    {
+      "id": "PLm90DCMQmtlmlR8lW9bZN9XSfV17pwMGb",
+      "title": "Instrumental Popular Songs 2025",
+      "viral": true
+    },
+    {
+      "id": "PLgzTt0k8mXzH4S1z0Ny3y2mTkIMSf7APH",
+      "title": "Best Motivational Songs (Live life to the fullest) - Spotify Playlist 2026",
+      "viral": true
+    },
+    {
+      "id": "PLbQUY40r18URTIFFJAB-7Smol7GBaEhsi",
+      "title": "phonk for study",
+      "viral": false
+    },
+    {
+      "id": "PLe6YrXJ88b7EYUvSAW_PEjCKyGLYRAISi",
+      "title": "Harry Potter lofi ⚡️ - chill beats to study/relax to",
+      "viral": false
+    },
+    {
+      "id": "PLOzlQzU-yr65nTKt7tEbHBnnd0AiGJoqZ",
+      "title": "Deep Focus  - music for studying, concentration, work",
+      "viral": false
+    },
+    {
+      "id": "PL6FZAmQwSblcLD6QzwbU3_jvq8Mc_gtCs",
+      "title": "Chill Morning Study Rap/Hip Hop Playlist",
+      "viral": false
+    }
+  ],
+  "tracks": [
+    {
+      "id": "IcrbM1l_BoI",
+      "youtubeId": "IcrbM1l_BoI",
+      "title": "Wake Me Up",
+      "artist": "Avicii",
+      "cover": "https://i.ytimg.com/vi/IcrbM1l_BoI/hqdefault.jpg",
+      "views": 2500000000,
+      "viral": true
+    },
+    {
+      "id": "j5-yKhDd64s",
+      "youtubeId": "j5-yKhDd64s",
+      "title": "Not Afraid",
+      "artist": "Eminem",
+      "cover": "https://i.ytimg.com/vi/j5-yKhDd64s/hqdefault.jpg",
+      "views": 2100000000,
+      "viral": true
+    },
+    {
+      "id": "SC4xMk98Pdc",
+      "youtubeId": "SC4xMk98Pdc",
+      "title": "Congratulations ft. Quavo",
+      "artist": "Post Malone",
+      "cover": "https://i.ytimg.com/vi/SC4xMk98Pdc/hqdefault.jpg",
+      "views": 1700000000,
+      "viral": true
+    },
+    {
+      "id": "1y6smkh6c-0",
+      "youtubeId": "1y6smkh6c-0",
+      "title": "Don't You Worry Child",
+      "artist": "Swedish House Mafia ft. John Martin",
+      "cover": "https://i.ytimg.com/vi/1y6smkh6c-0/hqdefault.jpg",
+      "views": 1100000000,
+      "viral": true
+    },
+    {
+      "id": "SLsTskih7_I",
+      "youtubeId": "SLsTskih7_I",
+      "title": "White Iverson",
+      "artist": "Post Malone",
+      "cover": "https://i.ytimg.com/vi/SLsTskih7_I/hqdefault.jpg",
+      "views": 1100000000
+    },
+    {
+      "id": "UtF6Jej8yb4",
+      "youtubeId": "UtF6Jej8yb4",
+      "title": "The Nights",
+      "artist": "Avicii",
+      "cover": "https://i.ytimg.com/vi/UtF6Jej8yb4/hqdefault.jpg",
+      "views": 1000000000,
+      "viral": true
+    },
+    {
+      "id": "uSD4vsh1zDA",
+      "youtubeId": "uSD4vsh1zDA",
+      "title": "I Gotta Feeling",
+      "artist": "The Black Eyed Peas",
+      "cover": "https://i.ytimg.com/vi/uSD4vsh1zDA/hqdefault.jpg",
+      "views": 1000000000,
+      "viral": true
+    },
+    {
+      "id": "8CdcCD5V-d8",
+      "youtubeId": "8CdcCD5V-d8",
+      "title": "Venom",
+      "artist": "Eminem",
+      "cover": "https://i.ytimg.com/vi/8CdcCD5V-d8/hqdefault.jpg",
+      "views": 940000000,
+      "viral": true
+    },
+    {
+      "id": "ytQ5CYE1VZw",
+      "youtubeId": "ytQ5CYE1VZw",
+      "title": "Eminem - Till I Collapse",
+      "artist": "msvogue23",
+      "cover": "https://i.ytimg.com/vi/ytQ5CYE1VZw/hqdefault.jpg",
+      "views": 902000000,
+      "viral": true
+    },
+    {
+      "id": "_ovdm2yX4MA",
+      "youtubeId": "_ovdm2yX4MA",
+      "title": "Levels",
+      "artist": "Avicii",
+      "cover": "https://i.ytimg.com/vi/_ovdm2yX4MA/hqdefault.jpg",
+      "views": 792000000,
+      "viral": true
+    },
+    {
+      "id": "3OnnDqH6Wj8",
+      "youtubeId": "3OnnDqH6Wj8",
+      "title": "Good Feeling",
+      "artist": "Flo Rida",
+      "cover": "https://i.ytimg.com/vi/3OnnDqH6Wj8/hqdefault.jpg",
+      "views": 753000000,
+      "viral": true
+    },
+    {
+      "id": "UYwF-jdcVjY",
+      "youtubeId": "UYwF-jdcVjY",
+      "title": "Better Now",
+      "artist": "Post Malone",
+      "cover": "https://i.ytimg.com/vi/UYwF-jdcVjY/hqdefault.jpg",
+      "views": 734000000,
+      "viral": true
+    },
+    {
+      "id": "mk48xRzuNvA",
+      "youtubeId": "mk48xRzuNvA",
+      "title": "Hall of Fame ft. will.i.am",
+      "artist": "The Script",
+      "cover": "https://i.ytimg.com/vi/mk48xRzuNvA/hqdefault.jpg",
+      "views": 651000000,
+      "viral": true
+    },
+    {
+      "id": "by3yRdlQvzs",
+      "youtubeId": "by3yRdlQvzs",
+      "title": "Location",
+      "artist": "Khalid",
+      "cover": "https://i.ytimg.com/vi/by3yRdlQvzs/hqdefault.jpg",
+      "views": 638000000
+    },
+    {
+      "id": "PsO6ZnUZI0g",
+      "youtubeId": "PsO6ZnUZI0g",
+      "title": "Stronger",
+      "artist": "Kanye West",
+      "cover": "https://i.ytimg.com/vi/PsO6ZnUZI0g/hqdefault.jpg",
+      "views": 565000000,
+      "viral": true
+    },
+    {
+      "id": "xFYQQPAOz7Y",
+      "youtubeId": "xFYQQPAOz7Y",
+      "title": "Lose Yourself",
+      "artist": "Eminem",
+      "cover": "https://i.ytimg.com/vi/xFYQQPAOz7Y/hqdefault.jpg",
+      "views": 547000000,
+      "viral": true
+    },
+    {
+      "id": "eDuRoPIOBjE",
+      "youtubeId": "eDuRoPIOBjE",
+      "title": "Forever",
+      "artist": "Drake, Kanye West, Lil Wayne, Eminem",
+      "cover": "https://i.ytimg.com/vi/eDuRoPIOBjE/hqdefault.jpg",
+      "views": 434000000,
+      "viral": true
+    },
+    {
+      "id": "VDvr08sCPOc",
+      "youtubeId": "VDvr08sCPOc",
+      "title": "Remember The Name - Fort Minor",
+      "artist": "Fort Minor",
+      "cover": "https://i.ytimg.com/vi/VDvr08sCPOc/hqdefault.jpg",
+      "views": 428000000,
+      "viral": true
+    },
+    {
+      "id": "6Cp6mKbRTQY",
+      "youtubeId": "6Cp6mKbRTQY",
+      "title": "Hey Brother",
+      "artist": "Avicii",
+      "cover": "https://i.ytimg.com/vi/6Cp6mKbRTQY/hqdefault.jpg",
+      "views": 349000000,
+      "viral": true
+    },
+    {
+      "id": "Z4N8lzKNfy4",
+      "youtubeId": "Z4N8lzKNfy4",
+      "title": "All My Life ft. J. Cole",
+      "artist": "Lil Durk",
+      "cover": "https://i.ytimg.com/vi/Z4N8lzKNfy4/hqdefault.jpg",
+      "views": 346000000,
+      "viral": true
+    },
+    {
+      "id": "hOHKltAiKXQ",
+      "youtubeId": "hOHKltAiKXQ",
+      "title": "Prod. Kalmi",
+      "artist": "Hanumankind",
+      "cover": "https://i.ytimg.com/vi/hOHKltAiKXQ/hqdefault.jpg",
+      "views": 330000000,
+      "viral": true
+    },
+    {
+      "id": "4PDpVNKZgKg",
+      "youtubeId": "4PDpVNKZgKg",
+      "title": "ROCKSTAR (Live From The BET Awards/2020) ft. Roddy Ricch",
+      "artist": "DaBaby",
+      "cover": "https://i.ytimg.com/vi/4PDpVNKZgKg/hqdefault.jpg",
+      "views": 303000000,
+      "viral": true
+    },
+    {
+      "id": "CYDP_8UTAus",
+      "youtubeId": "CYDP_8UTAus",
+      "title": "Fight Back No.37",
+      "artist": "NEFFEX",
+      "cover": "https://i.ytimg.com/vi/CYDP_8UTAus/hqdefault.jpg",
+      "views": 296000000,
+      "viral": true
+    },
+    {
+      "id": "lxRwEPvL-mQ",
+      "youtubeId": "lxRwEPvL-mQ",
+      "title": "When I Grow Up",
+      "artist": "NF",
+      "cover": "https://i.ytimg.com/vi/lxRwEPvL-mQ/hqdefault.jpg",
+      "views": 287000000,
+      "viral": true
+    },
+    {
+      "id": "B9synWjqBn8",
+      "youtubeId": "B9synWjqBn8",
+      "title": "FE!N ft. Playboi Carti",
+      "artist": "Travis Scott",
+      "cover": "https://i.ytimg.com/vi/B9synWjqBn8/hqdefault.jpg",
+      "views": 283000000,
+      "viral": true
+    },
+    {
+      "id": "n1a7o44WxNo",
+      "youtubeId": "n1a7o44WxNo",
+      "title": "Beautiful Now ft. Jon Bellion",
+      "artist": "Zedd",
+      "cover": "https://i.ytimg.com/vi/n1a7o44WxNo/hqdefault.jpg",
+      "views": 257000000,
+      "viral": true
+    },
+    {
+      "id": "TWHNr0BrNgo",
+      "youtubeId": "TWHNr0BrNgo",
+      "title": "Work Hard Play Hard",
+      "artist": "Wiz Khalifa",
+      "cover": "https://i.ytimg.com/vi/TWHNr0BrNgo/hqdefault.jpg",
+      "views": 234000000,
+      "viral": true
+    },
+    {
+      "id": "gAg3uMlNyHA",
+      "youtubeId": "gAg3uMlNyHA",
+      "title": "Macklemore x Ryan Lewis \"WINGS\"",
+      "artist": "Zia Mohajerjasbi",
+      "cover": "https://i.ytimg.com/vi/gAg3uMlNyHA/hqdefault.jpg",
+      "views": 231000000,
+      "viral": true
+    },
+    {
+      "id": "83RUhxsfLWs",
+      "youtubeId": "83RUhxsfLWs",
+      "title": "Grateful [Copyright Free] No.54",
+      "artist": "NEFFEX",
+      "cover": "https://i.ytimg.com/vi/83RUhxsfLWs/hqdefault.jpg",
+      "views": 218000000,
+      "viral": true
+    },
+    {
+      "id": "cmc8q2dcIMs",
+      "youtubeId": "cmc8q2dcIMs",
+      "title": "Icon",
+      "artist": "Jaden",
+      "cover": "https://i.ytimg.com/vi/cmc8q2dcIMs/hqdefault.jpg",
+      "views": 202000000,
+      "viral": true
+    },
+    {
+      "id": "KuVAeTHqijk",
+      "youtubeId": "KuVAeTHqijk",
+      "title": "No Sleep",
+      "artist": "Wiz Khalifa",
+      "cover": "https://i.ytimg.com/vi/KuVAeTHqijk/hqdefault.jpg",
+      "views": 200000000,
+      "viral": true
+    },
+    {
+      "id": "i8Zi1DM7iR4",
+      "youtubeId": "i8Zi1DM7iR4",
+      "title": "Too Young",
+      "artist": "Post Malone",
+      "cover": "https://i.ytimg.com/vi/i8Zi1DM7iR4/hqdefault.jpg",
+      "views": 183000000,
+      "viral": true
+    },
+    {
+      "id": "BR_DFMUzX4E",
+      "youtubeId": "BR_DFMUzX4E",
+      "title": "Armin van Buuren feat. Trevor Guthrie - This Is What It Feels Like",
+      "artist": "Armada Music TV",
+      "cover": "https://i.ytimg.com/vi/BR_DFMUzX4E/hqdefault.jpg",
+      "views": 164000000,
+      "viral": true
+    },
+    {
+      "id": "L53gjP-TtGE",
+      "youtubeId": "L53gjP-TtGE",
+      "title": "POWER",
+      "artist": "Kanye West",
+      "cover": "https://i.ytimg.com/vi/L53gjP-TtGE/hqdefault.jpg",
+      "views": 161000000,
+      "viral": true
+    },
+    {
+      "id": "Y19q-7VN2WI",
+      "youtubeId": "Y19q-7VN2WI",
+      "title": "Surround Sound (feat. 21 Savage & Baby Tate)",
+      "artist": "J.I.D",
+      "cover": "https://i.ytimg.com/vi/Y19q-7VN2WI/hqdefault.jpg",
+      "views": 152000000,
+      "viral": true
+    },
+    {
+      "id": "V1cxP2nCBdU",
+      "youtubeId": "V1cxP2nCBdU",
+      "title": "Meek Mill Feat. Rick Ross - Ima Boss",
+      "artist": "MMG",
+      "cover": "https://i.ytimg.com/vi/V1cxP2nCBdU/hqdefault.jpg",
+      "views": 144000000,
+      "viral": true
+    },
+    {
+      "id": "HYsz1hP0BFo",
+      "youtubeId": "HYsz1hP0BFo",
+      "title": "Lil Nas X - STAR WALKIN' (League of Legends Worlds Anthem)",
+      "artist": "League of Legends",
+      "cover": "https://i.ytimg.com/vi/HYsz1hP0BFo/hqdefault.jpg",
+      "views": 114000000,
+      "viral": true
+    },
+    {
+      "id": "E9T78bT26sk",
+      "youtubeId": "E9T78bT26sk",
+      "title": "Tech N9ne - Face Off",
+      "artist": "Joey Cool",
+      "cover": "https://i.ytimg.com/vi/E9T78bT26sk/hqdefault.jpg",
+      "views": 93000000,
+      "viral": true
+    },
+    {
+      "id": "0Wa_CR0H8g4",
+      "youtubeId": "0Wa_CR0H8g4",
+      "title": "Best of Me",
+      "artist": "NEFFEX",
+      "cover": "https://i.ytimg.com/vi/0Wa_CR0H8g4/hqdefault.jpg",
+      "views": 92000000,
+      "viral": true
+    },
+    {
+      "id": "EASIaOpeSTY",
+      "youtubeId": "EASIaOpeSTY",
+      "title": "Memory Reboot",
+      "artist": "VØJ",
+      "cover": "https://i.ytimg.com/vi/EASIaOpeSTY/hqdefault.jpg",
+      "views": 90000000
+    },
+    {
+      "id": "Avx35Mjkkhw",
+      "youtubeId": "Avx35Mjkkhw",
+      "title": "Live My Life ft. Justin Bieber",
+      "artist": "Far East Movement",
+      "cover": "https://i.ytimg.com/vi/Avx35Mjkkhw/hqdefault.jpg",
+      "views": 87000000,
+      "viral": true
+    },
+    {
+      "id": "_qQsPw4CqUI",
+      "youtubeId": "_qQsPw4CqUI",
+      "title": "EVERYDAY",
+      "artist": "Marshmello & Logic",
+      "cover": "https://i.ytimg.com/vi/_qQsPw4CqUI/hqdefault.jpg",
+      "views": 85000000,
+      "viral": true
+    },
+    {
+      "id": "aflFCldHGg8",
+      "youtubeId": "aflFCldHGg8",
+      "title": "UNDRESSD - Forever Young",
+      "artist": "The Vibe Guide",
+      "cover": "https://i.ytimg.com/vi/aflFCldHGg8/hqdefault.jpg",
+      "views": 81000000,
+      "viral": true
+    },
+    {
+      "id": "q604eed4ad0",
+      "youtubeId": "q604eed4ad0",
+      "title": "BLKKK SKKKN HEAD (Explicit)",
+      "artist": "Kanye West",
+      "cover": "https://i.ytimg.com/vi/q604eed4ad0/hqdefault.jpg",
+      "views": 80000000,
+      "viral": true
+    },
+    {
+      "id": "MJCHeEQV454",
+      "youtubeId": "MJCHeEQV454",
+      "title": "The Roots - You Got Me ft. Erykah Badu",
+      "artist": "Do You Want More?!!!??!",
+      "cover": "https://i.ytimg.com/vi/MJCHeEQV454/hqdefault.jpg",
+      "views": 80000000
+    },
+    {
+      "id": "nZFNut0RGlQ",
+      "youtubeId": "nZFNut0RGlQ",
+      "title": "Blackway & Black Caviar - \"What's Up Danger\" (Spider-Man: Into the Spider-Verse)",
+      "artist": "Republic Records",
+      "cover": "https://i.ytimg.com/vi/nZFNut0RGlQ/hqdefault.jpg",
+      "views": 79000000,
+      "viral": true
+    },
+    {
+      "id": "tsmPCi7NKrg",
+      "youtubeId": "tsmPCi7NKrg",
+      "title": "Hope",
+      "artist": "Nf",
+      "cover": "https://i.ytimg.com/vi/tsmPCi7NKrg/hqdefault.jpg",
+      "views": 77000000,
+      "viral": true
+    },
+    {
+      "id": "MbJ72KO5khs",
+      "youtubeId": "MbJ72KO5khs",
+      "title": "Hanumankind - Run It Up",
+      "artist": "Prod. By Kalmi",
+      "cover": "https://i.ytimg.com/vi/MbJ72KO5khs/hqdefault.jpg",
+      "views": 74000000,
+      "viral": true
+    },
+    {
+      "id": "3lDqMx4rmFU",
+      "youtubeId": "3lDqMx4rmFU",
+      "title": "Tyler, The Creator - IFHY",
+      "artist": "OFWGKTA",
+      "cover": "https://i.ytimg.com/vi/3lDqMx4rmFU/hqdefault.jpg",
+      "views": 74000000
+    },
+    {
+      "id": "UnAbszcy3bs",
+      "youtubeId": "UnAbszcy3bs",
+      "title": "Kool Aid & Frozen Pizza",
+      "artist": "Mac Miller",
+      "cover": "https://i.ytimg.com/vi/UnAbszcy3bs/hqdefault.jpg",
+      "views": 69000000
+    }
+  ]
+}
