@@ -51,4 +51,4 @@ Commit the regenerated JSON with the change that caused it. See "Add or change a
 
 ## Code of conduct
 
-Be kind and assume good faith. Harassment or personal attacks get a pull request or issue closed and the author blocked.
+Everyone taking part follows the [code of conduct](CODE_OF_CONDUCT.md).
