@@ -8,10 +8,8 @@
 @import "tailwindcss";
 
 /*
- * Theme tokens. The brand palette comes from public/logo.svg (painted
- * tailgate: gold lettering, red + green flourishes on near-black), so the UI
- * locks to the same family: marigold as the single accent, green only for
- * the live indicator, red only as painted background flourish.
+ * Base tokens: near-black ground, marigold as the shared accent. Each vibe
+ * overrides colours and faces through ThemeScope.
  */
 @theme {
   --color-night: #0b0705;
