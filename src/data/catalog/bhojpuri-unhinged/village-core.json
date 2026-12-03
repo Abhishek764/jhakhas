@@ -1,0 +1,490 @@
+{
+  "query": "bhojpuri lokgeet folk songs",
+  "reelsQuery": "instagram reels trending bhojpuri lokgeet folk songs",
+  "rankedBy": "views",
+  "sources": [
+    {
+      "id": "PL0-04fq2YE5BAFYvT2TmgwLwU6MkrBYdF",
+      "title": "Bhojpuri Maithili Wedding Songs",
+      "viral": true
+    },
+    {
+      "id": "PLNz4YQwT4-GJc9zFOBlJm-ZwkPYsojlE-",
+      "title": "Bhojpuri Superhit Chaita Geet",
+      "viral": true
+    },
+    {
+      "id": "PL15lxZC7sljaPm2ujIgp2igFf_Pe2oFqg",
+      "title": "Old Bhojpuri Video Songs",
+      "viral": true
+    },
+    {
+      "id": "PLuH1UfbSPeb2dXUzzIac2h9mUphKYPBc1",
+      "title": "Ravindra Deewana DJ Remix  | Kaharwa, Dhobi Geet, Bidesiya, Jhumar Hits | DJ Rajen Raj",
+      "viral": false
+    },
+    {
+      "id": "PLTLs0L7pjDADrJjp0SgLUcubZyjq05IVI",
+      "title": "Bhojpuri Folk Songs",
+      "viral": false
+    },
+    {
+      "id": "PLCyyB0FPAcpKacoYq3TydH9bcF-S_RVQg",
+      "title": "BHOJPURI FOLK SONG (भोजपुरी लोकगीत)",
+      "viral": false
+    },
+    {
+      "id": "PLi6yzT2bfl3bSoYFN5TrGDOmjyKir56re",
+      "title": "Lata Mangeshkar Ke Bhojpuri Geet",
+      "viral": false
+    }
+  ],
+  "tracks": [
+    {
+      "id": "D61BvxAOxm0",
+      "youtubeId": "D61BvxAOxm0",
+      "title": "Kaun Disa Mein Leke Chala Re Batohiya - Nadiya Ke Paar - Hemlata, Jaspal Singh - Ravindra Jain",
+      "artist": "Bollywood Classics",
+      "cover": "https://i.ytimg.com/vi/D61BvxAOxm0/hqdefault.jpg",
+      "views": 427000000,
+      "viral": true
+    },
+    {
+      "id": "wGlCfgICpXY",
+      "youtubeId": "wGlCfgICpXY",
+      "title": "Thareshar Se Bhusha Fek Raha Hai",
+      "artist": "Antra Singh Priyanka",
+      "cover": "https://i.ytimg.com/vi/wGlCfgICpXY/hqdefault.jpg",
+      "views": 106000000,
+      "viral": true
+    },
+    {
+      "id": "gD17u4izBok",
+      "youtubeId": "gD17u4izBok",
+      "title": "घाम लागता ऐ राजा",
+      "artist": "Khesari Lal Yadav",
+      "cover": "https://i.ytimg.com/vi/gD17u4izBok/hqdefault.jpg",
+      "views": 73000000,
+      "viral": true
+    },
+    {
+      "id": "9MJnHf3PHaM",
+      "youtubeId": "9MJnHf3PHaM",
+      "title": "Kuchh Din Rahi Ae Balam Ji Pyar Ke Rog Bhayil",
+      "artist": "T-Series Hamaar Bhojpuri",
+      "cover": "https://i.ytimg.com/vi/9MJnHf3PHaM/hqdefault.jpg",
+      "views": 55000000,
+      "viral": true
+    },
+    {
+      "id": "VOtS75Xlfgg",
+      "youtubeId": "VOtS75Xlfgg",
+      "title": "Goriya Chand Ke Anjoriya Deva",
+      "artist": "T-Series Hamaar Bhojpuri",
+      "cover": "https://i.ytimg.com/vi/VOtS75Xlfgg/hqdefault.jpg",
+      "views": 40000000,
+      "viral": true
+    },
+    {
+      "id": "Qb36_X8IflQ",
+      "youtubeId": "Qb36_X8IflQ",
+      "title": "Gehu Kate Gailu Ki Bate Gailu",
+      "artist": "Pramod Premi Yadav",
+      "cover": "https://i.ytimg.com/vi/Qb36_X8IflQ/hqdefault.jpg",
+      "views": 38000000,
+      "viral": true
+    },
+    {
+      "id": "hhXvA2bXFsI",
+      "youtubeId": "hhXvA2bXFsI",
+      "title": "Ago Chumma Le La Rajaji - Bhojpuri",
+      "artist": "T-Series Hamaar Bhojpuri",
+      "cover": "https://i.ytimg.com/vi/hhXvA2bXFsI/hqdefault.jpg",
+      "views": 37000000,
+      "viral": true
+    },
+    {
+      "id": "Y8mdkHhHPCo",
+      "youtubeId": "Y8mdkHhHPCo",
+      "title": "Love Lights Dhaeele Ba Pyar Ke Rog Bhayil",
+      "artist": "T-Series Hamaar Bhojpuri",
+      "cover": "https://i.ytimg.com/vi/Y8mdkHhHPCo/hqdefault.jpg",
+      "views": 35000000,
+      "viral": true
+    },
+    {
+      "id": "45b8hrxJll0",
+      "youtubeId": "45b8hrxJll0",
+      "title": "Haye Re Hoth Laali Haye Re Hot Lali",
+      "artist": "T-Series Regional",
+      "cover": "https://i.ytimg.com/vi/45b8hrxJll0/hqdefault.jpg",
+      "views": 25000000,
+      "viral": true
+    },
+    {
+      "id": "VNR6KTM_qYc",
+      "youtubeId": "VNR6KTM_qYc",
+      "title": "हसुवा धरईलs सईया",
+      "artist": "Rasdar Dehati Chaita",
+      "cover": "https://i.ytimg.com/vi/VNR6KTM_qYc/hqdefault.jpg",
+      "views": 19000000,
+      "viral": true
+    },
+    {
+      "id": "IV3tOJgGhXU",
+      "youtubeId": "IV3tOJgGhXU",
+      "title": "Baba Dihale Tikawa",
+      "artist": "bigaddasubhash",
+      "cover": "https://i.ytimg.com/vi/IV3tOJgGhXU/hqdefault.jpg",
+      "views": 19000000,
+      "viral": true
+    },
+    {
+      "id": "0O8yZZH87zA",
+      "youtubeId": "0O8yZZH87zA",
+      "title": "Pandit Ji Batayee Na Biyah Kab Hoyee Time Bomb",
+      "artist": "T-Series Hamaar Bhojpuri",
+      "cover": "https://i.ytimg.com/vi/0O8yZZH87zA/hqdefault.jpg",
+      "views": 17000000,
+      "viral": true
+    },
+    {
+      "id": "ww1oe8fM4IU",
+      "youtubeId": "ww1oe8fM4IU",
+      "title": "Luk Bahe Chait Me",
+      "artist": "Pramod Premi",
+      "cover": "https://i.ytimg.com/vi/ww1oe8fM4IU/hqdefault.jpg",
+      "views": 16000000,
+      "viral": true
+    },
+    {
+      "id": "we37FM9eRVs",
+      "youtubeId": "we37FM9eRVs",
+      "title": "Jug Jug Jiya Su Lalanwa Ke - Bhojpuri Sohar",
+      "artist": "The Patliputra",
+      "cover": "https://i.ytimg.com/vi/we37FM9eRVs/hqdefault.jpg",
+      "views": 16000000,
+      "viral": true
+    },
+    {
+      "id": "TS0zAg1Ii_c",
+      "youtubeId": "TS0zAg1Ii_c",
+      "title": "Kahanva Gail Ledkaeeyan Ho Bhaiya Dooj",
+      "artist": "T-Series Regional",
+      "cover": "https://i.ytimg.com/vi/TS0zAg1Ii_c/hqdefault.jpg",
+      "views": 14000000,
+      "viral": true
+    },
+    {
+      "id": "enMyu7r4Q-g",
+      "youtubeId": "enMyu7r4Q-g",
+      "title": "Kuchh Din Rahi Ae Balam Ji Pyar Ke Rog Bhail",
+      "artist": "T-Series Regional",
+      "cover": "https://i.ytimg.com/vi/enMyu7r4Q-g/hqdefault.jpg",
+      "views": 13000000,
+      "viral": true
+    },
+    {
+      "id": "Y1DkEoWw4AU",
+      "youtubeId": "Y1DkEoWw4AU",
+      "title": "Katni Na Hoi Ae Balam",
+      "artist": "Pawan Singh",
+      "cover": "https://i.ytimg.com/vi/Y1DkEoWw4AU/hqdefault.jpg",
+      "views": 11000000,
+      "viral": true
+    },
+    {
+      "id": "aqlwZ_qmTUk",
+      "youtubeId": "aqlwZ_qmTUk",
+      "title": "पुरबी",
+      "artist": "Chandan Tiwari",
+      "cover": "https://i.ytimg.com/vi/aqlwZ_qmTUk/hqdefault.jpg",
+      "views": 10000000
+    },
+    {
+      "id": "dsf7Zi7UKT4",
+      "youtubeId": "dsf7Zi7UKT4",
+      "title": "चइत महिनवा",
+      "artist": "Wave Music",
+      "cover": "https://i.ytimg.com/vi/dsf7Zi7UKT4/hqdefault.jpg",
+      "views": 9400000,
+      "viral": true
+    },
+    {
+      "id": "O3HzOD_0o4o",
+      "youtubeId": "O3HzOD_0o4o",
+      "title": "जइसे बदरा में बिजुरिआ",
+      "artist": "Ultra Cinema",
+      "cover": "https://i.ytimg.com/vi/O3HzOD_0o4o/hqdefault.jpg",
+      "views": 8100000,
+      "viral": true
+    },
+    {
+      "id": "2XE_3N94Qkw",
+      "youtubeId": "2XE_3N94Qkw",
+      "title": "गेंहू ना कटाई",
+      "artist": "Pramod Premi Yadav",
+      "cover": "https://i.ytimg.com/vi/2XE_3N94Qkw/hqdefault.jpg",
+      "views": 7600000,
+      "viral": true
+    },
+    {
+      "id": "yX1hKDbOvns",
+      "youtubeId": "yX1hKDbOvns",
+      "title": "More Hothwa Se Nathuniya Gulel Karela, Dangal - Bhojpuri",
+      "artist": "Ultra Cinema",
+      "cover": "https://i.ytimg.com/vi/yX1hKDbOvns/hqdefault.jpg",
+      "views": 7500000,
+      "viral": true
+    },
+    {
+      "id": "X1BsCZEdr28",
+      "youtubeId": "X1BsCZEdr28",
+      "title": "रखिह खरिहानी छिल के",
+      "artist": "Chait Me Chonhali",
+      "cover": "https://i.ytimg.com/vi/X1BsCZEdr28/hqdefault.jpg",
+      "views": 7400000,
+      "viral": true
+    },
+    {
+      "id": "Zo6olkQ96pQ",
+      "youtubeId": "Zo6olkQ96pQ",
+      "title": "Ab Ham Kaise Chain Dagariya Logwa Najar Lagawela",
+      "artist": "Anil Singh Chandel",
+      "cover": "https://i.ytimg.com/vi/Zo6olkQ96pQ/hqdefault.jpg",
+      "views": 6800000,
+      "viral": true
+    },
+    {
+      "id": "6qYTMU8jHS4",
+      "youtubeId": "6qYTMU8jHS4",
+      "title": "Kashi Hile Patna Hile, Manna Dey, Dangal - Bhojpuri Romantic",
+      "artist": "Ultra Cinema",
+      "cover": "https://i.ytimg.com/vi/6qYTMU8jHS4/hqdefault.jpg",
+      "views": 6400000,
+      "viral": true
+    },
+    {
+      "id": "F-jVjvqxYLo",
+      "youtubeId": "F-jVjvqxYLo",
+      "title": "Banwari Ho",
+      "artist": "kunjal511996",
+      "cover": "https://i.ytimg.com/vi/F-jVjvqxYLo/hqdefault.jpg",
+      "views": 6400000,
+      "viral": true
+    },
+    {
+      "id": "mnfXD3um-yE",
+      "youtubeId": "mnfXD3um-yE",
+      "title": "Jija Ji Ke Chhotaka Bhai Ha Pyar Ke Rog Bhail",
+      "artist": "T-Series Regional",
+      "cover": "https://i.ytimg.com/vi/mnfXD3um-yE/hqdefault.jpg",
+      "views": 6200000,
+      "viral": true
+    },
+    {
+      "id": "5RpkViVGNuY",
+      "youtubeId": "5RpkViVGNuY",
+      "title": "Thareshar Se Bhusha Fek Raha Hai 2",
+      "artist": "Wave Music",
+      "cover": "https://i.ytimg.com/vi/5RpkViVGNuY/hqdefault.jpg",
+      "views": 5800000,
+      "viral": true
+    },
+    {
+      "id": "OMjNd1R5hSE",
+      "youtubeId": "OMjNd1R5hSE",
+      "title": "Rani Rakhiha Kharihani Chhil Ke",
+      "artist": "Khesari Lal Yadav",
+      "cover": "https://i.ytimg.com/vi/OMjNd1R5hSE/hqdefault.jpg",
+      "views": 4800000,
+      "viral": true
+    },
+    {
+      "id": "6pDr5d9_kdM",
+      "youtubeId": "6pDr5d9_kdM",
+      "title": "शिवजी पा जलवा",
+      "artist": "Pawan Singh",
+      "cover": "https://i.ytimg.com/vi/6pDr5d9_kdM/hqdefault.jpg",
+      "views": 4700000,
+      "viral": true
+    },
+    {
+      "id": "zbULYoW-NoY",
+      "youtubeId": "zbULYoW-NoY",
+      "title": "भोजपुरी पुरबी",
+      "artist": "Chandan Tiwari",
+      "cover": "https://i.ytimg.com/vi/zbULYoW-NoY/hqdefault.jpg",
+      "views": 4700000
+    },
+    {
+      "id": "kZwbnVDdK24",
+      "youtubeId": "kZwbnVDdK24",
+      "title": "Bhojpuri-Bidesiya-Neek saiyan bin",
+      "artist": "Amit Navendu",
+      "cover": "https://i.ytimg.com/vi/kZwbnVDdK24/hqdefault.jpg",
+      "views": 3500000,
+      "viral": true
+    },
+    {
+      "id": "H0x7sFab4js",
+      "youtubeId": "H0x7sFab4js",
+      "title": "Sonar Raja Ji",
+      "artist": "Ritesh Pandey",
+      "cover": "https://i.ytimg.com/vi/H0x7sFab4js/hqdefault.jpg",
+      "views": 3200000,
+      "viral": true
+    },
+    {
+      "id": "g8e8pGiRXXs",
+      "youtubeId": "g8e8pGiRXXs",
+      "title": "Hawe Chait Ke Mahina",
+      "artist": "Pramod Premi Yadav",
+      "cover": "https://i.ytimg.com/vi/g8e8pGiRXXs/hqdefault.jpg",
+      "views": 3100000,
+      "viral": true
+    },
+    {
+      "id": "zdqloLdi0mQ",
+      "youtubeId": "zdqloLdi0mQ",
+      "title": "Mori Kalaiya Sukwaar Ho-lagi Nahi Chute Rama",
+      "artist": "kunjal511996",
+      "cover": "https://i.ytimg.com/vi/zdqloLdi0mQ/hqdefault.jpg",
+      "views": 3000000,
+      "viral": true
+    },
+    {
+      "id": "N2FsE5ub5yM",
+      "youtubeId": "N2FsE5ub5yM",
+      "title": "luk chhip badra me chamke jaise chanva_GMTPC1962_ Kumkum&Ashim K _Lata_ Shailendra_Chitragupt_a tri",
+      "artist": "mastkalandr",
+      "cover": "https://i.ytimg.com/vi/N2FsE5ub5yM/hqdefault.jpg",
+      "views": 2900000,
+      "viral": true
+    },
+    {
+      "id": "8ZJXh86UD38",
+      "youtubeId": "8ZJXh86UD38",
+      "title": "Are re re ee ka - Dharti Maiya (1981) - Bhojpuri Film",
+      "artist": "The Patliputra",
+      "cover": "https://i.ytimg.com/vi/8ZJXh86UD38/hqdefault.jpg",
+      "views": 2900000,
+      "viral": true
+    },
+    {
+      "id": "knJ12QhL-zE",
+      "youtubeId": "knJ12QhL-zE",
+      "title": "Ham Na Jaibe Sasur Ghar Me Baba",
+      "artist": "Bhojpuri Chatani",
+      "cover": "https://i.ytimg.com/vi/knJ12QhL-zE/hqdefault.jpg",
+      "views": 2900000
+    },
+    {
+      "id": "ifhDhFMNW48",
+      "youtubeId": "ifhDhFMNW48",
+      "title": "Ja Ja Re Sugna Ja Re Laagi Nahin Choote Rama",
+      "artist": "Prahlad Agarwal",
+      "cover": "https://i.ytimg.com/vi/ifhDhFMNW48/hqdefault.jpg",
+      "views": 2700000,
+      "viral": true
+    },
+    {
+      "id": "prk1zrmBHW4",
+      "youtubeId": "prk1zrmBHW4",
+      "title": "भुसा फेकेला",
+      "artist": "Pramod Premi Yadav",
+      "cover": "https://i.ytimg.com/vi/prk1zrmBHW4/hqdefault.jpg",
+      "views": 2600000,
+      "viral": true
+    },
+    {
+      "id": "kt6KIFzGiSY",
+      "youtubeId": "kt6KIFzGiSY",
+      "title": "Yaad Rakhiha Hamri Piritiya Bhaiya Dooj",
+      "artist": "T-Series Regional",
+      "cover": "https://i.ytimg.com/vi/kt6KIFzGiSY/hqdefault.jpg",
+      "views": 2600000,
+      "viral": true
+    },
+    {
+      "id": "87roSgwFOtY",
+      "youtubeId": "87roSgwFOtY",
+      "title": "Jaldi Jaldi Chala Re Kahara (Dharti Maiya - Bhojpuri Film)",
+      "artist": "The Patliputra",
+      "cover": "https://i.ytimg.com/vi/87roSgwFOtY/hqdefault.jpg",
+      "views": 2400000,
+      "viral": true
+    },
+    {
+      "id": "_eyr1GEc_CM",
+      "youtubeId": "_eyr1GEc_CM",
+      "title": "Bhojpuri-Bidesiya-Diniya ginat mori",
+      "artist": "Amit Navendu",
+      "cover": "https://i.ytimg.com/vi/_eyr1GEc_CM/hqdefault.jpg",
+      "views": 2300000,
+      "viral": true
+    },
+    {
+      "id": "ide6YEAYJmQ",
+      "youtubeId": "ide6YEAYJmQ",
+      "title": "Kamar Me Darad Ba",
+      "artist": "Wave Music",
+      "cover": "https://i.ytimg.com/vi/ide6YEAYJmQ/hqdefault.jpg",
+      "views": 2100000,
+      "viral": true
+    },
+    {
+      "id": "RnW6OZWuppg",
+      "youtubeId": "RnW6OZWuppg",
+      "title": "Bhojpuri-Bidesiya-Hamre duniya karela badnam",
+      "artist": "Amit Navendu",
+      "cover": "https://i.ytimg.com/vi/RnW6OZWuppg/hqdefault.jpg",
+      "views": 2100000,
+      "viral": true
+    },
+    {
+      "id": "g_6Tc8wfhHg",
+      "youtubeId": "g_6Tc8wfhHg",
+      "title": "Bhojpuri",
+      "artist": "Chandan Tiwari",
+      "cover": "https://i.ytimg.com/vi/g_6Tc8wfhHg/hqdefault.jpg",
+      "views": 2100000
+    },
+    {
+      "id": "1x9zCS_mEYM",
+      "youtubeId": "1x9zCS_mEYM",
+      "title": "Sasuriya Jaeeha Bhaiya Bhaiya Dooj",
+      "artist": "T-Series Regional",
+      "cover": "https://i.ytimg.com/vi/1x9zCS_mEYM/hqdefault.jpg",
+      "views": 1800000,
+      "viral": true
+    },
+    {
+      "id": "kelxXlp2gRM",
+      "youtubeId": "kelxXlp2gRM",
+      "title": "Pramod Premi Yadav",
+      "artist": "Chait Ke Tikoda",
+      "cover": "https://i.ytimg.com/vi/kelxXlp2gRM/hqdefault.jpg",
+      "views": 1700000,
+      "viral": true
+    },
+    {
+      "id": "t-Hi8g780AM",
+      "youtubeId": "t-Hi8g780AM",
+      "title": "सुते खरिहानी राजा जी",
+      "artist": "Kallu Ji",
+      "cover": "https://i.ytimg.com/vi/t-Hi8g780AM/hqdefault.jpg",
+      "views": 1600000,
+      "viral": true
+    },
+    {
+      "id": "_LvA8Q7yc88",
+      "youtubeId": "_LvA8Q7yc88",
+      "title": "Doliya Utha Ke Bhaiya Dooj",
+      "artist": "T-Series Regional",
+      "cover": "https://i.ytimg.com/vi/_LvA8Q7yc88/hqdefault.jpg",
+      "views": 1400000,
+      "viral": true
+    }
+  ]
+}
