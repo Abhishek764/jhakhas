@@ -5,3 +5,10 @@ out
 .DS_Store
 *.tsbuildinfo
 next-env.d.ts
+
+# Local media drops (the site uses public/video/)
+/*.mp4
+/*.mov
+
+# Hallmark design-run artefacts
+.hallmark/
