@@ -1,0 +1,466 @@
+{
+  "query": "bappi lahiri 80s disco songs",
+  "reelsQuery": "instagram reels trending bappi lahiri 80s disco songs",
+  "rankedBy": "views",
+  "sources": [
+    {
+      "id": "PLvINSzLO7i5fBEbKgi-1d5DuZtWKm7Gqu",
+      "title": "Disco Dancer - The Musical | Karaoke Songs | Retro Dance Music | Retro Hindi Songs Karaoke",
+      "viral": true
+    },
+    {
+      "id": "PL3pHzzJ_qh96fpA11KWFQ5h3nFfzGkIAR",
+      "title": "80s 90s Old lofi songs",
+      "viral": true
+    },
+    {
+      "id": "PLDZZ5fsWQiOJvEoPFaMMrjnzLjEGrWMIH",
+      "title": "Buddy party list",
+      "viral": true
+    },
+    {
+      "id": "PLVkSCsP8jcmOJ7V7UqGrVuCMEeCsXQwXP",
+      "title": "BAPPI LAHIRI HITS",
+      "viral": false
+    },
+    {
+      "id": "PL4OqLl4qvLkdpLFIY--G1lOn2BYAtrarM",
+      "title": "Bappi Lahiri - The Disco King",
+      "viral": false
+    },
+    {
+      "id": "PLJzT7Uvmz8hniHwrgPfbanqhFMPgVRJpI",
+      "title": "Old disco songs Hindi",
+      "viral": false
+    },
+    {
+      "id": "PLdKJTMVdFykdLaBfZOCA0SDKvkcw7RIam",
+      "title": "80s Hindi Disco Mithun Bappi",
+      "viral": false
+    }
+  ],
+  "tracks": [
+    {
+      "id": "ou0phHbzz-0",
+      "youtubeId": "ou0phHbzz-0",
+      "title": "Teriyaki Boyz - Tokyo Drift & Sean Paul - Temperature (Remix)",
+      "artist": "Dj Kantik",
+      "cover": "https://i.ytimg.com/vi/ou0phHbzz-0/hqdefault.jpg",
+      "views": 500000000,
+      "viral": true
+    },
+    {
+      "id": "ZUdJQSUcK_Y",
+      "youtubeId": "ZUdJQSUcK_Y",
+      "title": "Disco Dancer - Jimmi Jimmi Jimmi Aaja Aaja Aaja Aaja Re Mere - Parvati Khan",
+      "artist": "Shemaroo",
+      "cover": "https://i.ytimg.com/vi/ZUdJQSUcK_Y/hqdefault.jpg",
+      "views": 151000000
+    },
+    {
+      "id": "HXbq49vLRC8",
+      "youtubeId": "HXbq49vLRC8",
+      "title": "Zooby Zooby",
+      "artist": "Mithun",
+      "cover": "https://i.ytimg.com/vi/HXbq49vLRC8/hqdefault.jpg",
+      "views": 100000000
+    },
+    {
+      "id": "7JdEZoffm-Q",
+      "youtubeId": "7JdEZoffm-Q",
+      "title": "Disco Dancer - I Am A Disco Dancer Zindagi Mera Gaana - Vijay Benedict",
+      "artist": "Shemaroo",
+      "cover": "https://i.ytimg.com/vi/7JdEZoffm-Q/hqdefault.jpg",
+      "views": 80000000
+    },
+    {
+      "id": "v7B1_y2LAeI",
+      "youtubeId": "v7B1_y2LAeI",
+      "title": "Disco Dancer - Yaad Aa Raha Hai Tera Pyar Kahan Hum Kahan - Bappi Lahiri",
+      "artist": "Shemaroo",
+      "cover": "https://i.ytimg.com/vi/v7B1_y2LAeI/hqdefault.jpg",
+      "views": 62000000
+    },
+    {
+      "id": "QQ31X6XShRE",
+      "youtubeId": "QQ31X6XShRE",
+      "title": "Ram Lakhan",
+      "artist": "Jackie Shroff",
+      "cover": "https://i.ytimg.com/vi/QQ31X6XShRE/hqdefault.jpg",
+      "views": 41000000,
+      "viral": true
+    },
+    {
+      "id": "lAxh7u8MY3Q",
+      "youtubeId": "lAxh7u8MY3Q",
+      "title": "Saat Samundar",
+      "artist": "Divya Bharti",
+      "cover": "https://i.ytimg.com/vi/lAxh7u8MY3Q/hqdefault.jpg",
+      "views": 37000000,
+      "viral": true
+    },
+    {
+      "id": "p-QSltMP-WA",
+      "youtubeId": "p-QSltMP-WA",
+      "title": "Koi Jaye To Le Aaye",
+      "artist": "Widen Tube",
+      "cover": "https://i.ytimg.com/vi/p-QSltMP-WA/hqdefault.jpg",
+      "views": 35000000,
+      "viral": true
+    },
+    {
+      "id": "67eO21Yj9D4",
+      "youtubeId": "67eO21Yj9D4",
+      "title": "Zoo Zoo Zoobie Zooby",
+      "artist": "Sarla Yeolekar",
+      "cover": "https://i.ytimg.com/vi/67eO21Yj9D4/hqdefault.jpg",
+      "views": 35000000
+    },
+    {
+      "id": "f5bEkgKTZmw",
+      "youtubeId": "f5bEkgKTZmw",
+      "title": "Namak Halaal - Jawani Janeman Haseen Dilruba - Asha Bhosle",
+      "artist": "Shemaroo",
+      "cover": "https://i.ytimg.com/vi/f5bEkgKTZmw/hqdefault.jpg",
+      "views": 29000000
+    },
+    {
+      "id": "a0tcQHJp0A4",
+      "youtubeId": "a0tcQHJp0A4",
+      "title": "Mehbooba Mehbooba",
+      "artist": "RD Burman",
+      "cover": "https://i.ytimg.com/vi/a0tcQHJp0A4/hqdefault.jpg",
+      "views": 27000000,
+      "viral": true
+    },
+    {
+      "id": "MINo9f1hpz8",
+      "youtubeId": "MINo9f1hpz8",
+      "title": "Rambha Ho Ho Ho",
+      "artist": "Shakti Kapoor",
+      "cover": "https://i.ytimg.com/vi/MINo9f1hpz8/hqdefault.jpg",
+      "views": 27000000
+    },
+    {
+      "id": "vC4TnHSuNmA",
+      "youtubeId": "vC4TnHSuNmA",
+      "title": "Hookah Bar Remix By Abrar Band of Power",
+      "artist": "Remaxo",
+      "cover": "https://i.ytimg.com/vi/vC4TnHSuNmA/hqdefault.jpg",
+      "views": 23000000,
+      "viral": true
+    },
+    {
+      "id": "bAipM6942Xs",
+      "youtubeId": "bAipM6942Xs",
+      "title": "Disco Dancer - Koi Yahan Aha Nache Nache Koii Wahan - Bappi Lahiri - Usha Utthup",
+      "artist": "Shemaroo",
+      "cover": "https://i.ytimg.com/vi/bAipM6942Xs/hqdefault.jpg",
+      "views": 21000000
+    },
+    {
+      "id": "dQgnlBs68Kw",
+      "youtubeId": "dQgnlBs68Kw",
+      "title": "Ramba Ho Ho Ho I Samba Ho Ho Ho I Usha Uthup Live I Bappi Lahiri I Armaan I Anant Musical Dreams",
+      "artist": "Anant Musical Dreams",
+      "cover": "https://i.ytimg.com/vi/dQgnlBs68Kw/hqdefault.jpg",
+      "views": 20000000
+    },
+    {
+      "id": "02D6cq9xg2A",
+      "youtubeId": "02D6cq9xg2A",
+      "title": "tip tip barsha pani song Hindi song DJ DRK NIGHT KING",
+      "artist": "Monti Dj Remix",
+      "cover": "https://i.ytimg.com/vi/02D6cq9xg2A/hqdefault.jpg",
+      "views": 17000000,
+      "viral": true
+    },
+    {
+      "id": "FVhIPVDxsPQ",
+      "youtubeId": "FVhIPVDxsPQ",
+      "title": "Namak Halaal - Raat Baki Baat Baki Hona Hai Jo - Shashi Kapoor & Parveen Babi",
+      "artist": "Shemaroo",
+      "cover": "https://i.ytimg.com/vi/FVhIPVDxsPQ/hqdefault.jpg",
+      "views": 16000000
+    },
+    {
+      "id": "F5L0--wNmus",
+      "youtubeId": "F5L0--wNmus",
+      "title": "RD Burman",
+      "artist": "Lata Mangeshkar",
+      "cover": "https://i.ytimg.com/vi/F5L0--wNmus/hqdefault.jpg",
+      "views": 15000000,
+      "viral": true
+    },
+    {
+      "id": "ru21tBAF0UU",
+      "youtubeId": "ru21tBAF0UU",
+      "title": "O Meri Mahbuba - Dharam Veer (SNEN-B Remix) - 320kbps",
+      "artist": "DJ SNEN B MUSIC",
+      "cover": "https://i.ytimg.com/vi/ru21tBAF0UU/hqdefault.jpg",
+      "views": 15000000,
+      "viral": true
+    },
+    {
+      "id": "DKJ0jvO6fBA",
+      "youtubeId": "DKJ0jvO6fBA",
+      "title": "Jimmy Jimmy Ajaa Ajaa",
+      "artist": "Disco Dancer",
+      "cover": "https://i.ytimg.com/vi/DKJ0jvO6fBA/hqdefault.jpg",
+      "views": 15000000
+    },
+    {
+      "id": "Id9cPVVjUMo",
+      "youtubeId": "Id9cPVVjUMo",
+      "title": "Disco Dancer - A O AA Zara Mudke Mila Aankhein Aaya Hoon - Kishore Kumar",
+      "artist": "Shemaroo",
+      "cover": "https://i.ytimg.com/vi/Id9cPVVjUMo/hqdefault.jpg",
+      "views": 13000000
+    },
+    {
+      "id": "h05dpBkNZDo",
+      "youtubeId": "h05dpBkNZDo",
+      "title": "Dil Na Diya X Le Beta",
+      "artist": "DJ GRS JBP",
+      "cover": "https://i.ytimg.com/vi/h05dpBkNZDo/hqdefault.jpg",
+      "views": 12000000,
+      "viral": true
+    },
+    {
+      "id": "ibikPYmtpLw",
+      "youtubeId": "ibikPYmtpLw",
+      "title": "Yaad Aa Raha Hai Tera Pyar",
+      "artist": "Mithun Chakraborty",
+      "cover": "https://i.ytimg.com/vi/ibikPYmtpLw/hqdefault.jpg",
+      "views": 12000000
+    },
+    {
+      "id": "9fZ0UTAy75M",
+      "youtubeId": "9fZ0UTAy75M",
+      "title": "Disco Station Disco - Reena Roy, Asha Bhosle, Haathkadi",
+      "artist": "Ultra Bollywood",
+      "cover": "https://i.ytimg.com/vi/9fZ0UTAy75M/hqdefault.jpg",
+      "views": 11000000
+    },
+    {
+      "id": "4VEpjjPrpj4",
+      "youtubeId": "4VEpjjPrpj4",
+      "title": "Super Dancer Aaye Hai - Mithun - Smita Patil - Dance Dance - Bollywood Songs - Bappi Lahiri",
+      "artist": "Shemaroo Filmi Gaane",
+      "cover": "https://i.ytimg.com/vi/4VEpjjPrpj4/hqdefault.jpg",
+      "views": 11000000
+    },
+    {
+      "id": "cOnLqQgD538",
+      "youtubeId": "cOnLqQgD538",
+      "title": "Hari Om Hari",
+      "artist": "Kalpana Iyer",
+      "cover": "https://i.ytimg.com/vi/cOnLqQgD538/hqdefault.jpg",
+      "views": 11000000
+    },
+    {
+      "id": "twdyUANQ2jY",
+      "youtubeId": "twdyUANQ2jY",
+      "title": "80's Hits",
+      "artist": "Lata M",
+      "cover": "https://i.ytimg.com/vi/twdyUANQ2jY/hqdefault.jpg",
+      "views": 9500000,
+      "viral": true
+    },
+    {
+      "id": "pCnfcRBoQ60",
+      "youtubeId": "pCnfcRBoQ60",
+      "title": "Dil Mein Ho Tum - Bappi Lahiri",
+      "artist": "JETTY THOMAS",
+      "cover": "https://i.ytimg.com/vi/pCnfcRBoQ60/hqdefault.jpg",
+      "views": 9200000
+    },
+    {
+      "id": "C_Oi8jkqrpc",
+      "youtubeId": "C_Oi8jkqrpc",
+      "title": "Janbaaz - Pyar Do Pyar Lo",
+      "artist": "Saahil",
+      "cover": "https://i.ytimg.com/vi/C_Oi8jkqrpc/hqdefault.jpg",
+      "views": 8900000,
+      "viral": true
+    },
+    {
+      "id": "VIwA7F79MwM",
+      "youtubeId": "VIwA7F79MwM",
+      "title": "Aap Jaisa Koi (dj Swing Bollywood Revolution Mix)",
+      "artist": "DJSWING",
+      "cover": "https://i.ytimg.com/vi/VIwA7F79MwM/hqdefault.jpg",
+      "views": 6800000,
+      "viral": true
+    },
+    {
+      "id": "7TZBvtyOIfI",
+      "youtubeId": "7TZBvtyOIfI",
+      "title": "Aa Gaya Aa Gaya Halwawala - Mithun - Smita Patil - Dance Dance - Bollywood Party",
+      "artist": "Shemaroo Filmi Gaane",
+      "cover": "https://i.ytimg.com/vi/7TZBvtyOIfI/hqdefault.jpg",
+      "views": 6300000
+    },
+    {
+      "id": "29HhSdQqEwo",
+      "youtubeId": "29HhSdQqEwo",
+      "title": "Koi Bhi Dil Mein Na Aaya Tha",
+      "artist": "Kishore Kumar",
+      "cover": "https://i.ytimg.com/vi/29HhSdQqEwo/hqdefault.jpg",
+      "views": 6100000
+    },
+    {
+      "id": "KLesps-Q2PU",
+      "youtubeId": "KLesps-Q2PU",
+      "title": "Gali Gali Me Firta Hai",
+      "artist": "Old Is Gold",
+      "cover": "https://i.ytimg.com/vi/KLesps-Q2PU/hqdefault.jpg",
+      "views": 5800000,
+      "viral": true
+    },
+    {
+      "id": "6kXfs8D4-Is",
+      "youtubeId": "6kXfs8D4-Is",
+      "title": "jab chaye mera jadoo",
+      "artist": "Lootmaar 1980",
+      "cover": "https://i.ytimg.com/vi/6kXfs8D4-Is/hqdefault.jpg",
+      "views": 5800000
+    },
+    {
+      "id": "VRWS1vkxgkA",
+      "youtubeId": "VRWS1vkxgkA",
+      "title": "Badrinath Ki Dulhania",
+      "artist": "Varun",
+      "cover": "https://i.ytimg.com/vi/VRWS1vkxgkA/hqdefault.jpg",
+      "views": 5100000,
+      "viral": true
+    },
+    {
+      "id": "sURbYQ_PTqs",
+      "youtubeId": "sURbYQ_PTqs",
+      "title": "Kasam Paida Karne Wale Ki - O Beraham Tune Kiye - Vijay Benedict",
+      "artist": "Shemaroo",
+      "cover": "https://i.ytimg.com/vi/sURbYQ_PTqs/hqdefault.jpg",
+      "views": 5000000
+    },
+    {
+      "id": "3wN9QkoTFT0",
+      "youtubeId": "3wN9QkoTFT0",
+      "title": "Uri Uri Baba I Bappi Lahiri I Usha Uthup Live I Dushman Devta 1991 I Bollywood Songs Live",
+      "artist": "Anant Musical Dreams",
+      "cover": "https://i.ytimg.com/vi/3wN9QkoTFT0/hqdefault.jpg",
+      "views": 4500000
+    },
+    {
+      "id": "7V9q_0Tv-Ak",
+      "youtubeId": "7V9q_0Tv-Ak",
+      "title": "Raat Baaki Baat Baaki – Recreated Cover",
+      "artist": "80s Bollywood Revival",
+      "cover": "https://i.ytimg.com/vi/7V9q_0Tv-Ak/hqdefault.jpg",
+      "views": 4400000,
+      "viral": true
+    },
+    {
+      "id": "2acfBLyZXDU",
+      "youtubeId": "2acfBLyZXDU",
+      "title": "Dum Maro Dum Hare Rama Hare Krishna 1971 old hindi",
+      "artist": "SUNTV333",
+      "cover": "https://i.ytimg.com/vi/2acfBLyZXDU/hqdefault.jpg",
+      "views": 3900000
+    },
+    {
+      "id": "cZH5pnfn1vY",
+      "youtubeId": "cZH5pnfn1vY",
+      "title": "Koi Yahan Aha Nache Nache - Karan Razdan - Kalpana Iyer - Disco Dancer - Bollywood Hit",
+      "artist": "Shemaroo Filmi Gaane",
+      "cover": "https://i.ytimg.com/vi/cZH5pnfn1vY/hqdefault.jpg",
+      "views": 3700000
+    },
+    {
+      "id": "NEfopUdk4T4",
+      "youtubeId": "NEfopUdk4T4",
+      "title": "Audio",
+      "artist": "The Justy",
+      "cover": "https://i.ytimg.com/vi/NEfopUdk4T4/hqdefault.jpg",
+      "views": 3400000,
+      "viral": true
+    },
+    {
+      "id": "3kCvdPz5mTA",
+      "youtubeId": "3kCvdPz5mTA",
+      "title": "Tu Bhi Beqaraar",
+      "artist": "Waqt Ki Awaz",
+      "cover": "https://i.ytimg.com/vi/3kCvdPz5mTA/hqdefault.jpg",
+      "views": 3400000
+    },
+    {
+      "id": "SIQzqALLkvE",
+      "youtubeId": "SIQzqALLkvE",
+      "title": "Jimmy Jimmy Aaja Aaja",
+      "artist": "Bappi Lahiri",
+      "cover": "https://i.ytimg.com/vi/SIQzqALLkvE/hqdefault.jpg",
+      "views": 3400000
+    },
+    {
+      "id": "bXjKJ0R7ZQw",
+      "youtubeId": "bXjKJ0R7ZQw",
+      "title": "Rishi Kapoor",
+      "artist": "R. D. Burman",
+      "cover": "https://i.ytimg.com/vi/bXjKJ0R7ZQw/hqdefault.jpg",
+      "views": 3300000,
+      "viral": true
+    },
+    {
+      "id": "lk-xuAQ1O5o",
+      "youtubeId": "lk-xuAQ1O5o",
+      "title": "Kehdoon Tumhen",
+      "artist": "Bollywood Golden Hits",
+      "cover": "https://i.ytimg.com/vi/lk-xuAQ1O5o/hqdefault.jpg",
+      "views": 2300000,
+      "viral": true
+    },
+    {
+      "id": "G9cfgq_BUNk",
+      "youtubeId": "G9cfgq_BUNk",
+      "title": "Ajib Dastaan",
+      "artist": "Lata Mangeshkar",
+      "cover": "https://i.ytimg.com/vi/G9cfgq_BUNk/hqdefault.jpg",
+      "views": 2200000,
+      "viral": true
+    },
+    {
+      "id": "lxpuPnJHlPQ",
+      "youtubeId": "lxpuPnJHlPQ",
+      "title": "Koi Yahan Nache Nache - DJ Affi - DJ Ash & Chas In The Mix - Bappi Lahiri - Usha Uthup",
+      "artist": "Chas In The Mix",
+      "cover": "https://i.ytimg.com/vi/lxpuPnJHlPQ/hqdefault.jpg",
+      "views": 2200000,
+      "viral": true
+    },
+    {
+      "id": "5Mh3TVy3b48",
+      "youtubeId": "5Mh3TVy3b48",
+      "title": "Tere Jaisa Yaar Kahan ❤️",
+      "artist": "GoWithUtkarsh",
+      "cover": "https://i.ytimg.com/vi/5Mh3TVy3b48/hqdefault.jpg",
+      "views": 2100000,
+      "viral": true
+    },
+    {
+      "id": "i7tMJvZKi5I",
+      "youtubeId": "i7tMJvZKi5I",
+      "title": "Tribute To Bappi Lahiri",
+      "artist": "Mithun Chakraborty",
+      "cover": "https://i.ytimg.com/vi/i7tMJvZKi5I/hqdefault.jpg",
+      "views": 2000000
+    },
+    {
+      "id": "z_H61qd5PD8",
+      "youtubeId": "z_H61qd5PD8",
+      "title": "Banna Re Bagaama",
+      "artist": "Deepti Bhatnagar",
+      "cover": "https://i.ytimg.com/vi/z_H61qd5PD8/hqdefault.jpg",
+      "views": 1800000
+    }
+  ]
+}

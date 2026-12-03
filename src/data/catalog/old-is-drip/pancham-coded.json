@@ -1,0 +1,488 @@
+{
+  "query": "rd burman hit songs",
+  "reelsQuery": "instagram reels trending rd burman songs",
+  "rankedBy": "views",
+  "sources": [
+    {
+      "id": "PLR_TnxtMEJ3dzxMhrF44xvj_gDyc6yOIw",
+      "title": "TRENDING PAKISTANI SONGS 2025 - VIRAL REELS & TIKTOK SONGS PAKISTANI- ORIGINAL - NEW PAKISTANI SONGS",
+      "viral": true
+    },
+    {
+      "id": "PLhcVVbS7iNzCyEMIVbUmUVthl5LmNCG-g",
+      "title": "Indie india- top trending songs 2025-2026 - best indie Spotify playlist(trending indie songs of 2025-26)",
+      "viral": true
+    },
+    {
+      "id": "PLAYvze7YkKRE",
+      "title": "Top Trending Songs on Instagram Reels 2026 | Nonstop Viral Jukebox",
+      "viral": true
+    },
+    {
+      "id": "PL4OqLl4qvLkfK4r-OQ5Z1G98LAXALAri5",
+      "title": "R.D. Burman Top Hits – Timeless Tunes by the Maestro",
+      "viral": false
+    },
+    {
+      "id": "PL61_nv-XYc9sAKNHSaU-VEZhjnGRaLDG7",
+      "title": "R.D.Burman - 80s Romantic Hits                ",
+      "viral": false
+    },
+    {
+      "id": "PL61_nv-XYc9sRKjtBkRDA5SS3N2P3Bp3c",
+      "title": "R.D.Burman & Asha Bhosle Hits",
+      "viral": false
+    },
+    {
+      "id": "PL4OqLl4qvLkf6S-8NIZ9JFeTbjTOAwvoq",
+      "title": "RD Burman Super Hit Songs | Bollywood Popular Songs | Pancham Da Special",
+      "viral": false
+    }
+  ],
+  "tracks": [
+    {
+      "id": "_XBVWlI8TsQ",
+      "youtubeId": "_XBVWlI8TsQ",
+      "title": "Kahani Suno 2.0",
+      "artist": "Kaifi Khalil",
+      "cover": "https://i.ytimg.com/vi/_XBVWlI8TsQ/hqdefault.jpg",
+      "views": 772000000,
+      "viral": true
+    },
+    {
+      "id": "8of5w7RgcTc",
+      "youtubeId": "8of5w7RgcTc",
+      "title": "Pal Pal Prod. @AliSoomroMusic",
+      "artist": "Afusic",
+      "cover": "https://i.ytimg.com/vi/8of5w7RgcTc/hqdefault.jpg",
+      "views": 758000000,
+      "viral": true
+    },
+    {
+      "id": "eVli-tstM5E",
+      "youtubeId": "eVli-tstM5E",
+      "title": "Espresso",
+      "artist": "Sabrina Carpenter",
+      "cover": "https://i.ytimg.com/vi/eVli-tstM5E/hqdefault.jpg",
+      "views": 721000000,
+      "viral": true
+    },
+    {
+      "id": "-2RAq5o5pwc",
+      "youtubeId": "-2RAq5o5pwc",
+      "title": "Jhol",
+      "artist": "Coke Studio Pakistan",
+      "cover": "https://i.ytimg.com/vi/-2RAq5o5pwc/hqdefault.jpg",
+      "views": 669000000,
+      "viral": true
+    },
+    {
+      "id": "ilNt2bikxDI",
+      "youtubeId": "ilNt2bikxDI",
+      "title": "JO TUM MERE HO",
+      "artist": "Anuv Jain",
+      "cover": "https://i.ytimg.com/vi/ilNt2bikxDI/hqdefault.jpg",
+      "views": 487000000,
+      "viral": true
+    },
+    {
+      "id": "n2dVFdqMYGA",
+      "youtubeId": "n2dVFdqMYGA",
+      "title": "Sahiba : Aditya Rikhari, Ankita Chhetri",
+      "artist": "T-Series",
+      "cover": "https://i.ytimg.com/vi/n2dVFdqMYGA/hqdefault.jpg",
+      "views": 419000000,
+      "viral": true
+    },
+    {
+      "id": "-YlmnPh-6rE",
+      "youtubeId": "-YlmnPh-6rE",
+      "title": "For A Reason Karan Aujla",
+      "artist": "Rehaan Records",
+      "cover": "https://i.ytimg.com/vi/-YlmnPh-6rE/hqdefault.jpg",
+      "views": 408000000,
+      "viral": true
+    },
+    {
+      "id": "kfXy4W0aD40",
+      "youtubeId": "kfXy4W0aD40",
+      "title": "Taras",
+      "artist": "Sharvari",
+      "cover": "https://i.ytimg.com/vi/kfXy4W0aD40/hqdefault.jpg",
+      "views": 284000000,
+      "viral": true
+    },
+    {
+      "id": "IltsOcCj1Ak",
+      "youtubeId": "IltsOcCj1Ak",
+      "title": "Haseen - Talwiinder, Nds, Rippy",
+      "artist": "Talwiinder",
+      "cover": "https://i.ytimg.com/vi/IltsOcCj1Ak/hqdefault.jpg",
+      "views": 280000000,
+      "viral": true
+    },
+    {
+      "id": "8367ETnagHo",
+      "youtubeId": "8367ETnagHo",
+      "title": "Coke Studio Season 9",
+      "artist": "Momina Mustehsan",
+      "cover": "https://i.ytimg.com/vi/8367ETnagHo/hqdefault.jpg",
+      "views": 226000000,
+      "viral": true
+    },
+    {
+      "id": "j18MRhEfmPk",
+      "youtubeId": "j18MRhEfmPk",
+      "title": "Ishqa Ve - Zeeshan Ali",
+      "artist": "Yuvraj Tung",
+      "cover": "https://i.ytimg.com/vi/j18MRhEfmPk/hqdefault.jpg",
+      "views": 199000000,
+      "viral": true
+    },
+    {
+      "id": "f419vqAt8PU",
+      "youtubeId": "f419vqAt8PU",
+      "title": "Ishq",
+      "artist": "Faheem Abdullah",
+      "cover": "https://i.ytimg.com/vi/f419vqAt8PU/hqdefault.jpg",
+      "views": 197000000,
+      "viral": true
+    },
+    {
+      "id": "wJ1mqmbngO0",
+      "youtubeId": "wJ1mqmbngO0",
+      "title": "Kaanta Laga… Bangle Ke Peechhe",
+      "artist": "Asha Parekh",
+      "cover": "https://i.ytimg.com/vi/wJ1mqmbngO0/hqdefault.jpg",
+      "views": 172000000
+    },
+    {
+      "id": "Gz38Yj09k3A",
+      "youtubeId": "Gz38Yj09k3A",
+      "title": "Prod by Umair",
+      "artist": "Hasan Raheem",
+      "cover": "https://i.ytimg.com/vi/Gz38Yj09k3A/hqdefault.jpg",
+      "views": 160000000,
+      "viral": true
+    },
+    {
+      "id": "CEbB9kdu8ng",
+      "youtubeId": "CEbB9kdu8ng",
+      "title": "Guzarish",
+      "artist": "- Satinder Sartaaj",
+      "cover": "https://i.ytimg.com/vi/CEbB9kdu8ng/hqdefault.jpg",
+      "views": 156000000,
+      "viral": true
+    },
+    {
+      "id": "PHULePbksEU",
+      "youtubeId": "PHULePbksEU",
+      "title": "Kunaal Vermaa",
+      "artist": "Arjun Kanungo",
+      "cover": "https://i.ytimg.com/vi/PHULePbksEU/hqdefault.jpg",
+      "views": 150000000,
+      "viral": true
+    },
+    {
+      "id": "slM5s55Jz0k",
+      "youtubeId": "slM5s55Jz0k",
+      "title": "Thodi Si Daaru",
+      "artist": "AP Dhillon",
+      "cover": "https://i.ytimg.com/vi/slM5s55Jz0k/hqdefault.jpg",
+      "views": 149000000,
+      "viral": true
+    },
+    {
+      "id": "2FhgKp_lfJQ",
+      "youtubeId": "2FhgKp_lfJQ",
+      "title": "AFSOS ft. AP Dhillon",
+      "artist": "Anuv Jain",
+      "cover": "https://i.ytimg.com/vi/2FhgKp_lfJQ/hqdefault.jpg",
+      "views": 147000000,
+      "viral": true
+    },
+    {
+      "id": "zaFGQEIcetM",
+      "youtubeId": "zaFGQEIcetM",
+      "title": "Majboor",
+      "artist": "Sheheryar Rehan",
+      "cover": "https://i.ytimg.com/vi/zaFGQEIcetM/hqdefault.jpg",
+      "views": 131000000,
+      "viral": true
+    },
+    {
+      "id": "QxddU3sjVRY",
+      "youtubeId": "QxddU3sjVRY",
+      "title": "Shikayat by AUR",
+      "artist": "AUR",
+      "cover": "https://i.ytimg.com/vi/QxddU3sjVRY/hqdefault.jpg",
+      "views": 128000000,
+      "viral": true
+    },
+    {
+      "id": "m0NZ-aH0G1g",
+      "youtubeId": "m0NZ-aH0G1g",
+      "title": "Sailor",
+      "artist": "Gigi Perez",
+      "cover": "https://i.ytimg.com/vi/m0NZ-aH0G1g/hqdefault.jpg",
+      "views": 126000000,
+      "viral": true
+    },
+    {
+      "id": "LZ_YUOr-tYw",
+      "youtubeId": "LZ_YUOr-tYw",
+      "title": "Tujhse Naraaz Nahin Zindagi",
+      "artist": "TujhseNaraazNahin",
+      "cover": "https://i.ytimg.com/vi/LZ_YUOr-tYw/hqdefault.jpg",
+      "views": 123000000
+    },
+    {
+      "id": "EvzNDQLwCqw",
+      "youtubeId": "EvzNDQLwCqw",
+      "title": "Ehsaas Faheem Abdullah",
+      "artist": "Vaibhav Pani",
+      "cover": "https://i.ytimg.com/vi/EvzNDQLwCqw/hqdefault.jpg",
+      "views": 119000000,
+      "viral": true
+    },
+    {
+      "id": "CnEqrgMlWLQ",
+      "youtubeId": "CnEqrgMlWLQ",
+      "title": "I Think They Call This Love (Cover)",
+      "artist": "Matthew Ifield",
+      "cover": "https://i.ytimg.com/vi/CnEqrgMlWLQ/hqdefault.jpg",
+      "views": 114000000,
+      "viral": true
+    },
+    {
+      "id": "DxsDekHDKXo",
+      "youtubeId": "DxsDekHDKXo",
+      "title": "Paaro",
+      "artist": "Aditya Rikhari",
+      "cover": "https://i.ytimg.com/vi/DxsDekHDKXo/hqdefault.jpg",
+      "views": 108000000,
+      "viral": true
+    },
+    {
+      "id": "izdeBydQFFA",
+      "youtubeId": "izdeBydQFFA",
+      "title": "Meri Zindagi Hai Tu",
+      "artist": "Asim Azhar",
+      "cover": "https://i.ytimg.com/vi/izdeBydQFFA/hqdefault.jpg",
+      "views": 103000000,
+      "viral": true
+    },
+    {
+      "id": "iOgR7hi90Ac",
+      "youtubeId": "iOgR7hi90Ac",
+      "title": "“dopamine“ Mv",
+      "artist": "Guru Randhawa",
+      "cover": "https://i.ytimg.com/vi/iOgR7hi90Ac/hqdefault.jpg",
+      "views": 96000000,
+      "viral": true
+    },
+    {
+      "id": "3j7bhOvW6jw",
+      "youtubeId": "3j7bhOvW6jw",
+      "title": "Low Fade Karan Aujla",
+      "artist": "Karan Aujla",
+      "cover": "https://i.ytimg.com/vi/3j7bhOvW6jw/hqdefault.jpg",
+      "views": 90000000,
+      "viral": true
+    },
+    {
+      "id": "Ddm7VUgw5Vw",
+      "youtubeId": "Ddm7VUgw5Vw",
+      "title": "DILRUBA DILNASHEEN - Dilfek - Rito Riba",
+      "artist": "Arjun",
+      "cover": "https://i.ytimg.com/vi/Ddm7VUgw5Vw/hqdefault.jpg",
+      "views": 85000000,
+      "viral": true
+    },
+    {
+      "id": "4dkss90fdPc",
+      "youtubeId": "4dkss90fdPc",
+      "title": "Tu : Talwiinder",
+      "artist": "Jackie Shroff",
+      "cover": "https://i.ytimg.com/vi/4dkss90fdPc/hqdefault.jpg",
+      "views": 80000000,
+      "viral": true
+    },
+    {
+      "id": "ijE2MMtzkHg",
+      "youtubeId": "ijE2MMtzkHg",
+      "title": "AFSANAY - Young Stunners",
+      "artist": "Talhah Yunus",
+      "cover": "https://i.ytimg.com/vi/ijE2MMtzkHg/hqdefault.jpg",
+      "views": 79000000,
+      "viral": true
+    },
+    {
+      "id": "YwtvQ23_-34",
+      "youtubeId": "YwtvQ23_-34",
+      "title": "Diljit Dosanjh : Dealer Virk Andaaz : Da Future",
+      "artist": "Diljit Dosanjh",
+      "cover": "https://i.ytimg.com/vi/YwtvQ23_-34/hqdefault.jpg",
+      "views": 75000000,
+      "viral": true
+    },
+    {
+      "id": "nwXAkF8OFCc",
+      "youtubeId": "nwXAkF8OFCc",
+      "title": "KASHISH Ashish Bhatia",
+      "artist": "Kashish Ratnani",
+      "cover": "https://i.ytimg.com/vi/nwXAkF8OFCc/hqdefault.jpg",
+      "views": 69000000,
+      "viral": true
+    },
+    {
+      "id": "t9dUiCYJpiw",
+      "youtubeId": "t9dUiCYJpiw",
+      "title": "Sajde",
+      "artist": "Faheem Abdullah",
+      "cover": "https://i.ytimg.com/vi/t9dUiCYJpiw/hqdefault.jpg",
+      "views": 64000000,
+      "viral": true
+    },
+    {
+      "id": "9sekgEXGm-E",
+      "youtubeId": "9sekgEXGm-E",
+      "title": "Coke Studio Season 10",
+      "artist": "Kaavish",
+      "cover": "https://i.ytimg.com/vi/9sekgEXGm-E/hqdefault.jpg",
+      "views": 62000000,
+      "viral": true
+    },
+    {
+      "id": "-Px0efU00uQ",
+      "youtubeId": "-Px0efU00uQ",
+      "title": "O Mere Dil Ke Chain",
+      "artist": "Rajesh Khanna",
+      "cover": "https://i.ytimg.com/vi/-Px0efU00uQ/hqdefault.jpg",
+      "views": 60000000
+    },
+    {
+      "id": "4jO8EWJutfE",
+      "youtubeId": "4jO8EWJutfE",
+      "title": "Tu Hi Disda - Bhooth Bangla",
+      "artist": "Akshay Kumar",
+      "cover": "https://i.ytimg.com/vi/4jO8EWJutfE/hqdefault.jpg",
+      "views": 59000000,
+      "viral": true
+    },
+    {
+      "id": "0UPDBODtxzw",
+      "youtubeId": "0UPDBODtxzw",
+      "title": "Dracula ft. JENNIE",
+      "artist": "Tame Impala",
+      "cover": "https://i.ytimg.com/vi/0UPDBODtxzw/hqdefault.jpg",
+      "views": 56000000,
+      "viral": true
+    },
+    {
+      "id": "rQCdEuyVriU",
+      "youtubeId": "rQCdEuyVriU",
+      "title": "Unveiling the Magic: Pardes Katenda",
+      "artist": "Adnan Dhool",
+      "cover": "https://i.ytimg.com/vi/rQCdEuyVriU/hqdefault.jpg",
+      "views": 54000000,
+      "viral": true
+    },
+    {
+      "id": "bnu_Db3wCv8",
+      "youtubeId": "bnu_Db3wCv8",
+      "title": "Ammiye NIJJAR",
+      "artist": "Dr Zeus",
+      "cover": "https://i.ytimg.com/vi/bnu_Db3wCv8/hqdefault.jpg",
+      "views": 51000000,
+      "viral": true
+    },
+    {
+      "id": "ptwUYrguUI8",
+      "youtubeId": "ptwUYrguUI8",
+      "title": "Pesamale",
+      "artist": "Siri Xander",
+      "cover": "https://i.ytimg.com/vi/ptwUYrguUI8/hqdefault.jpg",
+      "views": 48000000,
+      "viral": true
+    },
+    {
+      "id": "_9lKgL2ISaY",
+      "youtubeId": "_9lKgL2ISaY",
+      "title": "Tune O Rangeele",
+      "artist": "Rajesh Khanna",
+      "cover": "https://i.ytimg.com/vi/_9lKgL2ISaY/hqdefault.jpg",
+      "views": 47000000
+    },
+    {
+      "id": "Gy7nd_A9AIE",
+      "youtubeId": "Gy7nd_A9AIE",
+      "title": "COFFEE - Amrinder Gill",
+      "artist": "Jasmeen Akhtar",
+      "cover": "https://i.ytimg.com/vi/Gy7nd_A9AIE/hqdefault.jpg",
+      "views": 45000000,
+      "viral": true
+    },
+    {
+      "id": "9zjz1_Kuvsw",
+      "youtubeId": "9zjz1_Kuvsw",
+      "title": "Yaha Ke Bahubali Masoom Sharma",
+      "artist": "Amar Karnawal",
+      "cover": "https://i.ytimg.com/vi/9zjz1_Kuvsw/hqdefault.jpg",
+      "views": 45000000,
+      "viral": true
+    },
+    {
+      "id": "z83LpMHN7z4",
+      "youtubeId": "z83LpMHN7z4",
+      "title": "दो घूँट मुझे भी पिला दे शराबी",
+      "artist": "R D Burman",
+      "cover": "https://i.ytimg.com/vi/z83LpMHN7z4/hqdefault.jpg",
+      "views": 43000000
+    },
+    {
+      "id": "kz0kbFmB7FU",
+      "youtubeId": "kz0kbFmB7FU",
+      "title": "The Last Letter",
+      "artist": "Maan Panu",
+      "cover": "https://i.ytimg.com/vi/kz0kbFmB7FU/hqdefault.jpg",
+      "views": 35000000,
+      "viral": true
+    },
+    {
+      "id": "V1aGtu68hC4",
+      "youtubeId": "V1aGtu68hC4",
+      "title": "Top Fella Karan Aujla",
+      "artist": "Karan Aujla",
+      "cover": "https://i.ytimg.com/vi/V1aGtu68hC4/hqdefault.jpg",
+      "views": 33000000,
+      "viral": true
+    },
+    {
+      "id": "1T8G_d5o5Gs",
+      "youtubeId": "1T8G_d5o5Gs",
+      "title": "Yeh Dosti Hum Nahi Todenge",
+      "artist": "Amitabh Bachchan",
+      "cover": "https://i.ytimg.com/vi/1T8G_d5o5Gs/hqdefault.jpg",
+      "views": 33000000
+    },
+    {
+      "id": "i9ZBe2jMj8E",
+      "youtubeId": "i9ZBe2jMj8E",
+      "title": "Wang - Sukha",
+      "artist": "Tanu Grewal",
+      "cover": "https://i.ytimg.com/vi/i9ZBe2jMj8E/hqdefault.jpg",
+      "views": 28000000,
+      "viral": true
+    },
+    {
+      "id": "adYOfB6xBj4",
+      "youtubeId": "adYOfB6xBj4",
+      "title": "Guru Randhawa - Vogue - Bhushan Kumar",
+      "artist": "T-Series",
+      "cover": "https://i.ytimg.com/vi/adYOfB6xBj4/hqdefault.jpg",
+      "views": 25000000,
+      "viral": true
+    }
+  ]
+}
