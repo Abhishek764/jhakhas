@@ -5,4 +5,4 @@
  * rounded-2xl, transport controls are circles.
  */
 export const chipClass =
-  "glass-chip inline-flex items-center gap-2 whitespace-nowrap rounded-lg px-3 py-2 font-mono text-[11px] uppercase tracking-[0.14em] text-white/85 transition-colors duration-200";
+  "glass-chip inline-flex items-center gap-2 whitespace-nowrap rounded-lg px-3 py-2 text-[13px] text-white/85 transition-colors duration-200";
