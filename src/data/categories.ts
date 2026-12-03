@@ -14,7 +14,6 @@ import type Balatro from "@/components/bits/Balatro";
 import type DarkVeil from "@/components/bits/DarkVeil";
 import type Galaxy from "@/components/bits/Galaxy";
 import type Iridescence from "@/components/bits/Iridescence";
-import type LightRays from "@/components/bits/LightRays";
 import type Lightning from "@/components/bits/Lightning";
 import type LiquidChrome from "@/components/bits/LiquidChrome";
 import type Orb from "@/components/bits/Orb";
@@ -31,7 +30,6 @@ export type Background =
   | { kind: "darkveil"; props: ComponentProps<typeof DarkVeil> }
   | { kind: "galaxy"; props: ComponentProps<typeof Galaxy> }
   | { kind: "iridescence"; props: ComponentProps<typeof Iridescence> }
-  | { kind: "lightrays"; props: ComponentProps<typeof LightRays> }
   | { kind: "lightning"; props: ComponentProps<typeof Lightning> }
   | { kind: "liquidchrome"; props: ComponentProps<typeof LiquidChrome> }
   | { kind: "orb"; props: ComponentProps<typeof Orb> }

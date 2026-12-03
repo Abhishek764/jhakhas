@@ -21,7 +21,6 @@ const BACKGROUNDS: Record<Background["kind"], AnyComponent> = {
   darkveil: load(() => import("@/components/bits/DarkVeil")),
   galaxy: load(() => import("@/components/bits/Galaxy")),
   iridescence: load(() => import("@/components/bits/Iridescence")),
-  lightrays: load(() => import("@/components/bits/LightRays")),
   lightning: load(() => import("@/components/bits/Lightning")),
   liquidchrome: load(() => import("@/components/bits/LiquidChrome")),
   orb: load(() => import("@/components/bits/Orb")),
