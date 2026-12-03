@@ -13,6 +13,17 @@
   <a href="https://jhakhas-fm.vercel.app"><strong>jhakhas-fm.vercel.app</strong></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/Abhishek764/jhakhas/actions/workflows/ci.yml"><img src="https://github.com/Abhishek764/jhakhas/actions/workflows/ci.yml/badge.svg" alt="CI status" /></a>
+  <a href="https://jhakhas-fm.vercel.app"><img src="https://img.shields.io/github/deployments/Abhishek764/jhakhas/Production?label=vercel&logo=vercel" alt="Vercel deployment status" /></a>
+  <a href="https://github.com/Abhishek764/jhakhas/releases/latest"><img src="https://img.shields.io/github/v/release/Abhishek764/jhakhas" alt="Latest release" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/Abhishek764/jhakhas" alt="MIT license" /></a>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/home.jpg" alt="The Jhakhas home page: झक्कास over the background video, with the liquid-glass player docked at the bottom" />
+</p>
+
 ---
 
 ## What it is
@@ -25,13 +36,23 @@ Jhakhas is built around one idea: you shouldn't have to search for the song, you
 
 Every vibe has its own world: its own colours, display face, texture and a live WebGL background, so *Villain Era* storms with lightning and *Cigarettes After Sex Mode* turns an old record player.
 
+## Screenshots
+
+| Every vibe on the home page | A tape: its top 50 by views |
+| --- | --- |
+| ![The vibe grid, each card in its vibe's colours and face](docs/screenshots/vibes.jpg) | ![The Bus Speaker Bangers tape with its track list and player](docs/screenshots/tape.jpg) |
+
+| A vibe and its tapes | On a phone |
+| --- | --- |
+| ![Villain Era with its tapes listed](docs/screenshots/vibe.jpg) | <img src="docs/screenshots/phone-tape.jpg" width="260" alt="The Viral on Reels tape on a phone, the player docked below" /> |
+
 ## Features
 
 - **13 vibes, 89 tapes, about 4,450 songs.** Each tape is the 50 biggest songs for that mood by YouTube view count.
 - **Viral on Reels** in every vibe: a tape of nothing but what's trending on Instagram Reels.
 - **Liquid-glass player.** Clear glass with prismatic rainbow edges, a turning spectral rim while music plays, a glass seek knob and a glass-ring play button. In Chromium the backdrop refracts through an SVG lens.
 - **Now playing, everywhere.** When the song changes, a card rises above the player, the track list scrolls to the new row, the browser tab shows the song, and lock-screen and headset controls work (Media Session API).
-- **A theme per vibe.** 13 React Bits WebGL backgrounds, a pure CSS and SVG record player, and a full-screen video on the home page.
+- **A theme per vibe.** 12 React Bits WebGL backgrounds, a pure CSS and SVG record player, and a full-screen video on the home page.
 - **Installable (PWA).** "Install app" in Chrome and Edge, home-screen icons, and an offline-friendly service worker that caches covers.
 - **Fast on cheap phones.** Lite mode switches on before the first paint (see below).
 - **SEO:** per-page titles, descriptions and canonical URLs, Open Graph cards, `sitemap.xml`, `robots.txt`, and JSON-LD (`WebSite` and `MusicPlaylist` with every track).
@@ -142,6 +163,9 @@ scripts/
 public/
   video/                      home background video and poster
   icon.svg, icon-*.png, site.webmanifest, sw.js
+docs/
+  screenshots/                README images
+  social-preview.png          GitHub social preview (1200 x 630)
 ```
 
 ## Run it locally
@@ -191,6 +215,10 @@ The repository deploys to Vercel: every push to `main` builds and publishes prod
 - WebGL backgrounds adapted from [React Bits](https://reactbits.dev) (MIT); UI pieces from [Magic UI](https://magicui.design) (MIT).
 - Fonts from Google Fonts: Bricolage Grotesque, Anton, Instrument Serif, Unbounded, Space Mono, Baloo 2.
 - The home-page background video was supplied by the project owner; replace `public/video/hero.mp4` and `hero-poster.jpg` to change it.
+
+## Contributing
+
+Ideas for a vibe or a tape, wrong songs and bugs are all welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). Changes are listed in [CHANGELOG.md](CHANGELOG.md); security reports go through [SECURITY.md](SECURITY.md).
 
 ## License
 
