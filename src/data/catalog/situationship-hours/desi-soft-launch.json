@@ -1,0 +1,460 @@
+{
+  "query": "prateek kuhad anuv jain indie songs",
+  "reelsQuery": "instagram reels trending prateek kuhad anuv jain indie songs",
+  "rankedBy": "views",
+  "sources": [
+    {
+      "id": "PLhcVVbS7iNzD7D6GTIHmtswD9T0cYuSut",
+      "title": "Trending indie song India / 2026-27 latest indie music , best Spotify indie india playlist/ hindi songs love song/ anuv Jain/ mitraz / aaditya rikhari",
+      "viral": true
+    },
+    {
+      "id": "PL1gfuz7ZYcaM2Z7sCGOWORCF0CGmonzOv",
+      "title": "Indie India Spotify Playlist - Best Indie Artists India (Hindi Indie Music Playlist 2026)",
+      "viral": true
+    },
+    {
+      "id": "PLyal44ee1xsrL6bCrDtofC9e5infNHIvr",
+      "title": "Best Underrated HINDI Songs ft. Prateek Kuhad, Anuv Jain, Suzonn, Ashu Shukla, Ankur Tewari, Ritviz and some other underrated Deserved Artist",
+      "viral": true
+    },
+    {
+      "id": "PLcHODyE4lXwU",
+      "title": "Hindi Indie Songs India 2026",
+      "viral": false
+    },
+    {
+      "id": "PLOvhLbxh4Hpk",
+      "title": "Hindi Indie Love Songs 2026 | Anuv Jain, Prateek Kuhad",
+      "viral": false
+    },
+    {
+      "id": "PLQOetMz_Bcs8Q6G3Pkx3In1MkojS0sKXl",
+      "title": "The Local Train, Prateek Kuhad, Anuv Jain and Others",
+      "viral": false
+    },
+    {
+      "id": "PLvf0p83b6OcLW_-2isJIhJqRA7o859b3Q",
+      "title": "indie prateek kuhad anuv jain",
+      "viral": false
+    }
+  ],
+  "tracks": [
+    {
+      "id": "_XBVWlI8TsQ",
+      "youtubeId": "_XBVWlI8TsQ",
+      "title": "Kahani Suno 2.0",
+      "artist": "Kaifi Khalil",
+      "cover": "https://i.ytimg.com/vi/_XBVWlI8TsQ/hqdefault.jpg",
+      "views": 772000000
+    },
+    {
+      "id": "hHuG7FIKgtc",
+      "youtubeId": "hHuG7FIKgtc",
+      "title": "Faheem Abdullah",
+      "artist": "Artiste First",
+      "cover": "https://i.ytimg.com/vi/hHuG7FIKgtc/hqdefault.jpg",
+      "views": 519000000
+    },
+    {
+      "id": "AX6OrbgS8lI",
+      "youtubeId": "AX6OrbgS8lI",
+      "title": "Tu Hai Kahan by AUR",
+      "artist": "AUR",
+      "cover": "https://i.ytimg.com/vi/AX6OrbgS8lI/hqdefault.jpg",
+      "views": 498000000
+    },
+    {
+      "id": "ilNt2bikxDI",
+      "youtubeId": "ilNt2bikxDI",
+      "title": "JO TUM MERE HO",
+      "artist": "Anuv Jain",
+      "cover": "https://i.ytimg.com/vi/ilNt2bikxDI/hqdefault.jpg",
+      "views": 487000000,
+      "viral": true
+    },
+    {
+      "id": "n2dVFdqMYGA",
+      "youtubeId": "n2dVFdqMYGA",
+      "title": "Sahiba : Aditya Rikhari, Ankita Chhetri",
+      "artist": "T-Series",
+      "cover": "https://i.ytimg.com/vi/n2dVFdqMYGA/hqdefault.jpg",
+      "views": 419000000
+    },
+    {
+      "id": "oafxkMv4xnc",
+      "youtubeId": "oafxkMv4xnc",
+      "title": "Bairan – Animated Love Story",
+      "artist": "Banjaare",
+      "cover": "https://i.ytimg.com/vi/oafxkMv4xnc/hqdefault.jpg",
+      "views": 399000000,
+      "viral": true
+    },
+    {
+      "id": "GvXDq-P1NB8",
+      "youtubeId": "GvXDq-P1NB8",
+      "title": "Mitraz",
+      "artist": "Kriti Sanon",
+      "cover": "https://i.ytimg.com/vi/GvXDq-P1NB8/hqdefault.jpg",
+      "views": 349000000
+    },
+    {
+      "id": "bP8ATWCvqzw",
+      "youtubeId": "bP8ATWCvqzw",
+      "title": "Anuv Jain X Lost Stories - Arz Kiya Hai",
+      "artist": "Coke Studio Bharat",
+      "cover": "https://i.ytimg.com/vi/bP8ATWCvqzw/hqdefault.jpg",
+      "views": 307000000
+    },
+    {
+      "id": "gJLVTKhTnog",
+      "youtubeId": "gJLVTKhTnog",
+      "title": "HUSN",
+      "artist": "Anuv Jain",
+      "cover": "https://i.ytimg.com/vi/gJLVTKhTnog/hqdefault.jpg",
+      "views": 307000000
+    },
+    {
+      "id": "gPpQNzQP6gE",
+      "youtubeId": "gPpQNzQP6gE",
+      "title": "Nadaaniyan Aisha Ahmed",
+      "artist": "Akshath",
+      "cover": "https://i.ytimg.com/vi/gPpQNzQP6gE/hqdefault.jpg",
+      "views": 265000000
+    },
+    {
+      "id": "3Cp2QTBZAFQ",
+      "youtubeId": "3Cp2QTBZAFQ",
+      "title": "Finding Her",
+      "artist": "Karan Maini",
+      "cover": "https://i.ytimg.com/vi/3Cp2QTBZAFQ/hqdefault.jpg",
+      "views": 245000000,
+      "viral": true
+    },
+    {
+      "id": "6BYIKEH0RCQ",
+      "youtubeId": "6BYIKEH0RCQ",
+      "title": "Liggi",
+      "artist": "Ritviz",
+      "cover": "https://i.ytimg.com/vi/6BYIKEH0RCQ/hqdefault.jpg",
+      "views": 245000000
+    },
+    {
+      "id": "ebZj_nrmH-c",
+      "youtubeId": "ebZj_nrmH-c",
+      "title": "Barsaat - Banjaare",
+      "artist": "Banjaare",
+      "cover": "https://i.ytimg.com/vi/ebZj_nrmH-c/hqdefault.jpg",
+      "views": 227000000
+    },
+    {
+      "id": "LV_wiOhO40Q",
+      "youtubeId": "LV_wiOhO40Q",
+      "title": "Shiv",
+      "artist": "Paresh Pahuja",
+      "cover": "https://i.ytimg.com/vi/LV_wiOhO40Q/hqdefault.jpg",
+      "views": 169000000,
+      "viral": true
+    },
+    {
+      "id": "2FhgKp_lfJQ",
+      "youtubeId": "2FhgKp_lfJQ",
+      "title": "AFSOS ft. AP Dhillon",
+      "artist": "Anuv Jain",
+      "cover": "https://i.ytimg.com/vi/2FhgKp_lfJQ/hqdefault.jpg",
+      "views": 147000000
+    },
+    {
+      "id": "MhXCj8E9CZU",
+      "youtubeId": "MhXCj8E9CZU",
+      "title": "SAMJHO NA ( NASAMAJH )",
+      "artist": "Aditya Rikhari",
+      "cover": "https://i.ytimg.com/vi/MhXCj8E9CZU/hqdefault.jpg",
+      "views": 144000000,
+      "viral": true
+    },
+    {
+      "id": "Qwm6BSGrOq0",
+      "youtubeId": "Qwm6BSGrOq0",
+      "title": "Iraaday",
+      "artist": "Abdul Hannan & Rovalio",
+      "cover": "https://i.ytimg.com/vi/Qwm6BSGrOq0/hqdefault.jpg",
+      "views": 138000000
+    },
+    {
+      "id": "zaFGQEIcetM",
+      "youtubeId": "zaFGQEIcetM",
+      "title": "Majboor",
+      "artist": "Sheheryar Rehan",
+      "cover": "https://i.ytimg.com/vi/zaFGQEIcetM/hqdefault.jpg",
+      "views": 131000000
+    },
+    {
+      "id": "sFMRqxCexDk",
+      "youtubeId": "sFMRqxCexDk",
+      "title": "Aalas Ka Pedh - Choo Lo",
+      "artist": "The Local Train",
+      "cover": "https://i.ytimg.com/vi/sFMRqxCexDk/hqdefault.jpg",
+      "views": 130000000,
+      "viral": true
+    },
+    {
+      "id": "PJWemSzExXs",
+      "youtubeId": "PJWemSzExXs",
+      "title": "BAARISHEIN (Studio) Anuv Jain",
+      "artist": "Anuv Jain",
+      "cover": "https://i.ytimg.com/vi/PJWemSzExXs/hqdefault.jpg",
+      "views": 130000000,
+      "viral": true
+    },
+    {
+      "id": "bSAlE_WgHxY",
+      "youtubeId": "bSAlE_WgHxY",
+      "title": "Rangisari",
+      "artist": "Varun D",
+      "cover": "https://i.ytimg.com/vi/bSAlE_WgHxY/hqdefault.jpg",
+      "views": 130000000
+    },
+    {
+      "id": "LUgpPmj6nR8",
+      "youtubeId": "LUgpPmj6nR8",
+      "title": "Khat",
+      "artist": "Navjot Ahuja",
+      "cover": "https://i.ytimg.com/vi/LUgpPmj6nR8/hqdefault.jpg",
+      "views": 116000000
+    },
+    {
+      "id": "DxsDekHDKXo",
+      "youtubeId": "DxsDekHDKXo",
+      "title": "Paaro",
+      "artist": "Aditya Rikhari",
+      "cover": "https://i.ytimg.com/vi/DxsDekHDKXo/hqdefault.jpg",
+      "views": 108000000
+    },
+    {
+      "id": "t5OKlU0icRs",
+      "youtubeId": "t5OKlU0icRs",
+      "title": "I'm Done",
+      "artist": "Maan Panu",
+      "cover": "https://i.ytimg.com/vi/t5OKlU0icRs/hqdefault.jpg",
+      "views": 103000000
+    },
+    {
+      "id": "Xi8Fabcb_MA",
+      "youtubeId": "Xi8Fabcb_MA",
+      "title": "Chaand Baaliyan - Aditya A",
+      "artist": "Aditya A",
+      "cover": "https://i.ytimg.com/vi/Xi8Fabcb_MA/hqdefault.jpg",
+      "views": 101000000
+    },
+    {
+      "id": "vA86QFrXoho",
+      "youtubeId": "vA86QFrXoho",
+      "title": "ALAG AASMAAN",
+      "artist": "Anuv Jain",
+      "cover": "https://i.ytimg.com/vi/vA86QFrXoho/hqdefault.jpg",
+      "views": 94000000
+    },
+    {
+      "id": "EiiOYwqk3A0",
+      "youtubeId": "EiiOYwqk3A0",
+      "title": "FAASLE",
+      "artist": "Aditya Rikhari",
+      "cover": "https://i.ytimg.com/vi/EiiOYwqk3A0/hqdefault.jpg",
+      "views": 93000000
+    },
+    {
+      "id": "Ddm7VUgw5Vw",
+      "youtubeId": "Ddm7VUgw5Vw",
+      "title": "DILRUBA DILNASHEEN - Dilfek - Rito Riba",
+      "artist": "Arjun",
+      "cover": "https://i.ytimg.com/vi/Ddm7VUgw5Vw/hqdefault.jpg",
+      "views": 85000000,
+      "viral": true
+    },
+    {
+      "id": "2vKMY75kvjI",
+      "youtubeId": "2vKMY75kvjI",
+      "title": "Aankhon Se Batana – Dikshant",
+      "artist": "Sony Music India",
+      "cover": "https://i.ytimg.com/vi/2vKMY75kvjI/hqdefault.jpg",
+      "views": 81000000
+    },
+    {
+      "id": "SmaY7RfBgas",
+      "youtubeId": "SmaY7RfBgas",
+      "title": "GUL (Studio)",
+      "artist": "Anuv Jain",
+      "cover": "https://i.ytimg.com/vi/SmaY7RfBgas/hqdefault.jpg",
+      "views": 81000000
+    },
+    {
+      "id": "i96UO8-GFvw",
+      "youtubeId": "i96UO8-GFvw",
+      "title": "Aaoge Tum Kabhi",
+      "artist": "The Local Train",
+      "cover": "https://i.ytimg.com/vi/i96UO8-GFvw/hqdefault.jpg",
+      "views": 71000000,
+      "viral": true
+    },
+    {
+      "id": "t9dUiCYJpiw",
+      "youtubeId": "t9dUiCYJpiw",
+      "title": "Sajde",
+      "artist": "Faheem Abdullah",
+      "cover": "https://i.ytimg.com/vi/t9dUiCYJpiw/hqdefault.jpg",
+      "views": 64000000,
+      "viral": true
+    },
+    {
+      "id": "U2SVCCENLjE",
+      "youtubeId": "U2SVCCENLjE",
+      "title": "Co2",
+      "artist": "Prateek Kuhad",
+      "cover": "https://i.ytimg.com/vi/U2SVCCENLjE/hqdefault.jpg",
+      "views": 60000000,
+      "viral": true
+    },
+    {
+      "id": "DbiRVNeZPnw",
+      "youtubeId": "DbiRVNeZPnw",
+      "title": "BYE - Aditya Bhardwaj",
+      "artist": "Aditya Bhardwaj",
+      "cover": "https://i.ytimg.com/vi/DbiRVNeZPnw/hqdefault.jpg",
+      "views": 52000000,
+      "viral": true
+    },
+    {
+      "id": "ZJ34geQLtUE",
+      "youtubeId": "ZJ34geQLtUE",
+      "title": "Aankhon Se Batana",
+      "artist": "Dikshant",
+      "cover": "https://i.ytimg.com/vi/ZJ34geQLtUE/hqdefault.jpg",
+      "views": 50000000,
+      "viral": true
+    },
+    {
+      "id": "EW4pNzAbVao",
+      "youtubeId": "EW4pNzAbVao",
+      "title": "Bombay Dreams [feat. Kavita Seth]",
+      "artist": "KSHMR & Lost Stories",
+      "cover": "https://i.ytimg.com/vi/EW4pNzAbVao/hqdefault.jpg",
+      "views": 49000000
+    },
+    {
+      "id": "qLCLvzTGFVM",
+      "youtubeId": "qLCLvzTGFVM",
+      "title": "Dil Mere",
+      "artist": "The Local Train",
+      "cover": "https://i.ytimg.com/vi/qLCLvzTGFVM/hqdefault.jpg",
+      "views": 47000000
+    },
+    {
+      "id": "jfjXJpUNayg",
+      "youtubeId": "jfjXJpUNayg",
+      "title": "bargad",
+      "artist": "sufr ft Arpit Bala, toorjo dey",
+      "cover": "https://i.ytimg.com/vi/jfjXJpUNayg/hqdefault.jpg",
+      "views": 44000000,
+      "viral": true
+    },
+    {
+      "id": "v2-9rIL_f4w",
+      "youtubeId": "v2-9rIL_f4w",
+      "title": "Udd Gaye",
+      "artist": "Ritviz",
+      "cover": "https://i.ytimg.com/vi/v2-9rIL_f4w/hqdefault.jpg",
+      "views": 44000000
+    },
+    {
+      "id": "mYBqt29G9cA",
+      "youtubeId": "mYBqt29G9cA",
+      "title": "Saajna",
+      "artist": "MITRAZ",
+      "cover": "https://i.ytimg.com/vi/mYBqt29G9cA/hqdefault.jpg",
+      "views": 38000000
+    },
+    {
+      "id": "kz0kbFmB7FU",
+      "youtubeId": "kz0kbFmB7FU",
+      "title": "The Last Letter",
+      "artist": "Maan Panu",
+      "cover": "https://i.ytimg.com/vi/kz0kbFmB7FU/hqdefault.jpg",
+      "views": 35000000
+    },
+    {
+      "id": "ut1rfURWyCo",
+      "youtubeId": "ut1rfURWyCo",
+      "title": "Coke Studio Bharat",
+      "artist": "Ravator",
+      "cover": "https://i.ytimg.com/vi/ut1rfURWyCo/hqdefault.jpg",
+      "views": 35000000
+    },
+    {
+      "id": "ogBQ3VymYbk",
+      "youtubeId": "ogBQ3VymYbk",
+      "title": "Kabhi Kabhi by AUR",
+      "artist": "AUR",
+      "cover": "https://i.ytimg.com/vi/ogBQ3VymYbk/hqdefault.jpg",
+      "views": 35000000
+    },
+    {
+      "id": "dfCuMoiwN6M",
+      "youtubeId": "dfCuMoiwN6M",
+      "title": "Farq Hai - Suzonn",
+      "artist": "Suzonn",
+      "cover": "https://i.ytimg.com/vi/dfCuMoiwN6M/hqdefault.jpg",
+      "views": 31000000,
+      "viral": true
+    },
+    {
+      "id": "1tvq17feHV0",
+      "youtubeId": "1tvq17feHV0",
+      "title": "Vilen - Ravan",
+      "artist": "Darks Music Company",
+      "cover": "https://i.ytimg.com/vi/1tvq17feHV0/hqdefault.jpg",
+      "views": 30000000
+    },
+    {
+      "id": "cStOvI74hQo",
+      "youtubeId": "cStOvI74hQo",
+      "title": "Dekha Hi Nahi",
+      "artist": "Osho Jain",
+      "cover": "https://i.ytimg.com/vi/cStOvI74hQo/hqdefault.jpg",
+      "views": 29000000,
+      "viral": true
+    },
+    {
+      "id": "BmUe3-sfr7E",
+      "youtubeId": "BmUe3-sfr7E",
+      "title": "Kasoor",
+      "artist": "Prateek Kuhad",
+      "cover": "https://i.ytimg.com/vi/BmUe3-sfr7E/hqdefault.jpg",
+      "views": 25000000
+    },
+    {
+      "id": "5Z9oa3gMX5s",
+      "youtubeId": "5Z9oa3gMX5s",
+      "title": "Gulaab",
+      "artist": "MITRAZ",
+      "cover": "https://i.ytimg.com/vi/5Z9oa3gMX5s/hqdefault.jpg",
+      "views": 25000000
+    },
+    {
+      "id": "hvKaPTmQBA8",
+      "youtubeId": "hvKaPTmQBA8",
+      "title": "Aalas Ka Pedh - Aaoge Tum Kabhi",
+      "artist": "The Local Train",
+      "cover": "https://i.ytimg.com/vi/hvKaPTmQBA8/hqdefault.jpg",
+      "views": 24000000
+    },
+    {
+      "id": "Il7Nv270zNk",
+      "youtubeId": "Il7Nv270zNk",
+      "title": "cold/mess",
+      "artist": "Prateek Kuhad",
+      "cover": "https://i.ytimg.com/vi/Il7Nv270zNk/hqdefault.jpg",
+      "views": 24000000
+    }
+  ]
+}
